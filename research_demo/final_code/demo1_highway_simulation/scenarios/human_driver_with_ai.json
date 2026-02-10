@@ -1,0 +1,4692 @@
+{
+    "scenario": "human_driver",
+    "mode": "with_ai",
+    "description": "AI-enabled collision avoidance",
+    "total_steps": 100,
+    "outcome": {
+        "collision": false,
+        "safety_score": 30.0,
+        "avg_speed": 13.43609204478921,
+        "near_misses": 14,
+        "coordination_events": 13
+    },
+    "initial_state": {
+        "vehicles": [
+            {
+                "id": "ai_car",
+                "type": "CAV",
+                "position": {
+                    "x": 341.515,
+                    "y": 400.0
+                },
+                "velocity": {
+                    "vx": 15.15,
+                    "vy": 0
+                },
+                "speed": 15.15,
+                "decision": {
+                    "action": "accelerate",
+                    "acceleration": 1.5,
+                    "steering": 0.0,
+                    "intention": "cruising",
+                    "reasoning": "CLEAR: accelerating safely"
+                }
+            },
+            {
+                "id": "other_car",
+                "type": "CAV",
+                "position": {
+                    "x": 400.015,
+                    "y": 458.5
+                },
+                "velocity": {
+                    "vx": 0.15000000000000002,
+                    "vy": -15
+                },
+                "speed": 15.000749981250937,
+                "decision": {
+                    "action": "accelerate",
+                    "acceleration": 1.5,
+                    "steering": 0.0,
+                    "intention": "cruising",
+                    "reasoning": "CLEAR: accelerating safely"
+                }
+            }
+        ]
+    },
+    "trajectory": [
+        {
+            "step": 0,
+            "time": 0.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 341.515,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.15,
+                        "vy": 0
+                    },
+                    "speed": 15.15,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.015,
+                        "y": 458.5
+                    },
+                    "velocity": {
+                        "vx": 0.15000000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.000749981250937,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 1,
+            "time": 0.1,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 343.04499999999996,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.3,
+                        "vy": 0
+                    },
+                    "speed": 15.3,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.04499999999996,
+                        "y": 457.0
+                    },
+                    "velocity": {
+                        "vx": 0.30000000000000004,
+                        "vy": -15
+                    },
+                    "speed": 15.002999700059986,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 2,
+            "time": 0.2,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 344.59,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.450000000000001,
+                        "vy": 0
+                    },
+                    "speed": 15.450000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.09,
+                        "y": 455.5
+                    },
+                    "velocity": {
+                        "vx": 0.45000000000000007,
+                        "vy": -15
+                    },
+                    "speed": 15.006748481933053,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 3,
+            "time": 0.30000000000000004,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 346.11499999999995,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.250000000000002,
+                        "vy": 0
+                    },
+                    "speed": 15.250000000000002,
+                    "decision": {
+                        "action": "caution",
+                        "acceleration": -2.0,
+                        "steering": 0.0,
+                        "intention": "cautious_proceed",
+                        "reasoning": "CROSS-TRAFFIC CAUTION: TTC=3.5s, maintaining"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.09,
+                        "y": 454.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_cross_traffic",
+                        "reasoning": "YIELDING TO CROSS-TRAFFIC: TTC=3.5s, priority=1"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 4,
+            "time": 0.4,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 347.61999999999995,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.050000000000002,
+                        "vy": 0
+                    },
+                    "speed": 15.050000000000002,
+                    "decision": {
+                        "action": "caution",
+                        "acceleration": -2.0,
+                        "steering": 0.0,
+                        "intention": "cautious_proceed",
+                        "reasoning": "CROSS-TRAFFIC CAUTION: TTC=3.5s, maintaining"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.09,
+                        "y": 452.5
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_cross_traffic",
+                        "reasoning": "YIELDING TO CROSS-TRAFFIC: TTC=3.5s, priority=1"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 5,
+            "time": 0.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 349.10499999999996,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.850000000000003,
+                        "vy": 0
+                    },
+                    "speed": 14.850000000000003,
+                    "decision": {
+                        "action": "caution",
+                        "acceleration": -2.0,
+                        "steering": 0.0,
+                        "intention": "cautious_proceed",
+                        "reasoning": "CROSS-TRAFFIC CAUTION: TTC=3.5s, maintaining"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.09,
+                        "y": 451.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_cross_traffic",
+                        "reasoning": "YIELDING TO CROSS-TRAFFIC: TTC=3.5s, priority=1"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 6,
+            "time": 0.6000000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 350.56999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.650000000000004,
+                        "vy": 0
+                    },
+                    "speed": 14.650000000000004,
+                    "decision": {
+                        "action": "caution",
+                        "acceleration": -2.0,
+                        "steering": 0.0,
+                        "intention": "cautious_proceed",
+                        "reasoning": "CROSS-TRAFFIC CAUTION: TTC=3.5s, maintaining"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.09,
+                        "y": 449.5
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_cross_traffic",
+                        "reasoning": "YIELDING TO CROSS-TRAFFIC: TTC=3.5s, priority=1"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 7,
+            "time": 0.7000000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 352.01499999999993,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.450000000000005,
+                        "vy": 0
+                    },
+                    "speed": 14.450000000000005,
+                    "decision": {
+                        "action": "caution",
+                        "acceleration": -2.0,
+                        "steering": 0.0,
+                        "intention": "cautious_proceed",
+                        "reasoning": "CROSS-TRAFFIC CAUTION: TTC=3.5s, maintaining"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.09,
+                        "y": 448.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_cross_traffic",
+                        "reasoning": "YIELDING TO CROSS-TRAFFIC: TTC=3.5s, priority=1"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 8,
+            "time": 0.8,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 353.43999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.250000000000005,
+                        "vy": 0
+                    },
+                    "speed": 14.250000000000005,
+                    "decision": {
+                        "action": "caution",
+                        "acceleration": -2.0,
+                        "steering": 0.0,
+                        "intention": "cautious_proceed",
+                        "reasoning": "CROSS-TRAFFIC CAUTION: TTC=3.0s, maintaining"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.09,
+                        "y": 446.5
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_cross_traffic",
+                        "reasoning": "YIELDING TO CROSS-TRAFFIC: TTC=3.0s, priority=1"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 9,
+            "time": 0.9,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 354.8449999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.050000000000006,
+                        "vy": 0
+                    },
+                    "speed": 14.050000000000006,
+                    "decision": {
+                        "action": "caution",
+                        "acceleration": -2.0,
+                        "steering": 0.0,
+                        "intention": "cautious_proceed",
+                        "reasoning": "CROSS-TRAFFIC CAUTION: TTC=3.0s, maintaining"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.09,
+                        "y": 445.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_cross_traffic",
+                        "reasoning": "YIELDING TO CROSS-TRAFFIC: TTC=3.0s, priority=1"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 10,
+            "time": 1.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 356.2299999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.850000000000007,
+                        "vy": 0
+                    },
+                    "speed": 13.850000000000007,
+                    "decision": {
+                        "action": "caution",
+                        "acceleration": -2.0,
+                        "steering": 0.0,
+                        "intention": "cautious_proceed",
+                        "reasoning": "CROSS-TRAFFIC CAUTION: TTC=3.0s, maintaining"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.09,
+                        "y": 443.5
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_cross_traffic",
+                        "reasoning": "YIELDING TO CROSS-TRAFFIC: TTC=3.0s, priority=1"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 11,
+            "time": 1.1,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 357.5949999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.650000000000007,
+                        "vy": 0
+                    },
+                    "speed": 13.650000000000007,
+                    "decision": {
+                        "action": "caution",
+                        "acceleration": -2.0,
+                        "steering": 0.0,
+                        "intention": "cautious_proceed",
+                        "reasoning": "CROSS-TRAFFIC CAUTION: TTC=3.0s, maintaining"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.09,
+                        "y": 442.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_cross_traffic",
+                        "reasoning": "YIELDING TO CROSS-TRAFFIC: TTC=3.0s, priority=1"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 12,
+            "time": 1.2000000000000002,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 358.93999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.450000000000008,
+                        "vy": 0
+                    },
+                    "speed": 13.450000000000008,
+                    "decision": {
+                        "action": "caution",
+                        "acceleration": -2.0,
+                        "steering": 0.0,
+                        "intention": "cautious_proceed",
+                        "reasoning": "CROSS-TRAFFIC CAUTION: TTC=3.0s, maintaining"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.09,
+                        "y": 440.5
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_cross_traffic",
+                        "reasoning": "YIELDING TO CROSS-TRAFFIC: TTC=3.0s, priority=1"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 13,
+            "time": 1.3,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 360.26499999999993,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.250000000000009,
+                        "vy": 0
+                    },
+                    "speed": 13.250000000000009,
+                    "decision": {
+                        "action": "caution",
+                        "acceleration": -2.0,
+                        "steering": 0.0,
+                        "intention": "cautious_proceed",
+                        "reasoning": "CROSS-TRAFFIC CAUTION: TTC=3.0s, maintaining"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.09,
+                        "y": 439.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_cross_traffic",
+                        "reasoning": "YIELDING TO CROSS-TRAFFIC: TTC=3.0s, priority=1"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 14,
+            "time": 1.4000000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 361.6049999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.40000000000001,
+                        "vy": 0
+                    },
+                    "speed": 13.40000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.10499999999996,
+                        "y": 437.5
+                    },
+                    "velocity": {
+                        "vx": 0.15000000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.000749981250937,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 15,
+            "time": 1.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 362.9249999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.20000000000001,
+                        "vy": 0
+                    },
+                    "speed": 13.20000000000001,
+                    "decision": {
+                        "action": "caution",
+                        "acceleration": -2.0,
+                        "steering": 0.0,
+                        "intention": "cautious_proceed",
+                        "reasoning": "CROSS-TRAFFIC CAUTION: TTC=2.5s, maintaining"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.10499999999996,
+                        "y": 436.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_cross_traffic",
+                        "reasoning": "YIELDING TO CROSS-TRAFFIC: TTC=2.5s, priority=1"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 16,
+            "time": 1.6,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 364.2249999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.00000000000001,
+                        "vy": 0
+                    },
+                    "speed": 13.00000000000001,
+                    "decision": {
+                        "action": "caution",
+                        "acceleration": -2.0,
+                        "steering": 0.0,
+                        "intention": "cautious_proceed",
+                        "reasoning": "CROSS-TRAFFIC CAUTION: TTC=2.5s, maintaining"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.10499999999996,
+                        "y": 434.5
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_cross_traffic",
+                        "reasoning": "YIELDING TO CROSS-TRAFFIC: TTC=2.5s, priority=1"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 17,
+            "time": 1.7000000000000002,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 365.5049999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.800000000000011,
+                        "vy": 0
+                    },
+                    "speed": 12.800000000000011,
+                    "decision": {
+                        "action": "caution",
+                        "acceleration": -2.0,
+                        "steering": 0.0,
+                        "intention": "cautious_proceed",
+                        "reasoning": "CROSS-TRAFFIC CAUTION: TTC=2.5s, maintaining"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.10499999999996,
+                        "y": 433.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_cross_traffic",
+                        "reasoning": "YIELDING TO CROSS-TRAFFIC: TTC=2.5s, priority=1"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 18,
+            "time": 1.8,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 366.7649999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.600000000000012,
+                        "vy": 0
+                    },
+                    "speed": 12.600000000000012,
+                    "decision": {
+                        "action": "caution",
+                        "acceleration": -2.0,
+                        "steering": 0.0,
+                        "intention": "cautious_proceed",
+                        "reasoning": "CROSS-TRAFFIC CAUTION: TTC=2.5s, maintaining"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.10499999999996,
+                        "y": 431.5
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_cross_traffic",
+                        "reasoning": "YIELDING TO CROSS-TRAFFIC: TTC=2.5s, priority=1"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 19,
+            "time": 1.9000000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 368.03999999999985,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.750000000000012,
+                        "vy": 0
+                    },
+                    "speed": 12.750000000000012,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.11999999999995,
+                        "y": 430.0
+                    },
+                    "velocity": {
+                        "vx": 0.15000000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.000749981250937,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 20,
+            "time": 2.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 369.32999999999987,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.900000000000013,
+                        "vy": 0
+                    },
+                    "speed": 12.900000000000013,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.1499999999999,
+                        "y": 428.5
+                    },
+                    "velocity": {
+                        "vx": 0.30000000000000004,
+                        "vy": -15
+                    },
+                    "speed": 15.002999700059986,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 21,
+            "time": 2.1,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 370.59999999999985,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.700000000000014,
+                        "vy": 0
+                    },
+                    "speed": 12.700000000000014,
+                    "decision": {
+                        "action": "caution",
+                        "acceleration": -2.0,
+                        "steering": 0.0,
+                        "intention": "cautious_proceed",
+                        "reasoning": "CROSS-TRAFFIC CAUTION: TTC=2.0s, maintaining"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.1499999999999,
+                        "y": 427.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_cross_traffic",
+                        "reasoning": "YIELDING TO CROSS-TRAFFIC: TTC=2.0s, priority=1"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 22,
+            "time": 2.2,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 371.84999999999985,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.500000000000014,
+                        "vy": 0
+                    },
+                    "speed": 12.500000000000014,
+                    "decision": {
+                        "action": "caution",
+                        "acceleration": -2.0,
+                        "steering": 0.0,
+                        "intention": "cautious_proceed",
+                        "reasoning": "CROSS-TRAFFIC CAUTION: TTC=2.0s, maintaining"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.1499999999999,
+                        "y": 425.5
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_cross_traffic",
+                        "reasoning": "YIELDING TO CROSS-TRAFFIC: TTC=2.0s, priority=1"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 23,
+            "time": 2.3000000000000003,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 373.07999999999987,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.300000000000015,
+                        "vy": 0
+                    },
+                    "speed": 12.300000000000015,
+                    "decision": {
+                        "action": "caution",
+                        "acceleration": -2.0,
+                        "steering": 0.0,
+                        "intention": "cautious_proceed",
+                        "reasoning": "CROSS-TRAFFIC CAUTION: TTC=2.0s, maintaining"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.1499999999999,
+                        "y": 424.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_cross_traffic",
+                        "reasoning": "YIELDING TO CROSS-TRAFFIC: TTC=2.0s, priority=1"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 24,
+            "time": 2.4000000000000004,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 374.3249999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.450000000000015,
+                        "vy": 0
+                    },
+                    "speed": 12.450000000000015,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.1649999999999,
+                        "y": 422.5
+                    },
+                    "velocity": {
+                        "vx": 0.15000000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.000749981250937,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 25,
+            "time": 2.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 375.58499999999987,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.600000000000016,
+                        "vy": 0
+                    },
+                    "speed": 12.600000000000016,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.1949999999999,
+                        "y": 421.0
+                    },
+                    "velocity": {
+                        "vx": 0.30000000000000004,
+                        "vy": -15
+                    },
+                    "speed": 15.002999700059986,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 26,
+            "time": 2.6,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 376.85999999999984,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.750000000000016,
+                        "vy": 0
+                    },
+                    "speed": 12.750000000000016,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.2399999999999,
+                        "y": 419.5
+                    },
+                    "velocity": {
+                        "vx": 0.45000000000000007,
+                        "vy": -15
+                    },
+                    "speed": 15.006748481933053,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 27,
+            "time": 2.7,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 378.03499999999985,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.750000000000016,
+                        "vy": 0
+                    },
+                    "speed": 11.750000000000016,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -10.0,
+                        "steering": 0.0,
+                        "intention": "emergency_stop",
+                        "reasoning": "EMERGENCY STOP: TTC=1.5s, closest=30.4m"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.2399999999999,
+                        "y": 418.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -10.0,
+                        "steering": 0.0,
+                        "intention": "emergency_stop",
+                        "reasoning": "EMERGENCY STOP: TTC=1.5s, closest=30.4m"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 28,
+            "time": 2.8000000000000003,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 379.22499999999985,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.900000000000016,
+                        "vy": 0
+                    },
+                    "speed": 11.900000000000016,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.2549999999999,
+                        "y": 416.5
+                    },
+                    "velocity": {
+                        "vx": 0.15000000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.000749981250937,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 29,
+            "time": 2.9000000000000004,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 380.42999999999984,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.050000000000017,
+                        "vy": 0
+                    },
+                    "speed": 12.050000000000017,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.28499999999985,
+                        "y": 415.0
+                    },
+                    "velocity": {
+                        "vx": 0.30000000000000004,
+                        "vy": -15
+                    },
+                    "speed": 15.002999700059986,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 30,
+            "time": 3.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 381.64999999999986,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.200000000000017,
+                        "vy": 0
+                    },
+                    "speed": 12.200000000000017,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.32999999999987,
+                        "y": 413.5
+                    },
+                    "velocity": {
+                        "vx": 0.45000000000000007,
+                        "vy": -15
+                    },
+                    "speed": 15.006748481933053,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 31,
+            "time": 3.1,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 382.8849999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.350000000000017,
+                        "vy": 0
+                    },
+                    "speed": 12.350000000000017,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.3899999999999,
+                        "y": 412.0
+                    },
+                    "velocity": {
+                        "vx": 0.6000000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.011995203836165,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 32,
+            "time": 3.2,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 384.1349999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.500000000000018,
+                        "vy": 0
+                    },
+                    "speed": 12.500000000000018,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.46499999999986,
+                        "y": 410.5
+                    },
+                    "velocity": {
+                        "vx": 0.7500000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.01873829587559,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 33,
+            "time": 3.3000000000000003,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 385.39999999999986,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.650000000000018,
+                        "vy": 0
+                    },
+                    "speed": 12.650000000000018,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.55499999999984,
+                        "y": 409.0
+                    },
+                    "velocity": {
+                        "vx": 0.9000000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.026975743641833,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 34,
+            "time": 3.4000000000000004,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 386.6799999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.800000000000018,
+                        "vy": 0
+                    },
+                    "speed": 12.800000000000018,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.65999999999985,
+                        "y": 407.5
+                    },
+                    "velocity": {
+                        "vx": 1.0500000000000003,
+                        "vy": -15
+                    },
+                    "speed": 15.03670509120931,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 35,
+            "time": 3.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 387.9749999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.950000000000019,
+                        "vy": 0
+                    },
+                    "speed": 12.950000000000019,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.77999999999986,
+                        "y": 406.0
+                    },
+                    "velocity": {
+                        "vx": 1.2000000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.047923444781343,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 36,
+            "time": 3.6,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.2849999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.10000000000002,
+                        "vy": 0
+                    },
+                    "speed": 13.10000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.91499999999985,
+                        "y": 404.5
+                    },
+                    "velocity": {
+                        "vx": 1.35,
+                        "vy": -15
+                    },
+                    "speed": 15.060627476967884,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 37,
+            "time": 3.7,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 390.6099999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.25000000000002,
+                        "vy": 0
+                    },
+                    "speed": 13.25000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.0649999999998,
+                        "y": 403.0
+                    },
+                    "velocity": {
+                        "vx": 1.5,
+                        "vy": -15
+                    },
+                    "speed": 15.074813431681335,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 38,
+            "time": 3.8000000000000003,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 391.8349999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.25000000000002,
+                        "vy": 0
+                    },
+                    "speed": 12.25000000000002,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -10.0,
+                        "steering": 0.0,
+                        "intention": "emergency_stop",
+                        "reasoning": "EMERGENCY STOP: TTC=0.9s, closest=10.9m"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.22999999999985,
+                        "y": 401.5
+                    },
+                    "velocity": {
+                        "vx": 1.65,
+                        "vy": -15
+                    },
+                    "speed": 15.090477129633774,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 39,
+            "time": 3.9000000000000004,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 392.9599999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.25000000000002,
+                        "vy": 0
+                    },
+                    "speed": 11.25000000000002,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -10.0,
+                        "steering": 0.0,
+                        "intention": "emergency_stop",
+                        "reasoning": "EMERGENCY STOP: TTC=0.9s, closest=9.5m"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.40999999999985,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.7999999999999998,
+                        "vy": -15
+                    },
+                    "speed": 15.107613974417006,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 40,
+            "time": 4.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 393.9849999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 10.25000000000002,
+                        "vy": 0
+                    },
+                    "speed": 10.25000000000002,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -10.0,
+                        "steering": 0.0,
+                        "intention": "emergency_stop",
+                        "reasoning": "EMERGENCY STOP: TTC=0.9s, closest=8.4m"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.60499999999985,
+                        "y": 398.5
+                    },
+                    "velocity": {
+                        "vx": 1.9499999999999997,
+                        "vy": -15
+                    },
+                    "speed": 15.126218959145078,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 41,
+            "time": 4.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 394.9099999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 9.25000000000002,
+                        "vy": 0
+                    },
+                    "speed": 9.25000000000002,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -10.0,
+                        "steering": 0.0,
+                        "intention": "emergency_stop",
+                        "reasoning": "EMERGENCY STOP: TTC=0.9s, closest=7.8m"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.6999999999999,
+                        "y": 397.0
+                    },
+                    "velocity": {
+                        "vx": 0.9499999999999997,
+                        "vy": -15
+                    },
+                    "speed": 15.030053226785327,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -10.0,
+                        "steering": 0.0,
+                        "intention": "emergency_stop",
+                        "reasoning": "EMERGENCY STOP: TTC=infs, closest=7.8m"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 42,
+            "time": 4.2,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 395.7349999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 8.25000000000002,
+                        "vy": 0
+                    },
+                    "speed": 8.25000000000002,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -10.0,
+                        "steering": 0.0,
+                        "intention": "emergency_stop",
+                        "reasoning": "EMERGENCY STOP: TTC=0.8s, closest=7.4m"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.6999999999999,
+                        "y": 395.5
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -10.0,
+                        "steering": 0.0,
+                        "intention": "emergency_stop",
+                        "reasoning": "EMERGENCY STOP: TTC=infs, closest=7.4m"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 43,
+            "time": 4.3,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 396.4599999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.2500000000000195,
+                        "vy": 0
+                    },
+                    "speed": 7.2500000000000195,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -10.0,
+                        "steering": 0.0,
+                        "intention": "emergency_stop",
+                        "reasoning": "EMERGENCY STOP: TTC=infs, closest=7.5m"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.6999999999999,
+                        "y": 394.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -10.0,
+                        "steering": 0.0,
+                        "intention": "emergency_stop",
+                        "reasoning": "EMERGENCY STOP: TTC=infs, closest=7.5m"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 44,
+            "time": 4.4,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 397.0849999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 6.2500000000000195,
+                        "vy": 0
+                    },
+                    "speed": 6.2500000000000195,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -10.0,
+                        "steering": 0.0,
+                        "intention": "emergency_stop",
+                        "reasoning": "EMERGENCY STOP: TTC=infs, closest=8.0m"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.6999999999999,
+                        "y": 392.5
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -10.0,
+                        "steering": 0.0,
+                        "intention": "emergency_stop",
+                        "reasoning": "EMERGENCY STOP: TTC=infs, closest=8.0m"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 45,
+            "time": 4.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 397.7249999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 6.40000000000002,
+                        "vy": 0
+                    },
+                    "speed": 6.40000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.71499999999986,
+                        "y": 391.0
+                    },
+                    "velocity": {
+                        "vx": 0.15000000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.000749981250937,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 46,
+            "time": 4.6000000000000005,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 398.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 6.55000000000002,
+                        "vy": 0
+                    },
+                    "speed": 6.55000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.74499999999983,
+                        "y": 389.5
+                    },
+                    "velocity": {
+                        "vx": 0.30000000000000004,
+                        "vy": -15
+                    },
+                    "speed": 15.002999700059986,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 47,
+            "time": 4.7,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 399.04999999999995,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 6.700000000000021,
+                        "vy": 0
+                    },
+                    "speed": 6.700000000000021,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.78999999999985,
+                        "y": 388.0
+                    },
+                    "velocity": {
+                        "vx": 0.45000000000000007,
+                        "vy": -15
+                    },
+                    "speed": 15.006748481933053,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 48,
+            "time": 4.800000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 399.73499999999996,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 6.850000000000021,
+                        "vy": 0
+                    },
+                    "speed": 6.850000000000021,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.84999999999985,
+                        "y": 386.5
+                    },
+                    "velocity": {
+                        "vx": 0.6000000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.011995203836165,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 49,
+            "time": 4.9,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.43499999999995,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.000000000000021,
+                        "vy": 0
+                    },
+                    "speed": 7.000000000000021,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.92499999999984,
+                        "y": 385.0
+                    },
+                    "velocity": {
+                        "vx": 0.7500000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.01873829587559,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 50,
+            "time": 5.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.1499999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.150000000000022,
+                        "vy": 0
+                    },
+                    "speed": 7.150000000000022,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.0149999999998,
+                        "y": 383.5
+                    },
+                    "velocity": {
+                        "vx": 0.9000000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.026975743641833,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 51,
+            "time": 5.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.87999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.300000000000022,
+                        "vy": 0
+                    },
+                    "speed": 7.300000000000022,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.11999999999983,
+                        "y": 382.0
+                    },
+                    "velocity": {
+                        "vx": 1.0500000000000003,
+                        "vy": -15
+                    },
+                    "speed": 15.03670509120931,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 52,
+            "time": 5.2,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.62499999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.450000000000022,
+                        "vy": 0
+                    },
+                    "speed": 7.450000000000022,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.23999999999984,
+                        "y": 380.5
+                    },
+                    "velocity": {
+                        "vx": 1.2000000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.047923444781343,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 53,
+            "time": 5.300000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.38499999999993,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.600000000000023,
+                        "vy": 0
+                    },
+                    "speed": 7.600000000000023,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.37499999999983,
+                        "y": 379.0
+                    },
+                    "velocity": {
+                        "vx": 1.35,
+                        "vy": -15
+                    },
+                    "speed": 15.060627476967884,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 54,
+            "time": 5.4,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 404.1599999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.750000000000023,
+                        "vy": 0
+                    },
+                    "speed": 7.750000000000023,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.5249999999998,
+                        "y": 377.5
+                    },
+                    "velocity": {
+                        "vx": 1.5,
+                        "vy": -15
+                    },
+                    "speed": 15.074813431681335,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 55,
+            "time": 5.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 404.94999999999993,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.9000000000000234,
+                        "vy": 0
+                    },
+                    "speed": 7.9000000000000234,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.6899999999998,
+                        "y": 376.0
+                    },
+                    "velocity": {
+                        "vx": 1.65,
+                        "vy": -15
+                    },
+                    "speed": 15.090477129633774,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 56,
+            "time": 5.6000000000000005,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 405.75499999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 8.050000000000024,
+                        "vy": 0
+                    },
+                    "speed": 8.050000000000024,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.86999999999983,
+                        "y": 374.5
+                    },
+                    "velocity": {
+                        "vx": 1.7999999999999998,
+                        "vy": -15
+                    },
+                    "speed": 15.107613974417006,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 57,
+            "time": 5.7,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 406.57499999999993,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 8.200000000000024,
+                        "vy": 0
+                    },
+                    "speed": 8.200000000000024,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.0649999999998,
+                        "y": 373.0
+                    },
+                    "velocity": {
+                        "vx": 1.9499999999999997,
+                        "vy": -15
+                    },
+                    "speed": 15.126218959145078,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 58,
+            "time": 5.800000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 407.4099999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 8.350000000000025,
+                        "vy": 0
+                    },
+                    "speed": 8.350000000000025,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.2749999999998,
+                        "y": 371.5
+                    },
+                    "velocity": {
+                        "vx": 2.0999999999999996,
+                        "vy": -15
+                    },
+                    "speed": 15.146286673637205,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 59,
+            "time": 5.9,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 408.25999999999993,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 8.500000000000025,
+                        "vy": 0
+                    },
+                    "speed": 8.500000000000025,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.49999999999983,
+                        "y": 370.0
+                    },
+                    "velocity": {
+                        "vx": 2.2499999999999996,
+                        "vy": -15
+                    },
+                    "speed": 15.167811312117513,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 60,
+            "time": 6.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.12499999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 8.650000000000025,
+                        "vy": 0
+                    },
+                    "speed": 8.650000000000025,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.73999999999984,
+                        "y": 368.5
+                    },
+                    "velocity": {
+                        "vx": 2.3999999999999995,
+                        "vy": -15
+                    },
+                    "speed": 15.190786681406594,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 61,
+            "time": 6.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 410.00499999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 8.800000000000026,
+                        "vy": 0
+                    },
+                    "speed": 8.800000000000026,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.99499999999983,
+                        "y": 367.0
+                    },
+                    "velocity": {
+                        "vx": 2.5499999999999994,
+                        "vy": -15
+                    },
+                    "speed": 15.215206209578627,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 62,
+            "time": 6.2,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 410.8999999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 8.950000000000026,
+                        "vy": 0
+                    },
+                    "speed": 8.950000000000026,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 404.2649999999998,
+                        "y": 365.5
+                    },
+                    "velocity": {
+                        "vx": 2.6999999999999993,
+                        "vy": -15
+                    },
+                    "speed": 15.241062955056645,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 63,
+            "time": 6.300000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 411.80999999999995,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 9.100000000000026,
+                        "vy": 0
+                    },
+                    "speed": 9.100000000000026,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 404.54999999999984,
+                        "y": 364.0
+                    },
+                    "velocity": {
+                        "vx": 2.849999999999999,
+                        "vy": -15
+                    },
+                    "speed": 15.26834961611765,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 64,
+            "time": 6.4,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 412.73499999999996,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 9.250000000000027,
+                        "vy": 0
+                    },
+                    "speed": 9.250000000000027,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 404.84999999999985,
+                        "y": 362.5
+                    },
+                    "velocity": {
+                        "vx": 2.999999999999999,
+                        "vy": -15
+                    },
+                    "speed": 15.297058540778355,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 65,
+            "time": 6.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 413.67499999999995,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 9.400000000000027,
+                        "vy": 0
+                    },
+                    "speed": 9.400000000000027,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 405.16499999999985,
+                        "y": 361.0
+                    },
+                    "velocity": {
+                        "vx": 3.149999999999999,
+                        "vy": -15
+                    },
+                    "speed": 15.327181737031761,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 66,
+            "time": 6.6000000000000005,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 414.62999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 9.550000000000027,
+                        "vy": 0
+                    },
+                    "speed": 9.550000000000027,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 405.49499999999983,
+                        "y": 359.5
+                    },
+                    "velocity": {
+                        "vx": 3.299999999999999,
+                        "vy": -15
+                    },
+                    "speed": 15.358710883404244,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 67,
+            "time": 6.7,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 415.59999999999997,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 9.700000000000028,
+                        "vy": 0
+                    },
+                    "speed": 9.700000000000028,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 405.83999999999986,
+                        "y": 358.0
+                    },
+                    "velocity": {
+                        "vx": 3.449999999999999,
+                        "vy": -15
+                    },
+                    "speed": 15.391637339802417,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 68,
+            "time": 6.800000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 416.585,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 9.850000000000028,
+                        "vy": 0
+                    },
+                    "speed": 9.850000000000028,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 406.1999999999999,
+                        "y": 356.5
+                    },
+                    "velocity": {
+                        "vx": 3.5999999999999988,
+                        "vy": -15
+                    },
+                    "speed": 15.425952158618928,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 69,
+            "time": 6.9,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 417.585,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 10.000000000000028,
+                        "vy": 0
+                    },
+                    "speed": 10.000000000000028,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 406.5749999999999,
+                        "y": 355.0
+                    },
+                    "velocity": {
+                        "vx": 3.7499999999999987,
+                        "vy": -15
+                    },
+                    "speed": 15.461646096066227,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 70,
+            "time": 7.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 418.59999999999997,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 10.150000000000029,
+                        "vy": 0
+                    },
+                    "speed": 10.150000000000029,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 406.96499999999986,
+                        "y": 353.5
+                    },
+                    "velocity": {
+                        "vx": 3.8999999999999986,
+                        "vy": -15
+                    },
+                    "speed": 15.498709623707388,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 71,
+            "time": 7.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 419.63,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 10.30000000000003,
+                        "vy": 0
+                    },
+                    "speed": 10.30000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 407.36999999999983,
+                        "y": 352.0
+                    },
+                    "velocity": {
+                        "vx": 4.049999999999999,
+                        "vy": -15
+                    },
+                    "speed": 15.537132940153406,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 72,
+            "time": 7.2,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 420.675,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 10.45000000000003,
+                        "vy": 0
+                    },
+                    "speed": 10.45000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 407.78999999999985,
+                        "y": 350.5
+                    },
+                    "velocity": {
+                        "vx": 4.199999999999999,
+                        "vy": -15
+                    },
+                    "speed": 15.576905982896603,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 73,
+            "time": 7.300000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 421.735,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 10.60000000000003,
+                        "vy": 0
+                    },
+                    "speed": 10.60000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 408.22499999999985,
+                        "y": 349.0
+                    },
+                    "velocity": {
+                        "vx": 4.35,
+                        "vy": -15
+                    },
+                    "speed": 15.618018440250351,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 74,
+            "time": 7.4,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 422.81,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 10.75000000000003,
+                        "vy": 0
+                    },
+                    "speed": 10.75000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 408.67499999999984,
+                        "y": 347.5
+                    },
+                    "velocity": {
+                        "vx": 4.5,
+                        "vy": -15
+                    },
+                    "speed": 15.660459763365825,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 75,
+            "time": 7.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 423.9,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 10.90000000000003,
+                        "vy": 0
+                    },
+                    "speed": 10.90000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.1399999999998,
+                        "y": 346.0
+                    },
+                    "velocity": {
+                        "vx": 4.65,
+                        "vy": -15
+                    },
+                    "speed": 15.704219178297278,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 76,
+            "time": 7.6000000000000005,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 425.005,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.050000000000031,
+                        "vy": 0
+                    },
+                    "speed": 11.050000000000031,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.61999999999983,
+                        "y": 344.5
+                    },
+                    "velocity": {
+                        "vx": 4.800000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.749285698088025,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 77,
+            "time": 7.7,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 426.125,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.200000000000031,
+                        "vy": 0
+                    },
+                    "speed": 11.200000000000031,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 410.11499999999984,
+                        "y": 343.0
+                    },
+                    "velocity": {
+                        "vx": 4.950000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.795648134850307,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 78,
+            "time": 7.800000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 427.26,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.350000000000032,
+                        "vy": 0
+                    },
+                    "speed": 11.350000000000032,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 410.62499999999983,
+                        "y": 341.5
+                    },
+                    "velocity": {
+                        "vx": 5.100000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.843295111813074,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 79,
+            "time": 7.9,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 428.40999999999997,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.500000000000032,
+                        "vy": 0
+                    },
+                    "speed": 11.500000000000032,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 411.1499999999998,
+                        "y": 340.0
+                    },
+                    "velocity": {
+                        "vx": 5.250000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.89221507531282,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 80,
+            "time": 8.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 429.575,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.650000000000032,
+                        "vy": 0
+                    },
+                    "speed": 11.650000000000032,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 411.6899999999998,
+                        "y": 338.5
+                    },
+                    "velocity": {
+                        "vx": 5.400000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.942396306703708,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 81,
+            "time": 8.1,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 430.755,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.800000000000033,
+                        "vy": 0
+                    },
+                    "speed": 11.800000000000033,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 412.24499999999983,
+                        "y": 337.0
+                    },
+                    "velocity": {
+                        "vx": 5.5500000000000025,
+                        "vy": -15
+                    },
+                    "speed": 15.99382693416432,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 82,
+            "time": 8.200000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 431.95,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.950000000000033,
+                        "vy": 0
+                    },
+                    "speed": 11.950000000000033,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 412.8149999999998,
+                        "y": 335.5
+                    },
+                    "velocity": {
+                        "vx": 5.700000000000003,
+                        "vy": -15
+                    },
+                    "speed": 16.0464949443796,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 83,
+            "time": 8.3,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 433.15999999999997,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.100000000000033,
+                        "vy": 0
+                    },
+                    "speed": 12.100000000000033,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 413.3999999999998,
+                        "y": 334.0
+                    },
+                    "velocity": {
+                        "vx": 5.850000000000003,
+                        "vy": -15
+                    },
+                    "speed": 16.10038819407781,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 84,
+            "time": 8.4,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 434.385,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.250000000000034,
+                        "vy": 0
+                    },
+                    "speed": 12.250000000000034,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 413.99999999999983,
+                        "y": 332.5
+                    },
+                    "velocity": {
+                        "vx": 6.0000000000000036,
+                        "vy": -15
+                    },
+                    "speed": 16.155494421403514,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 85,
+            "time": 8.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 435.625,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.400000000000034,
+                        "vy": 0
+                    },
+                    "speed": 12.400000000000034,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 414.61499999999984,
+                        "y": 331.0
+                    },
+                    "velocity": {
+                        "vx": 6.150000000000004,
+                        "vy": -15
+                    },
+                    "speed": 16.211801257108974,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 86,
+            "time": 8.6,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 436.88,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.550000000000034,
+                        "vy": 0
+                    },
+                    "speed": 12.550000000000034,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 415.24499999999983,
+                        "y": 329.5
+                    },
+                    "velocity": {
+                        "vx": 6.300000000000004,
+                        "vy": -15
+                    },
+                    "speed": 16.2692962355475,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 87,
+            "time": 8.700000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 438.15,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.700000000000035,
+                        "vy": 0
+                    },
+                    "speed": 12.700000000000035,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 415.8899999999998,
+                        "y": 328.0
+                    },
+                    "velocity": {
+                        "vx": 6.450000000000005,
+                        "vy": -15
+                    },
+                    "speed": 16.327966805453766,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 88,
+            "time": 8.8,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 439.435,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.850000000000035,
+                        "vy": 0
+                    },
+                    "speed": 12.850000000000035,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 416.54999999999984,
+                        "y": 326.5
+                    },
+                    "velocity": {
+                        "vx": 6.600000000000005,
+                        "vy": -15
+                    },
+                    "speed": 16.387800340497197,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 89,
+            "time": 8.9,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 440.735,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.000000000000036,
+                        "vy": 0
+                    },
+                    "speed": 13.000000000000036,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 417.22499999999985,
+                        "y": 325.0
+                    },
+                    "velocity": {
+                        "vx": 6.750000000000005,
+                        "vy": -15
+                    },
+                    "speed": 16.448784149595983,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 90,
+            "time": 9.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 442.05,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.150000000000036,
+                        "vy": 0
+                    },
+                    "speed": 13.150000000000036,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 417.91499999999985,
+                        "y": 323.5
+                    },
+                    "velocity": {
+                        "vx": 6.900000000000006,
+                        "vy": -15
+                    },
+                    "speed": 16.510905486980416,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 91,
+            "time": 9.1,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 443.38,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.300000000000036,
+                        "vy": 0
+                    },
+                    "speed": 13.300000000000036,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 418.61999999999983,
+                        "y": 322.0
+                    },
+                    "velocity": {
+                        "vx": 7.050000000000006,
+                        "vy": -15
+                    },
+                    "speed": 16.574151561995567,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 92,
+            "time": 9.200000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 444.725,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.450000000000037,
+                        "vy": 0
+                    },
+                    "speed": 13.450000000000037,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 419.33999999999986,
+                        "y": 320.5
+                    },
+                    "velocity": {
+                        "vx": 7.200000000000006,
+                        "vy": -15
+                    },
+                    "speed": 16.63850954863446,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 93,
+            "time": 9.3,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 446.08500000000004,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.600000000000037,
+                        "vy": 0
+                    },
+                    "speed": 13.600000000000037,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 420.0749999999999,
+                        "y": 319.0
+                    },
+                    "velocity": {
+                        "vx": 7.350000000000007,
+                        "vy": -15
+                    },
+                    "speed": 16.703966594794185,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 94,
+            "time": 9.4,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 447.46000000000004,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.750000000000037,
+                        "vy": 0
+                    },
+                    "speed": 13.750000000000037,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 420.8249999999999,
+                        "y": 317.5
+                    },
+                    "velocity": {
+                        "vx": 7.500000000000007,
+                        "vy": -15
+                    },
+                    "speed": 16.770509831248425,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 95,
+            "time": 9.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 448.85,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.900000000000038,
+                        "vy": 0
+                    },
+                    "speed": 13.900000000000038,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 421.58999999999986,
+                        "y": 316.0
+                    },
+                    "velocity": {
+                        "vx": 7.6500000000000075,
+                        "vy": -15
+                    },
+                    "speed": 16.83812638033104,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 96,
+            "time": 9.600000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 450.25500000000005,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.050000000000038,
+                        "vy": 0
+                    },
+                    "speed": 14.050000000000038,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 422.36999999999983,
+                        "y": 314.5
+                    },
+                    "velocity": {
+                        "vx": 7.800000000000008,
+                        "vy": -15
+                    },
+                    "speed": 16.90680336432645,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 97,
+            "time": 9.700000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 451.67500000000007,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.200000000000038,
+                        "vy": 0
+                    },
+                    "speed": 14.200000000000038,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 423.16499999999985,
+                        "y": 313.0
+                    },
+                    "velocity": {
+                        "vx": 7.950000000000008,
+                        "vy": -15
+                    },
+                    "speed": 16.976527913563483,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 98,
+            "time": 9.8,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 453.11000000000007,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.350000000000039,
+                        "vy": 0
+                    },
+                    "speed": 14.350000000000039,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 423.97499999999985,
+                        "y": 311.5
+                    },
+                    "velocity": {
+                        "vx": 8.100000000000009,
+                        "vy": -15
+                    },
+                    "speed": 17.04728717421045,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 99,
+            "time": 9.9,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 454.56000000000006,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.500000000000039,
+                        "vy": 0
+                    },
+                    "speed": 14.500000000000039,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                },
+                {
+                    "id": "other_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 424.79999999999984,
+                        "y": 310.0
+                    },
+                    "velocity": {
+                        "vx": 8.250000000000009,
+                        "vy": -15
+                    },
+                    "speed": 17.119068315769994,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 1.5,
+                        "steering": 0.0,
+                        "intention": "cruising",
+                        "reasoning": "CLEAR: accelerating safely"
+                    }
+                }
+            ]
+        }
+    ],
+    "reasoning_log": [
+        "[other_car] YIELDING TO CROSS-TRAFFIC: TTC=3.5s, priority=1",
+        "[other_car] YIELDING TO CROSS-TRAFFIC: TTC=3.5s, priority=1",
+        "[other_car] YIELDING TO CROSS-TRAFFIC: TTC=3.5s, priority=1",
+        "[other_car] YIELDING TO CROSS-TRAFFIC: TTC=3.5s, priority=1",
+        "[other_car] YIELDING TO CROSS-TRAFFIC: TTC=3.5s, priority=1",
+        "[other_car] YIELDING TO CROSS-TRAFFIC: TTC=3.0s, priority=1",
+        "[other_car] YIELDING TO CROSS-TRAFFIC: TTC=3.0s, priority=1",
+        "[other_car] YIELDING TO CROSS-TRAFFIC: TTC=3.0s, priority=1",
+        "[other_car] YIELDING TO CROSS-TRAFFIC: TTC=3.0s, priority=1",
+        "[other_car] YIELDING TO CROSS-TRAFFIC: TTC=3.0s, priority=1",
+        "[other_car] YIELDING TO CROSS-TRAFFIC: TTC=3.0s, priority=1",
+        "[other_car] YIELDING TO CROSS-TRAFFIC: TTC=2.5s, priority=1",
+        "[other_car] YIELDING TO CROSS-TRAFFIC: TTC=2.5s, priority=1",
+        "[other_car] YIELDING TO CROSS-TRAFFIC: TTC=2.5s, priority=1",
+        "[other_car] YIELDING TO CROSS-TRAFFIC: TTC=2.5s, priority=1",
+        "[other_car] YIELDING TO CROSS-TRAFFIC: TTC=2.0s, priority=1",
+        "[other_car] YIELDING TO CROSS-TRAFFIC: TTC=2.0s, priority=1",
+        "[other_car] YIELDING TO CROSS-TRAFFIC: TTC=2.0s, priority=1",
+        "[ai_car] EMERGENCY STOP: TTC=1.5s, closest=30.4m",
+        "[other_car] EMERGENCY STOP: TTC=1.5s, closest=30.4m",
+        "[ai_car] EMERGENCY STOP: TTC=0.9s, closest=10.9m",
+        "[ai_car] EMERGENCY STOP: TTC=0.9s, closest=9.5m",
+        "[ai_car] EMERGENCY STOP: TTC=0.9s, closest=8.4m",
+        "[ai_car] EMERGENCY STOP: TTC=0.9s, closest=7.8m",
+        "[other_car] EMERGENCY STOP: TTC=infs, closest=7.8m",
+        "[ai_car] EMERGENCY STOP: TTC=0.8s, closest=7.4m",
+        "[other_car] EMERGENCY STOP: TTC=infs, closest=7.4m",
+        "[ai_car] EMERGENCY STOP: TTC=infs, closest=7.5m",
+        "[other_car] EMERGENCY STOP: TTC=infs, closest=7.5m",
+        "[ai_car] EMERGENCY STOP: TTC=infs, closest=8.0m",
+        "[other_car] EMERGENCY STOP: TTC=infs, closest=8.0m"
+    ]
+}

@@ -1,0 +1,673 @@
+{
+    "scenario": "intersection_4_cars",
+    "mode": "without_ai",
+    "description": "4-way intersection without AI coordination - vehicles proceed blindly leading to collision",
+    "total_steps": 60,
+    "outcome": {
+        "collision": true,
+        "collision_step": 35,
+        "safety_score": 0.0,
+        "avg_speed": 15.0,
+        "near_misses": 2,
+        "coordination_events": 0
+    },
+    "initial_state": {
+        "vehicles": [
+            {
+                "id": "A",
+                "type": "HDV",
+                "position": {
+                    "x": 200,
+                    "y": 300
+                },
+                "velocity": {
+                    "vx": 5.2,
+                    "vy": 0
+                },
+                "heading": 0,
+                "intention": null,
+                "color": "#ef4444"
+            },
+            {
+                "id": "B",
+                "type": "HDV",
+                "position": {
+                    "x": 400,
+                    "y": 150
+                },
+                "velocity": {
+                    "vx": 0,
+                    "vy": 5.2
+                },
+                "heading": 1.5708,
+                "intention": null,
+                "color": "#f97316"
+            },
+            {
+                "id": "C",
+                "type": "HDV",
+                "position": {
+                    "x": 600,
+                    "y": 300
+                },
+                "velocity": {
+                    "vx": -5.2,
+                    "vy": 0
+                },
+                "heading": 3.1416,
+                "intention": null,
+                "color": "#dc2626"
+            },
+            {
+                "id": "D",
+                "type": "HDV",
+                "position": {
+                    "x": 400,
+                    "y": 450
+                },
+                "velocity": {
+                    "vx": 0,
+                    "vy": -5.2
+                },
+                "heading": -1.5708,
+                "intention": null,
+                "color": "#ea580c"
+            }
+        ],
+        "traffic_light": "FLASHING_RED"
+    },
+    "steps": [
+        {
+            "step": 0,
+            "timestamp": 0.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 200,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 5.2,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "NO COMM: Proceeding blind",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 150
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 5.2
+                    },
+                    "heading": 1.5708,
+                    "intention": "NO COMM: No coordination",
+                    "crashed": false
+                },
+                {
+                    "id": "C",
+                    "position": {
+                        "x": 600,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -5.2,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": "NO COMM: Cannot see others",
+                    "crashed": false
+                },
+                {
+                    "id": "D",
+                    "position": {
+                        "x": 400,
+                        "y": 450
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -5.2
+                    },
+                    "heading": -1.5708,
+                    "intention": "NO COMM: Collision imminent",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "FLASHING_RED",
+            "log": "SYSTEM: 4-way intersection - NO AI coordination - vehicles proceeding blindly"
+        },
+        {
+            "step": 5,
+            "timestamp": 0.5,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 226,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 5.2,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "NO COMM: Approaching intersection",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 176
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 5.2
+                    },
+                    "heading": 1.5708,
+                    "intention": "NO COMM: Ignoring signal",
+                    "crashed": false
+                },
+                {
+                    "id": "C",
+                    "position": {
+                        "x": 574,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -5.2,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": "NO COMM: Blind approach",
+                    "crashed": false
+                },
+                {
+                    "id": "D",
+                    "position": {
+                        "x": 400,
+                        "y": 424
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -5.2
+                    },
+                    "heading": -1.5708,
+                    "intention": "NO COMM: Unaware of others",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "FLASHING_RED"
+        },
+        {
+            "step": 10,
+            "timestamp": 1.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 252,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 5.2,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "NO COMM: No awareness",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 202
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 5.2
+                    },
+                    "heading": 1.5708,
+                    "intention": "NO COMM: Continuing blind",
+                    "crashed": false
+                },
+                {
+                    "id": "C",
+                    "position": {
+                        "x": 548,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -5.2,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": "NO COMM: No V2V",
+                    "crashed": false
+                },
+                {
+                    "id": "D",
+                    "position": {
+                        "x": 400,
+                        "y": 398
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -5.2
+                    },
+                    "heading": -1.5708,
+                    "intention": "NO COMM: Collision course",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "FLASHING_RED"
+        },
+        {
+            "step": 15,
+            "timestamp": 1.5,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 278,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 5.2,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "NO COMM: Danger zone",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 228
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 5.2
+                    },
+                    "heading": 1.5708,
+                    "intention": "NO COMM: Entering intersection",
+                    "crashed": false
+                },
+                {
+                    "id": "C",
+                    "position": {
+                        "x": 522,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -5.2,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": "NO COMM: Entering intersection",
+                    "crashed": false
+                },
+                {
+                    "id": "D",
+                    "position": {
+                        "x": 400,
+                        "y": 372
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -5.2
+                    },
+                    "heading": -1.5708,
+                    "intention": "NO COMM: Entering intersection",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "FLASHING_RED",
+            "log": "WARNING: All 4 vehicles entering intersection simultaneously - no coordination!"
+        },
+        {
+            "step": 20,
+            "timestamp": 2.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 304,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 5.2,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "NO COMM: In intersection",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 254
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 5.2
+                    },
+                    "heading": 1.5708,
+                    "intention": "NO COMM: In intersection",
+                    "crashed": false
+                },
+                {
+                    "id": "C",
+                    "position": {
+                        "x": 496,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -5.2,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": "NO COMM: In intersection",
+                    "crashed": false
+                },
+                {
+                    "id": "D",
+                    "position": {
+                        "x": 400,
+                        "y": 346
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -5.2
+                    },
+                    "heading": -1.5708,
+                    "intention": "NO COMM: In intersection",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "FLASHING_RED",
+            "log": "CRITICAL: Multiple vehicles in intersection box - collision imminent!"
+        },
+        {
+            "step": 25,
+            "timestamp": 2.5,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 330,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 5.2,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "NO COMM: COLLISION ZONE",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 5.2
+                    },
+                    "heading": 1.5708,
+                    "intention": "NO COMM: COLLISION ZONE",
+                    "crashed": false
+                },
+                {
+                    "id": "C",
+                    "position": {
+                        "x": 470,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -5.2,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": "NO COMM: COLLISION ZONE",
+                    "crashed": false
+                },
+                {
+                    "id": "D",
+                    "position": {
+                        "x": 400,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -5.2
+                    },
+                    "heading": -1.5708,
+                    "intention": "NO COMM: COLLISION ZONE",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "FLASHING_RED",
+            "log": "ALERT: Vehicles converging at intersection center!"
+        },
+        {
+            "step": 30,
+            "timestamp": 3.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 356,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 5.2,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "EMERGENCY!",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 306
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 5.2
+                    },
+                    "heading": 1.5708,
+                    "intention": "EMERGENCY!",
+                    "crashed": false
+                },
+                {
+                    "id": "C",
+                    "position": {
+                        "x": 444,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -5.2,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": "EMERGENCY!",
+                    "crashed": false
+                },
+                {
+                    "id": "D",
+                    "position": {
+                        "x": 400,
+                        "y": 294
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -5.2
+                    },
+                    "heading": -1.5708,
+                    "intention": "EMERGENCY!",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "FLASHING_RED",
+            "log": "DANGER: Vehicle D and B paths crossing at center!"
+        },
+        {
+            "step": 35,
+            "timestamp": 3.5,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 382,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "COLLISION!",
+                    "crashed": true
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 1.5708,
+                    "intention": "COLLISION!",
+                    "crashed": true
+                },
+                {
+                    "id": "C",
+                    "position": {
+                        "x": 418,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": "COLLISION!",
+                    "crashed": false
+                },
+                {
+                    "id": "D",
+                    "position": {
+                        "x": 400,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": -1.5708,
+                    "intention": "COLLISION!",
+                    "crashed": true
+                }
+            ],
+            "traffic_light": "FLASHING_RED",
+            "collision_event": {
+                "vehicles_involved": [
+                    "A",
+                    "B",
+                    "D"
+                ],
+                "collision_point": {
+                    "x": 400,
+                    "y": 300
+                },
+                "root_cause": "No intention sharing - vehicles unaware of each other's presence",
+                "severity": "SEVERE"
+            },
+            "log": "COLLISION DETECTED! Vehicles A, B, and D collided at intersection center. ROOT CAUSE: No V2V communication - vehicles could not coordinate."
+        },
+        {
+            "step": 40,
+            "timestamp": 4.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 382,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "CRASHED",
+                    "crashed": true
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 1.5708,
+                    "intention": "CRASHED",
+                    "crashed": true
+                },
+                {
+                    "id": "C",
+                    "position": {
+                        "x": 430,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -2,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": "Emergency stop!",
+                    "crashed": false
+                },
+                {
+                    "id": "D",
+                    "position": {
+                        "x": 400,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": -1.5708,
+                    "intention": "CRASHED",
+                    "crashed": true
+                }
+            ],
+            "traffic_light": "FLASHING_RED",
+            "log": "SYSTEM: Simulation ended - multi-vehicle collision due to lack of AI coordination"
+        }
+    ],
+    "analysis": {
+        "collision_cause": "Without intention sharing, all 4 vehicles entered the intersection simultaneously with no awareness of each other",
+        "ai_comparison": "With AI coordination, vehicles would have negotiated priority and passed safely one at a time",
+        "safety_recommendation": "V2V intention sharing is critical for multi-vehicle intersection scenarios"
+    }
+}

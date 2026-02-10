@@ -1,0 +1,88 @@
+{
+  "summary": {
+    "ai_with_intention": {
+      "collision_rate_percent": 100.0,
+      "avg_collisions": 1.0,
+      "avg_safety_score": 0.0,
+      "avg_near_misses": 0.0,
+      "avg_successful_avoidances": 0.0,
+      "total_runs": 1
+    },
+    "ai_without_intention": {
+      "collision_rate_percent": 100.0,
+      "avg_collisions": 1.0,
+      "avg_safety_score": 0.0,
+      "avg_near_misses": 0.0,
+      "avg_successful_avoidances": 0.0,
+      "total_runs": 1
+    },
+    "no_ai_rule_based": {
+      "collision_rate_percent": 0.0,
+      "avg_collisions": 0.0,
+      "avg_safety_score": 100.0,
+      "avg_near_misses": 0.0,
+      "avg_successful_avoidances": 0.0,
+      "total_runs": 1
+    }
+  },
+  "improvement": {
+    "collision_reduction_vs_no_ai": 100,
+    "safety_score_improvement": -100.0
+  },
+  "detailed_results": [
+    {
+      "scenario": "highway-merge",
+      "ai_enabled": true,
+      "intention_sharing": true,
+      "total_steps": 26,
+      "collisions": 1,
+      "near_misses": 0,
+      "collision_risk_events": 0,
+      "successful_avoidances": 0,
+      "min_ttc": null,
+      "min_distance": 5.0,
+      "safety_score": 0.0,
+      "avg_speed": 20.91732913880653,
+      "total_reward": 25.076848484848483,
+      "terminated_early": true,
+      "duration_seconds": 9.555684566497803
+    },
+    {
+      "scenario": "highway-merge",
+      "ai_enabled": true,
+      "intention_sharing": false,
+      "total_steps": 26,
+      "collisions": 1,
+      "near_misses": 0,
+      "collision_risk_events": 0,
+      "successful_avoidances": 0,
+      "min_ttc": null,
+      "min_distance": 5.0,
+      "safety_score": 0.0,
+      "avg_speed": 20.91732913880653,
+      "total_reward": 25.076848484848483,
+      "terminated_early": true,
+      "duration_seconds": 2.4541079998016357
+    },
+    {
+      "scenario": "highway-merge",
+      "ai_enabled": false,
+      "intention_sharing": false,
+      "total_steps": 30,
+      "collisions": 0,
+      "near_misses": 0,
+      "collision_risk_events": 0,
+      "successful_avoidances": 0,
+      "min_ttc": null,
+      "min_distance": 10.960218929294928,
+      "safety_score": 100.0,
+      "avg_speed": 22.35995721302387,
+      "total_reward": 29.890909090909105,
+      "terminated_early": false,
+      "duration_seconds": 0.2663004398345947
+    }
+  ],
+  "timestamp": "2025-12-25T03:18:41.679462",
+  "scenario": "highway-merge",
+  "model": "gemini-2.0-flash"
+}

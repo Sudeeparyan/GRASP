@@ -1,0 +1,4144 @@
+{
+    "scenario": "jaywalker",
+    "mode": "with_ai",
+    "description": "AI-enabled collision avoidance",
+    "total_steps": 100,
+    "outcome": {
+        "collision": false,
+        "safety_score": 100,
+        "avg_speed": 2.181,
+        "near_misses": 0,
+        "coordination_events": 21
+    },
+    "initial_state": {
+        "vehicles": [
+            {
+                "id": "V1",
+                "type": "CAV",
+                "position": {
+                    "x": 351.52,
+                    "y": 400.0
+                },
+                "velocity": {
+                    "vx": 15.2,
+                    "vy": 0
+                },
+                "speed": 15.2,
+                "decision": {
+                    "action": "accelerate",
+                    "acceleration": 2.0,
+                    "steering": 0.0,
+                    "intention": "reaching_target_speed",
+                    "reasoning": "CLEAR: accelerating to target speed"
+                }
+            },
+            {
+                "id": "P1",
+                "type": "VRU",
+                "position": {
+                    "x": 400,
+                    "y": 403
+                },
+                "velocity": {
+                    "vx": 0,
+                    "vy": -1
+                },
+                "speed": 1,
+                "decision": {}
+            }
+        ]
+    },
+    "trajectory": [
+        {
+            "step": 0,
+            "time": 0.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 351.52,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.2,
+                        "vy": 0
+                    },
+                    "speed": 15.2,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 1,
+            "time": 0.1,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 353.06,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.399999999999999,
+                        "vy": 0
+                    },
+                    "speed": 15.399999999999999,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 2,
+            "time": 0.2,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 354.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.599999999999998,
+                        "vy": 0
+                    },
+                    "speed": 15.599999999999998,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 3,
+            "time": 0.30000000000000004,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 356.12,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.999999999999998,
+                        "vy": 0
+                    },
+                    "speed": 14.999999999999998,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=45.4m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 4,
+            "time": 0.4,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 357.56,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.399999999999999,
+                        "vy": 0
+                    },
+                    "speed": 14.399999999999999,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=43.9m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 5,
+            "time": 0.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 358.94,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.799999999999999,
+                        "vy": 0
+                    },
+                    "speed": 13.799999999999999,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=42.4m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 6,
+            "time": 0.6000000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 360.26,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.2,
+                        "vy": 0
+                    },
+                    "speed": 13.2,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=41.1m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 7,
+            "time": 0.7000000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 361.52,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.6,
+                        "vy": 0
+                    },
+                    "speed": 12.6,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=39.7m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 8,
+            "time": 0.8,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 362.71999999999997,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.0,
+                        "vy": 0
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=38.5m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 9,
+            "time": 0.9,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 363.85999999999996,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.4,
+                        "vy": 0
+                    },
+                    "speed": 11.4,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=37.3m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 10,
+            "time": 1.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 364.93999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 10.8,
+                        "vy": 0
+                    },
+                    "speed": 10.8,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=36.1m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 11,
+            "time": 1.1,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 366.03999999999996,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.0,
+                        "vy": 0
+                    },
+                    "speed": 11.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 12,
+            "time": 1.2000000000000002,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 367.08,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 10.4,
+                        "vy": 0
+                    },
+                    "speed": 10.4,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=34.0m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 13,
+            "time": 1.3,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 368.06,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 9.8,
+                        "vy": 0
+                    },
+                    "speed": 9.8,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=32.9m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 14,
+            "time": 1.4000000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 368.98,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 9.200000000000001,
+                        "vy": 0
+                    },
+                    "speed": 9.200000000000001,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=31.9m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 15,
+            "time": 1.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 369.92,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 9.4,
+                        "vy": 0
+                    },
+                    "speed": 9.4,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 16,
+            "time": 1.6,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 370.8,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 8.8,
+                        "vy": 0
+                    },
+                    "speed": 8.8,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=30.1m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 17,
+            "time": 1.7000000000000002,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 371.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 8.200000000000001,
+                        "vy": 0
+                    },
+                    "speed": 8.200000000000001,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=29.2m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 18,
+            "time": 1.8,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 372.38,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.600000000000001,
+                        "vy": 0
+                    },
+                    "speed": 7.600000000000001,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=28.4m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 19,
+            "time": 1.9000000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 373.15999999999997,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.800000000000002,
+                        "vy": 0
+                    },
+                    "speed": 7.800000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 20,
+            "time": 2.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 373.88,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.200000000000001,
+                        "vy": 0
+                    },
+                    "speed": 7.200000000000001,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=26.8m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 21,
+            "time": 2.1,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 374.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.400000000000001,
+                        "vy": 0
+                    },
+                    "speed": 7.400000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 22,
+            "time": 2.2,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 375.3,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 6.800000000000001,
+                        "vy": 0
+                    },
+                    "speed": 6.800000000000001,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=25.4m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 23,
+            "time": 2.3000000000000003,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 375.92,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 6.200000000000001,
+                        "vy": 0
+                    },
+                    "speed": 6.200000000000001,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=24.7m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 24,
+            "time": 2.4000000000000004,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 376.56,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 6.400000000000001,
+                        "vy": 0
+                    },
+                    "speed": 6.400000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 25,
+            "time": 2.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 377.14,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 5.800000000000001,
+                        "vy": 0
+                    },
+                    "speed": 5.800000000000001,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=23.4m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 26,
+            "time": 2.6,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 377.74,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 6.000000000000001,
+                        "vy": 0
+                    },
+                    "speed": 6.000000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 27,
+            "time": 2.7,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 378.28000000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 5.4,
+                        "vy": 0
+                    },
+                    "speed": 5.4,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=22.3m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 28,
+            "time": 2.8000000000000003,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 378.84000000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 5.6000000000000005,
+                        "vy": 0
+                    },
+                    "speed": 5.6000000000000005,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 29,
+            "time": 2.9000000000000004,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 379.34000000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 5.0,
+                        "vy": 0
+                    },
+                    "speed": 5.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=21.2m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 30,
+            "time": 3.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 379.86,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 5.2,
+                        "vy": 0
+                    },
+                    "speed": 5.2,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 31,
+            "time": 3.1,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 380.32,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 4.6,
+                        "vy": 0
+                    },
+                    "speed": 4.6,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=20.1m"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 32,
+            "time": 3.2,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 380.75,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 4.3,
+                        "vy": 0
+                    },
+                    "speed": 4.3,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=19.7m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 33,
+            "time": 3.3000000000000003,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 381.15,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 4.0,
+                        "vy": 0
+                    },
+                    "speed": 4.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=19.2m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 34,
+            "time": 3.4000000000000004,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 381.52,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 3.7,
+                        "vy": 0
+                    },
+                    "speed": 3.7,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=18.9m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 35,
+            "time": 3.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 381.85999999999996,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 3.4000000000000004,
+                        "vy": 0
+                    },
+                    "speed": 3.4000000000000004,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=18.5m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 36,
+            "time": 3.6,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 382.16999999999996,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 3.1000000000000005,
+                        "vy": 0
+                    },
+                    "speed": 3.1000000000000005,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=18.1m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 37,
+            "time": 3.7,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 382.44999999999993,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 2.8000000000000007,
+                        "vy": 0
+                    },
+                    "speed": 2.8000000000000007,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=17.8m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 38,
+            "time": 3.8000000000000003,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 382.69999999999993,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 2.500000000000001,
+                        "vy": 0
+                    },
+                    "speed": 2.500000000000001,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=17.6m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 39,
+            "time": 3.9000000000000004,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 382.91999999999996,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 2.200000000000001,
+                        "vy": 0
+                    },
+                    "speed": 2.200000000000001,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=17.3m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 40,
+            "time": 4.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.10999999999996,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.900000000000001,
+                        "vy": 0
+                    },
+                    "speed": 1.900000000000001,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=17.1m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 41,
+            "time": 4.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.27,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.600000000000001,
+                        "vy": 0
+                    },
+                    "speed": 1.600000000000001,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.9m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 42,
+            "time": 4.2,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.4,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.300000000000001,
+                        "vy": 0
+                    },
+                    "speed": 1.300000000000001,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.7m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 43,
+            "time": 4.3,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.5,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.0000000000000009,
+                        "vy": 0
+                    },
+                    "speed": 1.0000000000000009,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.6m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 44,
+            "time": 4.4,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.57,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0.7000000000000008,
+                        "vy": 0
+                    },
+                    "speed": 0.7000000000000008,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.5m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 45,
+            "time": 4.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.61,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0.4000000000000008,
+                        "vy": 0
+                    },
+                    "speed": 0.4000000000000008,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 46,
+            "time": 4.6000000000000005,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0.10000000000000075,
+                        "vy": 0
+                    },
+                    "speed": 0.10000000000000075,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 47,
+            "time": 4.7,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 48,
+            "time": 4.800000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 49,
+            "time": 4.9,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 50,
+            "time": 5.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 51,
+            "time": 5.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 52,
+            "time": 5.2,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 53,
+            "time": 5.300000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 54,
+            "time": 5.4,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 55,
+            "time": 5.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 56,
+            "time": 5.6000000000000005,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 57,
+            "time": 5.7,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 58,
+            "time": 5.800000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 59,
+            "time": 5.9,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 60,
+            "time": 6.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 61,
+            "time": 6.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 62,
+            "time": 6.2,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 63,
+            "time": 6.300000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 64,
+            "time": 6.4,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 65,
+            "time": 6.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 66,
+            "time": 6.6000000000000005,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 67,
+            "time": 6.7,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 68,
+            "time": 6.800000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 69,
+            "time": 6.9,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 70,
+            "time": 7.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 71,
+            "time": 7.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 72,
+            "time": 7.2,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 73,
+            "time": 7.300000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 74,
+            "time": 7.4,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 75,
+            "time": 7.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 76,
+            "time": 7.6000000000000005,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 77,
+            "time": 7.7,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 78,
+            "time": 7.800000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 79,
+            "time": 7.9,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 80,
+            "time": 8.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 81,
+            "time": 8.1,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 82,
+            "time": 8.200000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 83,
+            "time": 8.3,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 84,
+            "time": 8.4,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 85,
+            "time": 8.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 86,
+            "time": 8.6,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 87,
+            "time": 8.700000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 88,
+            "time": 8.8,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 89,
+            "time": 8.9,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 90,
+            "time": 9.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 91,
+            "time": 9.1,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 92,
+            "time": 9.200000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 93,
+            "time": 9.3,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 94,
+            "time": 9.4,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 95,
+            "time": 9.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 96,
+            "time": 9.600000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 97,
+            "time": 9.700000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 98,
+            "time": 9.8,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 99,
+            "time": 9.9,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.4m, slowing"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 403
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        }
+    ],
+    "reasoning_log": [
+        "[V1] CRITICAL: TTC=2.5s, dist=45.4m",
+        "[V1] CRITICAL: TTC=2.5s, dist=43.9m",
+        "[V1] CRITICAL: TTC=2.5s, dist=42.4m",
+        "[V1] CRITICAL: TTC=2.5s, dist=41.1m",
+        "[V1] CRITICAL: TTC=2.5s, dist=39.7m",
+        "[V1] CRITICAL: TTC=2.5s, dist=38.5m",
+        "[V1] CRITICAL: TTC=2.5s, dist=37.3m",
+        "[V1] CRITICAL: TTC=2.5s, dist=36.1m",
+        "[V1] CRITICAL: TTC=2.5s, dist=34.0m",
+        "[V1] CRITICAL: TTC=2.5s, dist=32.9m",
+        "[V1] CRITICAL: TTC=2.5s, dist=31.9m",
+        "[V1] CRITICAL: TTC=2.5s, dist=30.1m",
+        "[V1] CRITICAL: TTC=2.5s, dist=29.2m",
+        "[V1] CRITICAL: TTC=2.5s, dist=28.4m",
+        "[V1] CRITICAL: TTC=2.5s, dist=26.8m",
+        "[V1] CRITICAL: TTC=2.5s, dist=25.4m",
+        "[V1] CRITICAL: TTC=2.5s, dist=24.7m",
+        "[V1] CRITICAL: TTC=2.5s, dist=23.4m",
+        "[V1] CRITICAL: TTC=2.5s, dist=22.3m",
+        "[V1] CRITICAL: TTC=2.5s, dist=21.2m",
+        "[V1] CRITICAL: TTC=2.5s, dist=20.1m",
+        "[V1] CAUTION: dist=19.7m, slowing",
+        "[V1] CAUTION: dist=19.2m, slowing",
+        "[V1] CAUTION: dist=18.9m, slowing",
+        "[V1] CAUTION: dist=18.5m, slowing",
+        "[V1] CAUTION: dist=18.1m, slowing",
+        "[V1] CAUTION: dist=17.8m, slowing",
+        "[V1] CAUTION: dist=17.6m, slowing",
+        "[V1] CAUTION: dist=17.3m, slowing",
+        "[V1] CAUTION: dist=17.1m, slowing",
+        "[V1] CAUTION: dist=16.9m, slowing",
+        "[V1] CAUTION: dist=16.7m, slowing",
+        "[V1] CAUTION: dist=16.6m, slowing",
+        "[V1] CAUTION: dist=16.5m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing",
+        "[V1] CAUTION: dist=16.4m, slowing"
+    ]
+}

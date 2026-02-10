@@ -1,0 +1,3004 @@
+{
+    "scenario": "intersection",
+    "mode": "without_ai",
+    "description": "No AI collision avoidance",
+    "total_steps": 64,
+    "outcome": {
+        "collision": true,
+        "safety_score": 0.0,
+        "avg_speed": 18.918966617245776,
+        "near_misses": 6,
+        "coordination_events": 0
+    },
+    "initial_state": {
+        "vehicles": [
+            {
+                "id": "V1",
+                "type": "CAV",
+                "position": {
+                    "x": 321.23,
+                    "y": 400.0
+                },
+                "velocity": {
+                    "vx": 12.3,
+                    "vy": 0
+                },
+                "speed": 12.3,
+                "decision": {
+                    "action": "accelerate",
+                    "acceleration": 3.0,
+                    "steering": 0.0,
+                    "intention": "not_checking",
+                    "reasoning": "Distracted - accelerating"
+                }
+            },
+            {
+                "id": "V2",
+                "type": "CAV",
+                "position": {
+                    "x": 400.03,
+                    "y": 478.8
+                },
+                "velocity": {
+                    "vx": 0.30000000000000004,
+                    "vy": -12
+                },
+                "speed": 12.003749414245535,
+                "decision": {
+                    "action": "accelerate",
+                    "acceleration": 3.0,
+                    "steering": 0.0,
+                    "intention": "not_checking",
+                    "reasoning": "Distracted - accelerating"
+                }
+            }
+        ]
+    },
+    "trajectory": [
+        {
+            "step": 0,
+            "time": 0.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 321.23,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.3,
+                        "vy": 0
+                    },
+                    "speed": 12.3,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.03,
+                        "y": 478.8
+                    },
+                    "velocity": {
+                        "vx": 0.30000000000000004,
+                        "vy": -12
+                    },
+                    "speed": 12.003749414245535,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 1,
+            "time": 0.1,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 322.49,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.600000000000001,
+                        "vy": 0
+                    },
+                    "speed": 12.600000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.09,
+                        "y": 477.6
+                    },
+                    "velocity": {
+                        "vx": 0.6000000000000001,
+                        "vy": -12
+                    },
+                    "speed": 12.014990636700473,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 2,
+            "time": 0.2,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 323.78000000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.900000000000002,
+                        "vy": 0
+                    },
+                    "speed": 12.900000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.17999999999995,
+                        "y": 476.40000000000003
+                    },
+                    "velocity": {
+                        "vx": 0.9000000000000001,
+                        "vy": -12
+                    },
+                    "speed": 12.033702672078947,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 3,
+            "time": 0.30000000000000004,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 325.1,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.200000000000003,
+                        "vy": 0
+                    },
+                    "speed": 13.200000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.29999999999995,
+                        "y": 475.20000000000005
+                    },
+                    "velocity": {
+                        "vx": 1.2000000000000002,
+                        "vy": -12
+                    },
+                    "speed": 12.059850745345068,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 4,
+            "time": 0.4,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 326.45000000000005,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.500000000000004,
+                        "vy": 0
+                    },
+                    "speed": 13.500000000000004,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.44999999999993,
+                        "y": 474.00000000000006
+                    },
+                    "velocity": {
+                        "vx": 1.5000000000000002,
+                        "vy": -12
+                    },
+                    "speed": 12.093386622447824,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 5,
+            "time": 0.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 327.83000000000004,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.800000000000004,
+                        "vy": 0
+                    },
+                    "speed": 13.800000000000004,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.62999999999994,
+                        "y": 472.80000000000007
+                    },
+                    "velocity": {
+                        "vx": 1.8000000000000003,
+                        "vy": -12
+                    },
+                    "speed": 12.134249049694011,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 6,
+            "time": 0.6000000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 329.24000000000007,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.100000000000005,
+                        "vy": 0
+                    },
+                    "speed": 14.100000000000005,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.8399999999999,
+                        "y": 471.6000000000001
+                    },
+                    "velocity": {
+                        "vx": 2.1000000000000005,
+                        "vy": -12
+                    },
+                    "speed": 12.182364302548171,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 7,
+            "time": 0.7000000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 330.68000000000006,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.400000000000006,
+                        "vy": 0
+                    },
+                    "speed": 14.400000000000006,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "speeding",
+                        "reasoning": "Accelerating aggressively"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.0799999999999,
+                        "y": 470.4000000000001
+                    },
+                    "velocity": {
+                        "vx": 2.4000000000000004,
+                        "vy": -12
+                    },
+                    "speed": 12.237646832622683,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "speeding",
+                        "reasoning": "Accelerating aggressively"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 8,
+            "time": 0.8,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 332.1500000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.700000000000006,
+                        "vy": 0
+                    },
+                    "speed": 14.700000000000006,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.3499999999999,
+                        "y": 469.2000000000001
+                    },
+                    "velocity": {
+                        "vx": 2.7,
+                        "vy": -12
+                    },
+                    "speed": 12.299999999999999,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 9,
+            "time": 0.9,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 333.6500000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.000000000000007,
+                        "vy": 0
+                    },
+                    "speed": 15.000000000000007,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.6499999999999,
+                        "y": 468.0000000000001
+                    },
+                    "velocity": {
+                        "vx": 3.0,
+                        "vy": -12
+                    },
+                    "speed": 12.36931687685298,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 10,
+            "time": 1.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 335.18000000000006,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.300000000000008,
+                        "vy": 0
+                    },
+                    "speed": 15.300000000000008,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.9799999999999,
+                        "y": 466.8000000000001
+                    },
+                    "velocity": {
+                        "vx": 3.3,
+                        "vy": -12
+                    },
+                    "speed": 12.445481107614924,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 11,
+            "time": 1.1,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 336.74000000000007,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.600000000000009,
+                        "vy": 0
+                    },
+                    "speed": 15.600000000000009,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.3399999999999,
+                        "y": 465.60000000000014
+                    },
+                    "velocity": {
+                        "vx": 3.5999999999999996,
+                        "vy": -12
+                    },
+                    "speed": 12.52836781069266,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 12,
+            "time": 1.2000000000000002,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 338.33000000000004,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.90000000000001,
+                        "vy": 0
+                    },
+                    "speed": 15.90000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.7299999999999,
+                        "y": 464.40000000000015
+                    },
+                    "velocity": {
+                        "vx": 3.8999999999999995,
+                        "vy": -12
+                    },
+                    "speed": 12.617844506887854,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 13,
+            "time": 1.3,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 339.95000000000005,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 16.20000000000001,
+                        "vy": 0
+                    },
+                    "speed": 16.20000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.1499999999999,
+                        "y": 463.20000000000016
+                    },
+                    "velocity": {
+                        "vx": 4.199999999999999,
+                        "vy": -12
+                    },
+                    "speed": 12.713772060250253,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 14,
+            "time": 1.4000000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 341.6,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 16.50000000000001,
+                        "vy": 0
+                    },
+                    "speed": 16.50000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.5999999999999,
+                        "y": 462.00000000000017
+                    },
+                    "velocity": {
+                        "vx": 4.499999999999999,
+                        "vy": -12
+                    },
+                    "speed": 12.816005617976296,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 15,
+            "time": 1.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 343.28000000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 16.80000000000001,
+                        "vy": 0
+                    },
+                    "speed": 16.80000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "speeding",
+                        "reasoning": "Accelerating aggressively"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 404.0799999999999,
+                        "y": 460.8000000000002
+                    },
+                    "velocity": {
+                        "vx": 4.799999999999999,
+                        "vy": -12
+                    },
+                    "speed": 12.924395537122809,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "speeding",
+                        "reasoning": "Accelerating aggressively"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 16,
+            "time": 1.6,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 344.99,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 17.100000000000012,
+                        "vy": 0
+                    },
+                    "speed": 17.100000000000012,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 404.5899999999999,
+                        "y": 459.6000000000002
+                    },
+                    "velocity": {
+                        "vx": 5.099999999999999,
+                        "vy": -12
+                    },
+                    "speed": 13.038788287260438,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 17,
+            "time": 1.7000000000000002,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 346.73,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 17.400000000000013,
+                        "vy": 0
+                    },
+                    "speed": 17.400000000000013,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 405.12999999999994,
+                        "y": 458.4000000000002
+                    },
+                    "velocity": {
+                        "vx": 5.399999999999999,
+                        "vy": -12
+                    },
+                    "speed": 13.159027319676785,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 18,
+            "time": 1.8,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 348.5,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 17.700000000000014,
+                        "vy": 0
+                    },
+                    "speed": 17.700000000000014,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 405.69999999999993,
+                        "y": 457.2000000000002
+                    },
+                    "velocity": {
+                        "vx": 5.699999999999998,
+                        "vy": -12
+                    },
+                    "speed": 13.284953895290716,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 19,
+            "time": 1.9000000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 350.3,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 18.000000000000014,
+                        "vy": 0
+                    },
+                    "speed": 18.000000000000014,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 406.29999999999995,
+                        "y": 456.0000000000002
+                    },
+                    "velocity": {
+                        "vx": 5.999999999999998,
+                        "vy": -12
+                    },
+                    "speed": 13.416407864998737,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 20,
+            "time": 2.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 352.13,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 18.300000000000015,
+                        "vy": 0
+                    },
+                    "speed": 18.300000000000015,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 406.92999999999995,
+                        "y": 454.80000000000024
+                    },
+                    "velocity": {
+                        "vx": 6.299999999999998,
+                        "vy": -12
+                    },
+                    "speed": 13.55322839769182,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 21,
+            "time": 2.1,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 353.99,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 18.600000000000016,
+                        "vy": 0
+                    },
+                    "speed": 18.600000000000016,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 407.59,
+                        "y": 453.60000000000025
+                    },
+                    "velocity": {
+                        "vx": 6.599999999999998,
+                        "vy": -12
+                    },
+                    "speed": 13.695254652615992,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 22,
+            "time": 2.2,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 355.88,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 18.900000000000016,
+                        "vy": 0
+                    },
+                    "speed": 18.900000000000016,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 408.28,
+                        "y": 452.40000000000026
+                    },
+                    "velocity": {
+                        "vx": 6.899999999999998,
+                        "vy": -12
+                    },
+                    "speed": 13.842326394071192,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 23,
+            "time": 2.3000000000000003,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 357.8,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 19.200000000000017,
+                        "vy": 0
+                    },
+                    "speed": 19.200000000000017,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "speeding",
+                        "reasoning": "Accelerating aggressively"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.0,
+                        "y": 451.2000000000003
+                    },
+                    "velocity": {
+                        "vx": 7.1999999999999975,
+                        "vy": -12
+                    },
+                    "speed": 13.99428454762872,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "speeding",
+                        "reasoning": "Accelerating aggressively"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 24,
+            "time": 2.4000000000000004,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 359.75,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 19.500000000000018,
+                        "vy": 0
+                    },
+                    "speed": 19.500000000000018,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.75,
+                        "y": 450.0000000000003
+                    },
+                    "velocity": {
+                        "vx": 7.499999999999997,
+                        "vy": -12
+                    },
+                    "speed": 14.150971698084904,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 25,
+            "time": 2.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 361.73,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 19.80000000000002,
+                        "vy": 0
+                    },
+                    "speed": 19.80000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 410.53,
+                        "y": 448.8000000000003
+                    },
+                    "velocity": {
+                        "vx": 7.799999999999997,
+                        "vy": -12
+                    },
+                    "speed": 14.312232530251874,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 26,
+            "time": 2.6,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 363.74,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 20.10000000000002,
+                        "vy": 0
+                    },
+                    "speed": 20.10000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 411.34,
+                        "y": 447.6000000000003
+                    },
+                    "velocity": {
+                        "vx": 8.099999999999998,
+                        "vy": -12
+                    },
+                    "speed": 14.477914214416383,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 27,
+            "time": 2.7,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 365.78000000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 20.40000000000002,
+                        "vy": 0
+                    },
+                    "speed": 20.40000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 412.17999999999995,
+                        "y": 446.4000000000003
+                    },
+                    "velocity": {
+                        "vx": 8.399999999999999,
+                        "vy": -12
+                    },
+                    "speed": 14.647866738880442,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 28,
+            "time": 2.8000000000000003,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 367.85,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 20.70000000000002,
+                        "vy": 0
+                    },
+                    "speed": 20.70000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 413.04999999999995,
+                        "y": 445.20000000000033
+                    },
+                    "velocity": {
+                        "vx": 8.7,
+                        "vy": -12
+                    },
+                    "speed": 14.82194319244275,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 29,
+            "time": 2.9000000000000004,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 369.95000000000005,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 21.00000000000002,
+                        "vy": 0
+                    },
+                    "speed": 21.00000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 413.94999999999993,
+                        "y": 444.00000000000034
+                    },
+                    "velocity": {
+                        "vx": 9.0,
+                        "vy": -12
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 30,
+            "time": 3.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 372.08000000000004,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 21.300000000000022,
+                        "vy": 0
+                    },
+                    "speed": 21.300000000000022,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 414.87999999999994,
+                        "y": 442.80000000000035
+                    },
+                    "velocity": {
+                        "vx": 9.3,
+                        "vy": -12
+                    },
+                    "speed": 15.181897114655994,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 31,
+            "time": 3.1,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 374.24000000000007,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 21.600000000000023,
+                        "vy": 0
+                    },
+                    "speed": 21.600000000000023,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "speeding",
+                        "reasoning": "Accelerating aggressively"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 415.8399999999999,
+                        "y": 441.60000000000036
+                    },
+                    "velocity": {
+                        "vx": 9.600000000000001,
+                        "vy": -12
+                    },
+                    "speed": 15.367498169838838,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "speeding",
+                        "reasoning": "Accelerating aggressively"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 32,
+            "time": 3.2,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 376.43000000000006,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 21.900000000000023,
+                        "vy": 0
+                    },
+                    "speed": 21.900000000000023,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 416.8299999999999,
+                        "y": 440.4000000000004
+                    },
+                    "velocity": {
+                        "vx": 9.900000000000002,
+                        "vy": -12
+                    },
+                    "speed": 15.556670594957009,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 33,
+            "time": 3.3000000000000003,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 378.6500000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 22.200000000000024,
+                        "vy": 0
+                    },
+                    "speed": 22.200000000000024,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 417.8499999999999,
+                        "y": 439.2000000000004
+                    },
+                    "velocity": {
+                        "vx": 10.200000000000003,
+                        "vy": -12
+                    },
+                    "speed": 15.749285698088027,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 34,
+            "time": 3.4000000000000004,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 380.9000000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 22.500000000000025,
+                        "vy": 0
+                    },
+                    "speed": 22.500000000000025,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 418.8999999999999,
+                        "y": 438.0000000000004
+                    },
+                    "velocity": {
+                        "vx": 10.500000000000004,
+                        "vy": -12
+                    },
+                    "speed": 15.945218719101977,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 35,
+            "time": 3.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.1800000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 22.800000000000026,
+                        "vy": 0
+                    },
+                    "speed": 22.800000000000026,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 419.9799999999999,
+                        "y": 436.8000000000004
+                    },
+                    "velocity": {
+                        "vx": 10.800000000000004,
+                        "vy": -12
+                    },
+                    "speed": 16.144348856488456,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 36,
+            "time": 3.6,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 385.4900000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 23.100000000000026,
+                        "vy": 0
+                    },
+                    "speed": 23.100000000000026,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 421.0899999999999,
+                        "y": 435.6000000000004
+                    },
+                    "velocity": {
+                        "vx": 11.100000000000005,
+                        "vy": -12
+                    },
+                    "speed": 16.346559270990337,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 37,
+            "time": 3.7,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 387.8300000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 23.400000000000027,
+                        "vy": 0
+                    },
+                    "speed": 23.400000000000027,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 422.2299999999999,
+                        "y": 434.40000000000043
+                    },
+                    "velocity": {
+                        "vx": 11.400000000000006,
+                        "vy": -12
+                    },
+                    "speed": 16.55173706896047,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 38,
+            "time": 3.8000000000000003,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 390.2000000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 23.700000000000028,
+                        "vy": 0
+                    },
+                    "speed": 23.700000000000028,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 423.3999999999999,
+                        "y": 433.20000000000044
+                    },
+                    "velocity": {
+                        "vx": 11.700000000000006,
+                        "vy": -12
+                    },
+                    "speed": 16.75977326815611,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 39,
+            "time": 3.9000000000000004,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 392.6000000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 24.00000000000003,
+                        "vy": 0
+                    },
+                    "speed": 24.00000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "speeding",
+                        "reasoning": "Accelerating aggressively"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 424.5999999999999,
+                        "y": 432.00000000000045
+                    },
+                    "velocity": {
+                        "vx": 12.000000000000007,
+                        "vy": -12
+                    },
+                    "speed": 16.970562748477146,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "speeding",
+                        "reasoning": "Accelerating aggressively"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 40,
+            "time": 4.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 395.0300000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 24.30000000000003,
+                        "vy": 0
+                    },
+                    "speed": 24.30000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 425.8299999999999,
+                        "y": 430.80000000000047
+                    },
+                    "velocity": {
+                        "vx": 12.300000000000008,
+                        "vy": -12
+                    },
+                    "speed": 17.18400418994363,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 41,
+            "time": 4.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 397.49000000000007,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 24.60000000000003,
+                        "vy": 0
+                    },
+                    "speed": 24.60000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 427.0899999999999,
+                        "y": 429.6000000000005
+                    },
+                    "velocity": {
+                        "vx": 12.600000000000009,
+                        "vy": -12
+                    },
+                    "speed": 17.400000000000006,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 42,
+            "time": 4.2,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 399.9800000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 24.90000000000003,
+                        "vy": 0
+                    },
+                    "speed": 24.90000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 428.37999999999994,
+                        "y": 428.4000000000005
+                    },
+                    "velocity": {
+                        "vx": 12.90000000000001,
+                        "vy": -12
+                    },
+                    "speed": 17.618456232031235,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 43,
+            "time": 4.3,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.50000000000006,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 25.20000000000003,
+                        "vy": 0
+                    },
+                    "speed": 25.20000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 429.69999999999993,
+                        "y": 427.2000000000005
+                    },
+                    "velocity": {
+                        "vx": 13.20000000000001,
+                        "vy": -12
+                    },
+                    "speed": 17.839282496782214,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 44,
+            "time": 4.4,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 405.05000000000007,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 25.500000000000032,
+                        "vy": 0
+                    },
+                    "speed": 25.500000000000032,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 431.04999999999995,
+                        "y": 426.0000000000005
+                    },
+                    "velocity": {
+                        "vx": 13.50000000000001,
+                        "vy": -12
+                    },
+                    "speed": 18.062391868188453,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 45,
+            "time": 4.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 407.63000000000005,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 25.800000000000033,
+                        "vy": 0
+                    },
+                    "speed": 25.800000000000033,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 432.42999999999995,
+                        "y": 424.8000000000005
+                    },
+                    "velocity": {
+                        "vx": 13.800000000000011,
+                        "vy": -12
+                    },
+                    "speed": 18.287700784953813,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 46,
+            "time": 4.6000000000000005,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 410.24000000000007,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 26.100000000000033,
+                        "vy": 0
+                    },
+                    "speed": 26.100000000000033,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 433.84,
+                        "y": 423.60000000000053
+                    },
+                    "velocity": {
+                        "vx": 14.100000000000012,
+                        "vy": -12
+                    },
+                    "speed": 18.515128949051377,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 47,
+            "time": 4.7,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 412.88000000000005,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 26.400000000000034,
+                        "vy": 0
+                    },
+                    "speed": 26.400000000000034,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "speeding",
+                        "reasoning": "Accelerating aggressively"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 435.28,
+                        "y": 422.40000000000055
+                    },
+                    "velocity": {
+                        "vx": 14.400000000000013,
+                        "vy": -12
+                    },
+                    "speed": 18.74459922217598,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "speeding",
+                        "reasoning": "Accelerating aggressively"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 48,
+            "time": 4.800000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 415.55000000000007,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 26.700000000000035,
+                        "vy": 0
+                    },
+                    "speed": 26.700000000000035,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 436.75,
+                        "y": 421.20000000000056
+                    },
+                    "velocity": {
+                        "vx": 14.700000000000014,
+                        "vy": -12
+                    },
+                    "speed": 18.976037521042173,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 49,
+            "time": 4.9,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 418.25000000000006,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 27.000000000000036,
+                        "vy": 0
+                    },
+                    "speed": 27.000000000000036,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 438.25,
+                        "y": 420.00000000000057
+                    },
+                    "velocity": {
+                        "vx": 15.000000000000014,
+                        "vy": -12
+                    },
+                    "speed": 19.209372712298556,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 50,
+            "time": 5.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 420.9800000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 27.300000000000036,
+                        "vy": 0
+                    },
+                    "speed": 27.300000000000036,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 439.78000000000003,
+                        "y": 418.8000000000006
+                    },
+                    "velocity": {
+                        "vx": 15.300000000000015,
+                        "vy": -12
+                    },
+                    "speed": 19.444536507718574,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 51,
+            "time": 5.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 423.74000000000007,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 27.600000000000037,
+                        "vy": 0
+                    },
+                    "speed": 27.600000000000037,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 441.34000000000003,
+                        "y": 417.6000000000006
+                    },
+                    "velocity": {
+                        "vx": 15.600000000000016,
+                        "vy": -12
+                    },
+                    "speed": 19.681463360228083,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 52,
+            "time": 5.2,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 426.5300000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 27.900000000000038,
+                        "vy": 0
+                    },
+                    "speed": 27.900000000000038,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 442.93,
+                        "y": 416.4000000000006
+                    },
+                    "velocity": {
+                        "vx": 15.900000000000016,
+                        "vy": -12
+                    },
+                    "speed": 19.92009036124085,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 53,
+            "time": 5.300000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 429.3500000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 28.20000000000004,
+                        "vy": 0
+                    },
+                    "speed": 28.20000000000004,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 444.55,
+                        "y": 415.2000000000006
+                    },
+                    "velocity": {
+                        "vx": 16.200000000000017,
+                        "vy": -12
+                    },
+                    "speed": 20.160357139693744,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 54,
+            "time": 5.4,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 432.2000000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 28.50000000000004,
+                        "vy": 0
+                    },
+                    "speed": 28.50000000000004,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 446.2,
+                        "y": 414.0000000000006
+                    },
+                    "velocity": {
+                        "vx": 16.500000000000018,
+                        "vy": -12
+                    },
+                    "speed": 20.40220576310318,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 55,
+            "time": 5.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 435.0800000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 28.80000000000004,
+                        "vy": 0
+                    },
+                    "speed": 28.80000000000004,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "speeding",
+                        "reasoning": "Accelerating aggressively"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 447.88,
+                        "y": 412.80000000000064
+                    },
+                    "velocity": {
+                        "vx": 16.80000000000002,
+                        "vy": -12
+                    },
+                    "speed": 20.64558064090232,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "speeding",
+                        "reasoning": "Accelerating aggressively"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 56,
+            "time": 5.6000000000000005,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 437.9900000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 29.10000000000004,
+                        "vy": 0
+                    },
+                    "speed": 29.10000000000004,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 449.59,
+                        "y": 411.60000000000065
+                    },
+                    "velocity": {
+                        "vx": 17.10000000000002,
+                        "vy": -12
+                    },
+                    "speed": 20.890428430264436,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 57,
+            "time": 5.7,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 440.9300000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 29.40000000000004,
+                        "vy": 0
+                    },
+                    "speed": 29.40000000000004,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 451.33,
+                        "y": 410.40000000000066
+                    },
+                    "velocity": {
+                        "vx": 17.40000000000002,
+                        "vy": -12
+                    },
+                    "speed": 21.136697944570262,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 58,
+            "time": 5.800000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 443.90000000000015,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 29.700000000000042,
+                        "vy": 0
+                    },
+                    "speed": 29.700000000000042,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 453.09999999999997,
+                        "y": 409.20000000000067
+                    },
+                    "velocity": {
+                        "vx": 17.70000000000002,
+                        "vy": -12
+                    },
+                    "speed": 21.3843400646361,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 59,
+            "time": 5.9,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 446.90000000000015,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 30.000000000000043,
+                        "vy": 0
+                    },
+                    "speed": 30.000000000000043,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 454.9,
+                        "y": 408.0000000000007
+                    },
+                    "velocity": {
+                        "vx": 18.00000000000002,
+                        "vy": -12
+                    },
+                    "speed": 21.633307652783955,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 60,
+            "time": 6.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 449.9300000000002,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 30.300000000000043,
+                        "vy": 0
+                    },
+                    "speed": 30.300000000000043,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 456.72999999999996,
+                        "y": 406.8000000000007
+                    },
+                    "velocity": {
+                        "vx": 18.300000000000022,
+                        "vy": -12
+                    },
+                    "speed": 21.88355546980428,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 61,
+            "time": 6.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 452.9900000000002,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 30.600000000000044,
+                        "vy": 0
+                    },
+                    "speed": 30.600000000000044,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 458.59,
+                        "y": 405.6000000000007
+                    },
+                    "velocity": {
+                        "vx": 18.600000000000023,
+                        "vy": -12
+                    },
+                    "speed": 22.13504009483608,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 62,
+            "time": 6.2,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 456.0800000000002,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 30.900000000000045,
+                        "vy": 0
+                    },
+                    "speed": 30.900000000000045,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 460.47999999999996,
+                        "y": 404.4000000000007
+                    },
+                    "velocity": {
+                        "vx": 18.900000000000023,
+                        "vy": -12
+                    },
+                    "speed": 22.387719848166782,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 63,
+            "time": 6.300000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 459.2000000000002,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 31.200000000000045,
+                        "vy": 0
+                    },
+                    "speed": 31.200000000000045,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "speeding",
+                        "reasoning": "Accelerating aggressively"
+                    }
+                },
+                {
+                    "id": "V2",
+                    "type": "CAV",
+                    "position": {
+                        "x": 462.4,
+                        "y": 403.2000000000007
+                    },
+                    "velocity": {
+                        "vx": 19.200000000000024,
+                        "vy": -12
+                    },
+                    "speed": 22.64155471693587,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "speeding",
+                        "reasoning": "Accelerating aggressively"
+                    }
+                }
+            ]
+        }
+    ],
+    "reasoning_log": []
+}

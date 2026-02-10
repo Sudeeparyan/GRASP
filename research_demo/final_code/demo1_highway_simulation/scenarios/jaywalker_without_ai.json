@@ -1,0 +1,711 @@
+{
+    "scenario": "jaywalker",
+    "mode": "without_ai",
+    "description": "No AI collision avoidance",
+    "total_steps": 16,
+    "outcome": {
+        "collision": true,
+        "safety_score": 0.0,
+        "avg_speed": 11.984375000000005,
+        "near_misses": 4,
+        "coordination_events": 0
+    },
+    "initial_state": {
+        "vehicles": [
+            {
+                "id": "V1",
+                "type": "CAV",
+                "position": {
+                    "x": 362.035,
+                    "y": 400.0
+                },
+                "velocity": {
+                    "vx": 20.35,
+                    "vy": 0
+                },
+                "speed": 20.35,
+                "decision": {
+                    "action": "accelerate",
+                    "acceleration": 3.5,
+                    "steering": 0.0,
+                    "intention": "not_checking",
+                    "reasoning": "Distracted - texting while driving"
+                }
+            },
+            {
+                "id": "P1",
+                "type": "VRU",
+                "position": {
+                    "x": 400,
+                    "y": 402
+                },
+                "velocity": {
+                    "vx": 0,
+                    "vy": -1
+                },
+                "speed": 1,
+                "decision": {}
+            }
+        ]
+    },
+    "trajectory": [
+        {
+            "step": 0,
+            "time": 0.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 362.035,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 20.35,
+                        "vy": 0
+                    },
+                    "speed": 20.35,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 402
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 1,
+            "time": 0.1,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 364.105,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 20.700000000000003,
+                        "vy": 0
+                    },
+                    "speed": 20.700000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 402
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 2,
+            "time": 0.2,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 366.21000000000004,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 21.050000000000004,
+                        "vy": 0
+                    },
+                    "speed": 21.050000000000004,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 402
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 3,
+            "time": 0.30000000000000004,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 368.35,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 21.400000000000006,
+                        "vy": 0
+                    },
+                    "speed": 21.400000000000006,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 402
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 4,
+            "time": 0.4,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 370.52500000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 21.750000000000007,
+                        "vy": 0
+                    },
+                    "speed": 21.750000000000007,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 402
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 5,
+            "time": 0.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 372.735,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 22.10000000000001,
+                        "vy": 0
+                    },
+                    "speed": 22.10000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 402
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 6,
+            "time": 0.6000000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 374.98,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 22.45000000000001,
+                        "vy": 0
+                    },
+                    "speed": 22.45000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 402
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 7,
+            "time": 0.7000000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 377.26,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 22.80000000000001,
+                        "vy": 0
+                    },
+                    "speed": 22.80000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 402
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 8,
+            "time": 0.8,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 379.575,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 23.150000000000013,
+                        "vy": 0
+                    },
+                    "speed": 23.150000000000013,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 402
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 9,
+            "time": 0.9,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 381.925,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 23.500000000000014,
+                        "vy": 0
+                    },
+                    "speed": 23.500000000000014,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 402
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 10,
+            "time": 1.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 384.31,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 23.850000000000016,
+                        "vy": 0
+                    },
+                    "speed": 23.850000000000016,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 402
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 11,
+            "time": 1.1,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 386.73,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 24.200000000000017,
+                        "vy": 0
+                    },
+                    "speed": 24.200000000000017,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 402
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 12,
+            "time": 1.2000000000000002,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.185,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 24.55000000000002,
+                        "vy": 0
+                    },
+                    "speed": 24.55000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 402
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 13,
+            "time": 1.3,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 391.675,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 24.90000000000002,
+                        "vy": 0
+                    },
+                    "speed": 24.90000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 402
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 14,
+            "time": 1.4000000000000001,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 394.195,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 25.20000000000002,
+                        "vy": 0
+                    },
+                    "speed": 25.20000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "oblivious",
+                        "reasoning": "Oblivious to danger - accelerating"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 402
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        },
+        {
+            "step": 15,
+            "time": 1.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "type": "CAV",
+                    "position": {
+                        "x": 396.75,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 25.550000000000022,
+                        "vy": 0
+                    },
+                    "speed": 25.550000000000022,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "P1",
+                    "type": "VRU",
+                    "position": {
+                        "x": 400,
+                        "y": 402
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "speed": 1,
+                    "decision": {}
+                }
+            ]
+        }
+    ],
+    "reasoning_log": [
+        "[V1] DISTRACTED - not looking at road",
+        "[V1] DISTRACTED - not looking at road",
+        "[V1] DISTRACTED - not looking at road",
+        "[V1] DISTRACTED - not looking at road",
+        "[V1] DISTRACTED - not looking at road",
+        "[V1] DISTRACTED - not looking at road",
+        "[V1] DISTRACTED - not looking at road",
+        "[V1] DISTRACTED - not looking at road",
+        "[V1] DISTRACTED - not looking at road",
+        "[V1] DISTRACTED - not looking at road",
+        "[V1] DISTRACTED - not looking at road",
+        "[V1] DISTRACTED - not looking at road",
+        "[V1] DISTRACTED - not looking at road",
+        "[V1] DISTRACTED - not looking at road",
+        "[V1] Oblivious - accelerating",
+        "[V1] DISTRACTED - not looking at road"
+    ]
+}

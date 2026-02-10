@@ -1,0 +1,489 @@
+{
+    "scenario": "ai_vs_human_driver",
+    "mode": "with_ai",
+    "description": "AI vehicle safely avoids collision when reckless human driver runs red light",
+    "total_steps": 70,
+    "outcome": {
+        "collision": false,
+        "safety_score": 100.0,
+        "avg_speed": 10.5,
+        "near_misses": 1,
+        "coordination_events": 2,
+        "human_violation": "RED_LIGHT_RUN"
+    },
+    "initial_state": {
+        "vehicles": [
+            {
+                "id": "B",
+                "type": "CAV",
+                "position": {
+                    "x": 400,
+                    "y": 150
+                },
+                "velocity": {
+                    "vx": 0,
+                    "vy": 4
+                },
+                "heading": 1.5708,
+                "intention": "PROCEED_STRAIGHT",
+                "color": "#10b981"
+            },
+            {
+                "id": "A",
+                "type": "HDV",
+                "position": {
+                    "x": 200,
+                    "y": 300
+                },
+                "velocity": {
+                    "vx": 6,
+                    "vy": 0
+                },
+                "heading": 0,
+                "intention": "RECKLESS_DRIVER",
+                "color": "#f43f5e"
+            }
+        ],
+        "traffic_light": "VERTICAL_GREEN"
+    },
+    "steps": [
+        {
+            "step": 0,
+            "timestamp": 0.0,
+            "vehicles": [
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 150
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 4
+                    },
+                    "heading": 1.5708,
+                    "intention": "AI: GREEN light - proceeding safely",
+                    "crashed": false
+                },
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 200,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 6,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "HUMAN: Approaching intersection FAST",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "VERTICAL_GREEN",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "B",
+                    "action": "PROCEED",
+                    "confidence": 0.95,
+                    "reasoning": "Green light, proceeding through intersection - scanning for violations"
+                }
+            ],
+            "log": "AI: Vehicle B has GREEN light, proceeding. Human driver A has RED light."
+        },
+        {
+            "step": 10,
+            "timestamp": 1.0,
+            "vehicles": [
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 190
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 4
+                    },
+                    "heading": 1.5708,
+                    "intention": "AI: Scanning for rule violations",
+                    "crashed": false
+                },
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 260,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 6,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "HUMAN: Not slowing for RED light!",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "VERTICAL_GREEN",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "B",
+                    "action": "PROCEED",
+                    "confidence": 0.90,
+                    "reasoning": "Detecting Vehicle A - monitoring speed"
+                }
+            ],
+            "log": "AI: Detecting Vehicle A approaching at high speed - monitoring for red light violation"
+        },
+        {
+            "step": 20,
+            "timestamp": 2.0,
+            "vehicles": [
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 230
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 4
+                    },
+                    "heading": 1.5708,
+                    "intention": "AI: ALERT - Vehicle A not stopping!",
+                    "crashed": false
+                },
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 320,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 6,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "HUMAN: RUNNING RED LIGHT!",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "VERTICAL_GREEN",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "B",
+                    "action": "ALERT",
+                    "confidence": 0.75,
+                    "reasoning": "Vehicle A trajectory indicates red light violation - calculating collision risk"
+                }
+            ],
+            "log": "AI ALERT: Vehicle A NOT stopping at RED light - potential collision detected!"
+        },
+        {
+            "step": 25,
+            "timestamp": 2.5,
+            "vehicles": [
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 250
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 3
+                    },
+                    "heading": 1.5708,
+                    "intention": "AI: DANGER - Initiating evasive action!",
+                    "crashed": false
+                },
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 350,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 6,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "HUMAN: RUNNING RED - WON'T STOP!",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "VERTICAL_GREEN",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "B",
+                    "action": "EMERGENCY_BRAKE",
+                    "acceleration": -4,
+                    "confidence": 0.95,
+                    "reasoning": "RED LIGHT RUNNER DETECTED - Evasive action required!"
+                }
+            ],
+            "log": "AI: EMERGENCY BRAKE - Human driver running red light - collision imminent without evasion!"
+        },
+        {
+            "step": 30,
+            "timestamp": 3.0,
+            "vehicles": [
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 265
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 1
+                    },
+                    "heading": 1.5708,
+                    "intention": "AI: EMERGENCY STOP - Avoiding rule breaker!",
+                    "crashed": false
+                },
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 380,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 6,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "HUMAN: STILL RUNNING RED!",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "VERTICAL_GREEN",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "B",
+                    "action": "FULL_STOP",
+                    "acceleration": -5,
+                    "confidence": 0.99,
+                    "reasoning": "MAXIMUM BRAKING - Rule violator in intersection!"
+                }
+            ],
+            "log": "AI: FULL EMERGENCY STOP - Human driver about to enter intersection!"
+        },
+        {
+            "step": 35,
+            "timestamp": 3.5,
+            "vehicles": [
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 270
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 1.5708,
+                    "intention": "AI: STOPPED - Rule breaker crossing!",
+                    "crashed": false
+                },
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 400,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 6,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "HUMAN: In intersection - RUNNING RED!",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "VERTICAL_GREEN",
+            "near_miss_event": {
+                "distance": "30 meters",
+                "avoided_collision": true,
+                "reason": "AI emergency braking prevented collision with red light runner"
+            },
+            "log": "AI: COLLISION AVOIDED! Human ran red light - AI stopped in time!"
+        },
+        {
+            "step": 40,
+            "timestamp": 4.0,
+            "vehicles": [
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 270
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 1.5708,
+                    "intention": "AI: Safe - tracking violator",
+                    "crashed": false
+                },
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 430,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 6,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "HUMAN: Passed through illegally",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "VERTICAL_GREEN",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "B",
+                    "action": "HOLD",
+                    "confidence": 0.99,
+                    "reasoning": "Rule violator clearing intersection - maintaining safe position"
+                }
+            ],
+            "log": "AI: Human driver passed through - AI successfully avoided collision"
+        },
+        {
+            "step": 50,
+            "timestamp": 5.0,
+            "vehicles": [
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 270
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 1.5708,
+                    "intention": "AI: Verifying intersection clear",
+                    "crashed": false
+                },
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 490,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 6,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "HUMAN: Continuing - no collision",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "VERTICAL_GREEN",
+            "log": "AI: Intersection clearing - scanning for additional hazards"
+        },
+        {
+            "step": 60,
+            "timestamp": 6.0,
+            "vehicles": [
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 285
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 3
+                    },
+                    "heading": 1.5708,
+                    "intention": "AI: Intersection clear - resuming",
+                    "crashed": false
+                },
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 550,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 6,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "HUMAN: Gone - was lucky",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "VERTICAL_GREEN",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "B",
+                    "action": "RESUME",
+                    "acceleration": 2,
+                    "confidence": 0.95,
+                    "reasoning": "Rule violator cleared - safe to proceed"
+                }
+            ],
+            "log": "AI: Red light runner cleared - resuming journey safely"
+        },
+        {
+            "step": 70,
+            "timestamp": 7.0,
+            "vehicles": [
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 4
+                    },
+                    "heading": 1.5708,
+                    "intention": "AI: Proceeding - collision avoided!",
+                    "crashed": false
+                },
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 610,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 6,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "HUMAN: Left scene",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "VERTICAL_GREEN",
+            "log": "AI SUCCESS: Reckless human driver avoided - AI safety systems protected both parties"
+        }
+    ],
+    "analysis": {
+        "collision_avoided": true,
+        "human_violation": "RED_LIGHT_RUN",
+        "ai_response_time": "0.5 seconds from detection to evasive action",
+        "ai_capabilities_demonstrated": [
+            "Rule violation prediction",
+            "Early collision trajectory detection",
+            "Emergency braking initiation",
+            "Safe position maintenance",
+            "Post-incident resumption"
+        ],
+        "key_insight": "Even when AI has right-of-way, it prioritizes safety over asserting legal position",
+        "without_ai_outcome": "A human driver may not have detected the violation early enough, resulting in collision"
+    }
+}

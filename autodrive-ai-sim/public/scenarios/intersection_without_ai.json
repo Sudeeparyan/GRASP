@@ -1,0 +1,751 @@
+{
+    "scenario": "intersection",
+    "mode": "without_ai",
+    "description": "No AI control - vehicles proceed without coordination, leading to collision at intersection",
+    "total_steps": 50,
+    "outcome": {
+        "collision": true,
+        "collision_step": 30,
+        "safety_score": 0.0,
+        "avg_speed": 12.5,
+        "near_misses": 1,
+        "coordination_events": 0
+    },
+    "initial_state": {
+        "vehicles": [
+            {
+                "id": "V1",
+                "type": "HDV",
+                "position": {
+                    "x": 250,
+                    "y": 300
+                },
+                "velocity": {
+                    "vx": 8,
+                    "vy": 0
+                },
+                "heading": 0,
+                "intention": null
+            },
+            {
+                "id": "V2",
+                "type": "HDV",
+                "position": {
+                    "x": 400,
+                    "y": 450
+                },
+                "velocity": {
+                    "vx": 0,
+                    "vy": -8
+                },
+                "heading": -1.5708,
+                "intention": null
+            },
+            {
+                "id": "V3",
+                "type": "HDV",
+                "position": {
+                    "x": 550,
+                    "y": 300
+                },
+                "velocity": {
+                    "vx": -5,
+                    "vy": 0
+                },
+                "heading": 3.1416,
+                "intention": null
+            }
+        ]
+    },
+    "steps": [
+        {
+            "step": 0,
+            "timestamp": 0.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 250,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 8,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 450
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -8
+                    },
+                    "heading": -1.5708,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 550,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -5,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "log": "NO AI: All vehicles approaching intersection without coordination"
+        },
+        {
+            "step": 5,
+            "timestamp": 0.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 270,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 8,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 430
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -8
+                    },
+                    "heading": -1.5708,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 537.5,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -5,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "log": "Vehicles continuing toward intersection"
+        },
+        {
+            "step": 10,
+            "timestamp": 1.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 290,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 8,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 410
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -8
+                    },
+                    "heading": -1.5708,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 525,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -5,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "warning": "NO AI: Neither V1 nor V2 aware of impending conflict"
+        },
+        {
+            "step": 15,
+            "timestamp": 1.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 320,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 9,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 380
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -9
+                    },
+                    "heading": -1.5708,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 512.5,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -5,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "warning": "DANGER: Collision course detected - no braking action"
+        },
+        {
+            "step": 20,
+            "timestamp": 2.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 355,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 10,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 345
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -10
+                    },
+                    "heading": -1.5708,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 500,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -5,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "warning": "CRITICAL: Both V1 and V2 entering intersection simultaneously!"
+        },
+        {
+            "step": 25,
+            "timestamp": 2.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 385,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 10,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 315
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -10
+                    },
+                    "heading": -1.5708,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 487.5,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -5,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "warning": "IMMINENT: V1 and V2 paths crossing in intersection center!"
+        },
+        {
+            "step": 28,
+            "timestamp": 2.8,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 395,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 10,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 303
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -10
+                    },
+                    "heading": -1.5708,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 480,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -5,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "warning": "COLLISION IMMINENT - Distance < 10m!"
+        },
+        {
+            "step": 30,
+            "timestamp": 3.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 400,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 3
+                    },
+                    "heading": 0.5,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 297
+                    },
+                    "velocity": {
+                        "vx": 2,
+                        "vy": 0
+                    },
+                    "heading": -1.2,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 475,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -4,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "collision_event": {
+                "type": "T_BONE_COLLISION",
+                "vehicles_involved": [
+                    "V1",
+                    "V2"
+                ],
+                "impact_speed": 14.14,
+                "location": {
+                    "x": 400,
+                    "y": 298
+                },
+                "severity": "SEVERE",
+                "cause": "No coordination at intersection - both vehicles assumed right of way"
+            },
+            "log": "💥 COLLISION! V1 and V2 T-bone collision at intersection center!"
+        },
+        {
+            "step": 35,
+            "timestamp": 3.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 398,
+                        "y": 305
+                    },
+                    "velocity": {
+                        "vx": -2,
+                        "vy": 2
+                    },
+                    "heading": 0.8,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 405,
+                        "y": 295
+                    },
+                    "velocity": {
+                        "vx": 1,
+                        "vy": 1
+                    },
+                    "heading": -0.8,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 455,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -3,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "log": "POST-COLLISION: Vehicles spinning in intersection"
+        },
+        {
+            "step": 40,
+            "timestamp": 4.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 395,
+                        "y": 310
+                    },
+                    "velocity": {
+                        "vx": -1,
+                        "vy": 1
+                    },
+                    "heading": 1.0,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 408,
+                        "y": 298
+                    },
+                    "velocity": {
+                        "vx": 0.5,
+                        "vy": 0.5
+                    },
+                    "heading": -0.5,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 440,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -2,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "log": "V3 braking to avoid collision debris"
+        },
+        {
+            "step": 45,
+            "timestamp": 4.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 393,
+                        "y": 315
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 1.0,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 410,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": -0.5,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 430,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -1,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "log": "Crashed vehicles at rest, V3 stopping"
+        },
+        {
+            "step": 50,
+            "timestamp": 5.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 393,
+                        "y": 315
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 1.0,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 410,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": -0.5,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 425,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "log": "DEMO COMPLETE: Without AI, T-bone collision occurred at step 30 due to lack of coordination"
+        }
+    ],
+    "summary": {
+        "total_ai_decisions": 0,
+        "coordination_events": 0,
+        "collision_occurred": true,
+        "collision_step": 30,
+        "collision_timestamp": 3.0,
+        "collision_type": "T_BONE",
+        "vehicles_crashed": [
+            "V1",
+            "V2"
+        ],
+        "cause_analysis": "Without AI coordination and intention sharing, both V1 and V2 entered the intersection simultaneously. Neither vehicle yielded as there was no priority negotiation or awareness of the other's path.",
+        "key_events": [
+            {
+                "step": 15,
+                "event": "Vehicles on collision course - no awareness"
+            },
+            {
+                "step": 25,
+                "event": "Both vehicles in intersection simultaneously"
+            },
+            {
+                "step": 30,
+                "event": "T-BONE COLLISION at intersection center"
+            }
+        ]
+    }
+}

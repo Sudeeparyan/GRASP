@@ -1,0 +1,23 @@
+# MAPPO CAV Longitudinal Control Implementation
+# Research Paper: Multi-Agent Deep Reinforcement Learning for Longitudinal Control of CAVs
+
+# Core ML/DL
+torch>=2.0.0
+numpy>=1.24.0
+
+# Gymnasium for RL environment
+gymnasium>=0.29.0
+
+# SUMO interface
+sumolib>=1.18.0
+traci>=1.18.0
+
+# Visualization & Data
+matplotlib>=3.7.0
+pandas>=2.0.0
+seaborn>=0.12.0
+
+# Utilities
+tqdm>=4.65.0
+tensorboard>=2.14.0
+pyyaml>=6.0

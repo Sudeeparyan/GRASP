@@ -1,0 +1,538 @@
+{
+    "scenario": "highway_overtake",
+    "mode": "with_ai",
+    "description": "AI-coordinated highway overtaking maneuver with intention sharing",
+    "total_steps": 100,
+    "outcome": {
+        "collision": false,
+        "safety_score": 100.0,
+        "avg_speed": 28.0,
+        "near_misses": 0,
+        "coordination_events": 4
+    },
+    "initial_state": {
+        "vehicles": [
+            {
+                "id": "A",
+                "type": "CAV",
+                "position": {
+                    "x": 100,
+                    "y": 300
+                },
+                "velocity": {
+                    "vx": 7.5,
+                    "vy": 0
+                },
+                "heading": 0,
+                "intention": "OVERTAKE",
+                "color": "#ef4444"
+            },
+            {
+                "id": "B",
+                "type": "CAV",
+                "position": {
+                    "x": 250,
+                    "y": 300
+                },
+                "velocity": {
+                    "vx": 4,
+                    "vy": 0
+                },
+                "heading": 0,
+                "intention": "MAINTAIN_LANE",
+                "color": "#3b82f6"
+            }
+        ],
+        "traffic_light": "OFF"
+    },
+    "steps": [
+        {
+            "step": 0,
+            "timestamp": 0.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 100,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 7.5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Fast lane - approaching slower vehicle",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 250,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Cruising in center lane",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "OFF",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "A",
+                    "action": "APPROACH",
+                    "confidence": 0.95,
+                    "reasoning": "Detecting slower vehicle ahead - preparing overtake assessment"
+                },
+                {
+                    "vehicle_id": "B",
+                    "action": "MAINTAIN",
+                    "confidence": 0.95,
+                    "reasoning": "Cruising at normal highway speed"
+                }
+            ],
+            "log": "AI: Vehicle A approaching Vehicle B - speed differential detected"
+        },
+        {
+            "step": 10,
+            "timestamp": 1.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 175,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 7.5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Planning overtake maneuver",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 290,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Maintaining speed",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "OFF",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "A",
+                    "action": "PLAN_OVERTAKE",
+                    "confidence": 0.92,
+                    "reasoning": "Gap closing - calculating overtake trajectory"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "A → B: OVERTAKE_INTENT - Will pass on left"
+                ],
+                "acknowledgments": []
+            },
+            "log": "AI: Vehicle A broadcasting overtake intention to Vehicle B"
+        },
+        {
+            "step": 20,
+            "timestamp": 2.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 220,
+                        "y": 290
+                    },
+                    "velocity": {
+                        "vx": 7.5,
+                        "vy": -1
+                    },
+                    "heading": -0.1,
+                    "intention": "AI: BROADCASTING - Moving to overtake lane",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 330,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: RECEIVED - Maintaining lane for A",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "OFF",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "A",
+                    "action": "LANE_CHANGE_LEFT",
+                    "confidence": 0.90,
+                    "reasoning": "Clear left lane - initiating overtake"
+                },
+                {
+                    "vehicle_id": "B",
+                    "action": "MAINTAIN",
+                    "confidence": 0.98,
+                    "reasoning": "Received overtake intent - maintaining current lane/speed"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "A → B: Lane change initiated"
+                ],
+                "acknowledgments": [
+                    "B → A: Acknowledged - maintaining position"
+                ]
+            },
+            "log": "AI COORDINATION: Vehicle B acknowledges A's overtake - maintaining position"
+        },
+        {
+            "step": 30,
+            "timestamp": 3.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 290,
+                        "y": 230
+                    },
+                    "velocity": {
+                        "vx": 7.5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: In overtake lane - passing",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 370,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Maintaining - A is overtaking",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "OFF",
+            "log": "AI: Vehicle A in left lane - safe overtake in progress"
+        },
+        {
+            "step": 40,
+            "timestamp": 4.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 365,
+                        "y": 230
+                    },
+                    "velocity": {
+                        "vx": 7.5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Alongside slower vehicle",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 410,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Being passed safely",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "OFF",
+            "log": "AI: Vehicles alongside - safe distance maintained"
+        },
+        {
+            "step": 50,
+            "timestamp": 5.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 440,
+                        "y": 230
+                    },
+                    "velocity": {
+                        "vx": 7.5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Passed - preparing lane return",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 450,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: A has passed safely",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "OFF",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "A",
+                    "action": "PREPARE_RETURN",
+                    "confidence": 0.95,
+                    "reasoning": "Sufficient clearance - preparing to return to right lane"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "A → B: Overtake complete - returning to lane"
+                ],
+                "acknowledgments": [
+                    "B → A: Confirmed clear"
+                ]
+            },
+            "log": "AI: Vehicle A clear of B - coordinating lane return"
+        },
+        {
+            "step": 60,
+            "timestamp": 6.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 515,
+                        "y": 250
+                    },
+                    "velocity": {
+                        "vx": 7.5,
+                        "vy": 1
+                    },
+                    "heading": 0.1,
+                    "intention": "AI: Returning to right lane",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 490,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: A returning to lane",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "OFF",
+            "log": "AI: Lane change in progress - smooth return trajectory"
+        },
+        {
+            "step": 70,
+            "timestamp": 7.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 590,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 7,
+                        "vy": 0.5
+                    },
+                    "heading": 0.05,
+                    "intention": "AI: Completing lane return",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 530,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Safe following distance",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "OFF",
+            "log": "AI: Overtake maneuver completing - safe spacing achieved"
+        },
+        {
+            "step": 80,
+            "timestamp": 8.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 660,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 6.5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Overtake COMPLETE - Cruising",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 570,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Normal following",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "OFF",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "A",
+                    "action": "MAINTAIN",
+                    "confidence": 0.98,
+                    "reasoning": "Overtake complete - resuming normal cruise"
+                },
+                {
+                    "vehicle_id": "B",
+                    "action": "MAINTAIN",
+                    "confidence": 0.98,
+                    "reasoning": "Safe following distance established"
+                }
+            ],
+            "log": "AI SUCCESS: Coordinated overtake completed safely"
+        },
+        {
+            "step": 90,
+            "timestamp": 9.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 725,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 6.5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Highway cruising",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 610,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Following at safe distance",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "OFF",
+            "log": "AI: Both vehicles proceeding safely post-overtake"
+        },
+        {
+            "step": 100,
+            "timestamp": 10.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 790,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 6.5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Cruising - overtake successful",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 650,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Cruising safely",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "OFF",
+            "log": "SCENARIO COMPLETE: Highway overtake executed with full AI coordination - ZERO COLLISIONS"
+        }
+    ],
+    "analysis": {
+        "maneuver_success": true,
+        "coordination_events": 4,
+        "key_safety_factors": [
+            "Pre-announced intention to overtake",
+            "Receiving vehicle acknowledged and maintained position",
+            "Smooth lane changes with proper signaling",
+            "Safe distance maintained throughout",
+            "Coordinated lane return after passing"
+        ],
+        "without_ai_risk": "Without intention sharing, the slower vehicle might have changed lanes at the wrong moment"
+    }
+}

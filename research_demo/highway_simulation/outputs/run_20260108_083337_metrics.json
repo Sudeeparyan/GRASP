@@ -1,0 +1,28 @@
+{
+  "run_id": "run_20260108_083337",
+  "model": "gemini-3-flash-preview",
+  "scenario": "highway-merge",
+  "timestamp": "2026-01-08T08:33:50.022063",
+  "duration_seconds": 12.358856678009033,
+  "collision_count": 1,
+  "near_miss_count": 0,
+  "min_ttc": Infinity,
+  "avg_ttc": Infinity,
+  "safety_violations": 0,
+  "total_distance": 0.0,
+  "avg_speed": 23.31946765174079,
+  "max_speed": 30.872128610553915,
+  "min_speed": 17.664858667562847,
+  "speed_variance": 16.14173821644397,
+  "throughput": 0.0,
+  "intention_match_rate": 0.0,
+  "coordination_conflicts": 0,
+  "avg_communication_delay": 0.0,
+  "packet_loss_rate": 0.0,
+  "total_decisions": 104,
+  "avg_decision_time_ms": 110.07589101791382,
+  "decision_confidence_avg": 0.5,
+  "action_counts": {
+    "maintain": 104
+  }
+}

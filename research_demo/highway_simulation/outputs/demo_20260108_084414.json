@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-01-08T08:44:14.050054",
+  "scenario": "highway-merge",
+  "results": {
+    "ai_with_intention": {
+      "scenario": "highway-merge",
+      "ai_enabled": true,
+      "intention_sharing": true,
+      "total_steps": 68,
+      "collisions": 0,
+      "near_misses": 2,
+      "safety_score": 84.0,
+      "avg_speed": 19.953899557631704,
+      "terminated_early": true,
+      "duration_seconds": 0.7833452224731445
+    },
+    "ai_without_intention": {
+      "scenario": "highway-merge",
+      "ai_enabled": true,
+      "intention_sharing": false,
+      "total_steps": 68,
+      "collisions": 0,
+      "near_misses": 2,
+      "safety_score": 84.0,
+      "avg_speed": 19.953899557631704,
+      "terminated_early": true,
+      "duration_seconds": 0.7750329971313477
+    },
+    "no_ai": {
+      "scenario": "highway-merge",
+      "ai_enabled": false,
+      "intention_sharing": false,
+      "total_steps": 200,
+      "collisions": 0,
+      "near_misses": 3,
+      "safety_score": 73.0,
+      "avg_speed": 17.499998520498764,
+      "terminated_early": false,
+      "duration_seconds": 1.8885853290557861
+    }
+  },
+  "conclusion": "AI improves safety score significantly"
+}

@@ -1,0 +1,154 @@
+# Q-FAIR-MIX Hyperparameters
+# Based on Table I from the paper
+
+# Environment Configuration
+environment:
+  env_name: "highway-v0"
+  num_agents: 2
+  num_lanes: 4
+  vehicles_count: 50 # Dense traffic scenario
+  duration: 40 # Episode duration in seconds
+
+  # Observation
+  occupancy_grid:
+    width: 12 # cells
+    height: 12 # cells
+    cell_size: 5.0 # meters
+
+  vehicle_state_dim: 5 # (x, y, vx, vy, delta_heading)
+
+  # Action Space
+  actions:
+  - "LANE_LEFT" # 0
+  - "LANE_RIGHT" # 1
+  - "IDLE" # 2 (Lane keeping)
+
+# Network Architecture
+networks:
+  # Hybrid State Encoder
+  encoder:
+    # CNN branch for occupancy grid
+    cnn:
+      conv1_channels: 32
+      conv1_kernel: 3
+      conv1_stride: 1
+      conv2_channels: 64
+      conv2_kernel: 3
+      conv2_stride: 1
+      pool_kernel: 2
+
+    # FC branch for vehicle state
+    fc:
+      hidden1: 32
+      hidden2: 16
+
+    # Bi-LSTM Communication Layer
+    bilstm:
+      hidden_size: 128
+      num_layers: 1
+
+  # Q-Network
+  q_network:
+    input_dim: 128 # From Bi-LSTM
+    hidden1: 128
+    hidden2: 64
+    output_dim: 3 # Number of actions
+
+  # Mixing Network (QMIX)
+  mixing:
+    embed_dim: 32
+    hypernet_hidden: 64
+
+  # Fairness Network
+  fairness:
+    hidden1: 64
+    hidden2: 32
+    output_dim: 3 # Contribution distribution over actions
+
+# Training Hyperparameters (Table I from paper)
+training:
+  # Replay Buffer
+  buffer_size: 5000 # episodes
+  batch_size: 32 # episodes per batch
+
+  # Optimizer
+  optimizer: "RMSprop"
+  learning_rate: 0.001
+  alpha: 0.99 # RMSprop smoothing constant
+  eps: 1e-5 # RMSprop epsilon
+
+  # Learning
+  gamma: 0.99 # Discount factor
+  target_update_interval: 200 # steps
+  target_update_tau: 0.005 # Soft update parameter
+
+  # Exploration
+  epsilon_start: 1.0
+  epsilon_end: 0.05
+  epsilon_decay_steps: 50000 # Anneal over 50k steps
+
+  # Training
+  max_episodes: 10000
+  max_steps_per_episode: 400
+  train_frequency: 4 # Train every N steps
+
+  # Loss Weights
+  lambda_fairness: 0.1 # Weight for fairness loss L_c
+
+  # Stable Q-Estimation
+  softmax_temperature: 0.1 # τ for softmax operator
+
+# Reward Function (Equations 5-8)
+reward:
+  alpha: 0.8 # Speed reward weight (R_v)
+  beta: -0.5 # Lane change penalty weight (R_lc)
+  sigma: -0.5 # Coordination reward weight (R_cor)
+
+  expected_speed: 25.0 # m/s
+  max_speed: 30.0 # m/s
+
+  # Coordination metrics
+  expected_lane_std: 0.0 # Both vehicles in same lane
+  expected_gap: 20.0 # meters between vehicles
+
+# Motion Planning
+planning:
+  # Bézier Curve Parameters
+  bezier:
+    degree: 3 # Cubic Bézier
+    safety_margin: 2.0 # meters
+    max_acceleration: 3.0 # m/s²
+    max_velocity: 30.0 # m/s
+
+  # Lane Change Kinematics
+  lane_change:
+    proportional_gain: 0.5
+    max_lateral_velocity: 2.0 # m/s
+    max_yaw_rate: 0.5 # rad/s
+
+# Evaluation
+evaluation:
+  num_eval_episodes: 100
+  eval_frequency: 500 # Evaluate every N training episodes
+  render: false
+  save_video: true
+
+  # Metrics to track
+  metrics:
+  - "cooperative_rate" # % time in formation
+  - "average_speed"
+  - "collision_rate"
+  - "lane_change_frequency"
+  - "episode_return"
+  - "fairness_score"
+
+# Logging
+logging:
+  log_dir: "logs"
+  tensorboard: true
+  save_frequency: 1000 # Save checkpoint every N episodes
+  print_frequency: 100 # Print stats every N episodes
+
+# Random Seeds
+seed: 42
+deterministic: true

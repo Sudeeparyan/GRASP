@@ -1,0 +1,960 @@
+{
+    "scenario": "intersection",
+    "mode": "with_ai",
+    "description": "AI-enabled collision avoidance at intersection with intention sharing - vehicles coordinate to avoid collision",
+    "total_steps": 100,
+    "outcome": {
+        "collision": false,
+        "safety_score": 100.0,
+        "avg_speed": 18.5,
+        "near_misses": 0,
+        "coordination_events": 4
+    },
+    "initial_state": {
+        "vehicles": [
+            {
+                "id": "V1",
+                "type": "CAV",
+                "position": {
+                    "x": 250,
+                    "y": 300
+                },
+                "velocity": {
+                    "vx": 8,
+                    "vy": 0
+                },
+                "heading": 0,
+                "intention": "PROCEED_STRAIGHT"
+            },
+            {
+                "id": "V2",
+                "type": "CAV",
+                "position": {
+                    "x": 400,
+                    "y": 450
+                },
+                "velocity": {
+                    "vx": 0,
+                    "vy": -8
+                },
+                "heading": -1.5708,
+                "intention": "PROCEED_STRAIGHT"
+            },
+            {
+                "id": "V3",
+                "type": "HDV",
+                "position": {
+                    "x": 550,
+                    "y": 300
+                },
+                "velocity": {
+                    "vx": -6,
+                    "vy": 0
+                },
+                "heading": 3.1416,
+                "intention": null
+            }
+        ]
+    },
+    "steps": [
+        {
+            "step": 0,
+            "timestamp": 0.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 250,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 8,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "PROCEED_STRAIGHT",
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 450
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -8
+                    },
+                    "heading": -1.5708,
+                    "intention": "PROCEED_STRAIGHT",
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 550,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -6,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "V1",
+                    "action": "PROCEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.92,
+                    "reasoning": "Approaching intersection, scanning for conflicts"
+                },
+                {
+                    "vehicle_id": "V2",
+                    "action": "PROCEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.90,
+                    "reasoning": "Approaching intersection from south"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "V1: PROCEED_STRAIGHT",
+                    "V2: PROCEED_STRAIGHT"
+                ],
+                "acknowledgments": []
+            }
+        },
+        {
+            "step": 10,
+            "timestamp": 1.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 290,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 8,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "PROCEED_STRAIGHT",
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 410
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -8
+                    },
+                    "heading": -1.5708,
+                    "intention": "PROCEED_STRAIGHT",
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 520,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -6,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "V1",
+                    "action": "PROCEED",
+                    "acceleration": 0.5,
+                    "steering": 0,
+                    "confidence": 0.88,
+                    "reasoning": "Detected V2 approaching from south - calculating priority"
+                },
+                {
+                    "vehicle_id": "V2",
+                    "action": "PROCEED",
+                    "acceleration": 0.5,
+                    "steering": 0,
+                    "confidence": 0.86,
+                    "reasoning": "Detected V1 approaching from west - awaiting coordination"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "V1 → V2: PROCEED_STRAIGHT, ETA 5s",
+                    "V2 → V1: PROCEED_STRAIGHT, ETA 5s"
+                ],
+                "acknowledgments": [
+                    "Conflict detected at intersection"
+                ]
+            },
+            "log": "AI COORDINATION: Potential conflict detected - initiating priority negotiation"
+        },
+        {
+            "step": 20,
+            "timestamp": 2.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 330,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 8,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "PROCEED_STRAIGHT",
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 370
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -6
+                    },
+                    "heading": -1.5708,
+                    "intention": "YIELD_AT_INTERSECTION",
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 490,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -6,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "V1",
+                    "action": "PROCEED_WITH_PRIORITY",
+                    "acceleration": 0.5,
+                    "steering": 0,
+                    "confidence": 0.94,
+                    "reasoning": "V2 yielding - proceeding through intersection first"
+                },
+                {
+                    "vehicle_id": "V2",
+                    "action": "YIELD",
+                    "acceleration": -2.0,
+                    "steering": 0,
+                    "confidence": 0.96,
+                    "reasoning": "Yielding to V1 based on right-of-way calculation"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "V2: YIELDING to V1",
+                    "V1: PROCEEDING with priority"
+                ],
+                "acknowledgments": [
+                    "Priority negotiation complete"
+                ]
+            },
+            "log": "AI DECISION: V2 yields to V1 - coordinated priority assignment"
+        },
+        {
+            "step": 30,
+            "timestamp": 3.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 370,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 9,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "CROSSING_INTERSECTION",
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 350
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -3
+                    },
+                    "heading": -1.5708,
+                    "intention": "WAITING",
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 460,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -6,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "V1",
+                    "action": "ACCELERATE_THROUGH",
+                    "acceleration": 1.0,
+                    "steering": 0,
+                    "confidence": 0.95,
+                    "reasoning": "Crossing intersection with confirmed clearance"
+                },
+                {
+                    "vehicle_id": "V2",
+                    "action": "HOLD",
+                    "acceleration": -1.5,
+                    "steering": 0,
+                    "confidence": 0.97,
+                    "reasoning": "Holding position while V1 crosses"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "V1: CROSSING",
+                    "V2: HOLDING"
+                ],
+                "acknowledgments": []
+            },
+            "log": "V1 crossing intersection safely while V2 waits"
+        },
+        {
+            "step": 40,
+            "timestamp": 4.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 420,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 10,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "EXITING_INTERSECTION",
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 340
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -1
+                    },
+                    "heading": -1.5708,
+                    "intention": "PREPARING_PROCEED",
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 430,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -5,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "V1",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.96,
+                    "reasoning": "Exiting intersection safely"
+                },
+                {
+                    "vehicle_id": "V2",
+                    "action": "PREPARE_PROCEED",
+                    "acceleration": 0.5,
+                    "steering": 0,
+                    "confidence": 0.94,
+                    "reasoning": "V1 cleared intersection, preparing to proceed"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "V1: CLEAR",
+                    "V2: PROCEEDING_SOON"
+                ],
+                "acknowledgments": [
+                    "V1 cleared intersection"
+                ]
+            },
+            "log": "SUCCESS: V1 cleared intersection, V2 preparing to proceed"
+        },
+        {
+            "step": 50,
+            "timestamp": 5.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 470,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 10,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -5
+                    },
+                    "heading": -1.5708,
+                    "intention": "CROSSING_INTERSECTION",
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 405,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -4,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "V1",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.97,
+                    "reasoning": "Normal operation resumed"
+                },
+                {
+                    "vehicle_id": "V2",
+                    "action": "PROCEED_CAREFULLY",
+                    "acceleration": 1.5,
+                    "steering": 0,
+                    "confidence": 0.93,
+                    "reasoning": "V3 approaching - monitoring but proceeding"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "V2 → V3: CROSSING"
+                ],
+                "acknowledgments": []
+            },
+            "log": "V2 now crossing intersection, V3 (HDV) approaching"
+        },
+        {
+            "step": 55,
+            "timestamp": 5.5,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 495,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 10,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 305
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -6
+                    },
+                    "heading": -1.5708,
+                    "intention": "CROSSING_INTERSECTION",
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 385,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -3,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "V1",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.97,
+                    "reasoning": "Clear of intersection"
+                },
+                {
+                    "vehicle_id": "V2",
+                    "action": "ACCELERATE_CLEAR",
+                    "acceleration": 2.0,
+                    "steering": 0,
+                    "confidence": 0.91,
+                    "reasoning": "Accelerating to clear before V3 arrives"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "V2: ACCELERATING_CLEAR"
+                ],
+                "acknowledgments": []
+            },
+            "log": "AI DECISION: V2 accelerating to safely clear intersection before HDV V3"
+        },
+        {
+            "step": 60,
+            "timestamp": 6.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 520,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 10,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -8
+                    },
+                    "heading": -1.5708,
+                    "intention": "EXITING_INTERSECTION",
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 370,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -3,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "V1",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.98,
+                    "reasoning": "Normal driving"
+                },
+                {
+                    "vehicle_id": "V2",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.95,
+                    "reasoning": "Cleared intersection successfully"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "V2: INTERSECTION_CLEAR"
+                ],
+                "acknowledgments": []
+            },
+            "log": "SUCCESS: V2 cleared intersection before V3 arrived"
+        },
+        {
+            "step": 70,
+            "timestamp": 7.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 570,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 10,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 220
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -8
+                    },
+                    "heading": -1.5708,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 340,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -3,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "V1",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.98,
+                    "reasoning": "Cruising"
+                },
+                {
+                    "vehicle_id": "V2",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.98,
+                    "reasoning": "Cruising"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            }
+        },
+        {
+            "step": 80,
+            "timestamp": 8.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 620,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 10,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 160
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -8
+                    },
+                    "heading": -1.5708,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 310,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -3,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "V1",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.99,
+                    "reasoning": "Normal operation"
+                },
+                {
+                    "vehicle_id": "V2",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.99,
+                    "reasoning": "Normal operation"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            }
+        },
+        {
+            "step": 90,
+            "timestamp": 9.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 670,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 10,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 100
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -8
+                    },
+                    "heading": -1.5708,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 280,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -3,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "V1",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.99,
+                    "reasoning": "Demo completing"
+                },
+                {
+                    "vehicle_id": "V2",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.99,
+                    "reasoning": "Demo completing"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            }
+        },
+        {
+            "step": 100,
+            "timestamp": 10.0,
+            "vehicles": [
+                {
+                    "id": "V1",
+                    "position": {
+                        "x": 720,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 10,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "V2",
+                    "position": {
+                        "x": 400,
+                        "y": 40
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -8
+                    },
+                    "heading": -1.5708,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "V3",
+                    "position": {
+                        "x": 250,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": -3,
+                        "vy": 0
+                    },
+                    "heading": 3.1416,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "V1",
+                    "action": "COMPLETE",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 1.0,
+                    "reasoning": "Demo complete - no collisions"
+                },
+                {
+                    "vehicle_id": "V2",
+                    "action": "COMPLETE",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 1.0,
+                    "reasoning": "Demo complete - no collisions"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "log": "DEMO COMPLETE: AI coordination at intersection successful - all vehicles safe"
+        }
+    ],
+    "summary": {
+        "total_ai_decisions": 22,
+        "coordination_events": 4,
+        "collision_avoided": true,
+        "average_confidence": 0.952,
+        "key_events": [
+            {
+                "step": 10,
+                "event": "AI detected potential conflict at intersection"
+            },
+            {
+                "step": 20,
+                "event": "V2 yielded to V1 through coordinated decision"
+            },
+            {
+                "step": 40,
+                "event": "V1 cleared intersection, V2 prepared to proceed"
+            },
+            {
+                "step": 55,
+                "event": "V2 accelerated to clear before HDV V3"
+            }
+        ]
+    }
+}

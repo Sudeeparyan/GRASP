@@ -1,0 +1,392 @@
+{
+    "scenario": "t_junction",
+    "mode": "without_ai",
+    "description": "T-junction merge without AI coordination - vehicle attempts to merge blindly leading to collision",
+    "total_steps": 60,
+    "outcome": {
+        "collision": true,
+        "collision_step": 40,
+        "safety_score": 0.0,
+        "avg_speed": 12.0,
+        "near_misses": 1,
+        "coordination_events": 0
+    },
+    "initial_state": {
+        "vehicles": [
+            {
+                "id": "A",
+                "type": "HDV",
+                "position": {
+                    "x": 200,
+                    "y": 300
+                },
+                "velocity": {
+                    "vx": 5,
+                    "vy": 0
+                },
+                "heading": 0,
+                "intention": null,
+                "color": "#ef4444"
+            },
+            {
+                "id": "B",
+                "type": "HDV",
+                "position": {
+                    "x": 400,
+                    "y": 150
+                },
+                "velocity": {
+                    "vx": 0,
+                    "vy": 4
+                },
+                "heading": 1.5708,
+                "intention": null,
+                "color": "#f97316"
+            }
+        ],
+        "traffic_light": "FLASHING_RED"
+    },
+    "steps": [
+        {
+            "step": 0,
+            "timestamp": 0.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 200,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "NO COMM: Main road - unaware of merging traffic",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 150
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 4
+                    },
+                    "heading": 1.5708,
+                    "intention": "NO COMM: Attempting to merge blindly",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "FLASHING_RED",
+            "log": "SYSTEM: T-junction scenario - NO AI coordination - vehicles operating independently"
+        },
+        {
+            "step": 10,
+            "timestamp": 1.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 250,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "NO COMM: Proceeding on main road",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 190
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 4
+                    },
+                    "heading": 1.5708,
+                    "intention": "NO COMM: Approaching junction",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "FLASHING_RED",
+            "log": "WARNING: Both vehicles approaching junction with no coordination"
+        },
+        {
+            "step": 15,
+            "timestamp": 1.5,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 275,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "NO COMM: No awareness of Vehicle B",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 210
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 4
+                    },
+                    "heading": 1.5708,
+                    "intention": "NO COMM: Glancing check - proceeding",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "FLASHING_RED",
+            "log": "NO COMM: Vehicle B performing minimal check - doesn't see A approaching fast"
+        },
+        {
+            "step": 20,
+            "timestamp": 2.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 300,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "NO COMM: Entering junction zone",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 230
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 4
+                    },
+                    "heading": 1.5708,
+                    "intention": "NO COMM: Committing to merge!",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "FLASHING_RED",
+            "log": "DANGER: Vehicle B committing to merge - Vehicle A in blind spot!"
+        },
+        {
+            "step": 25,
+            "timestamp": 2.5,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 325,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "NO COMM: Approaching junction fast",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 250
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 4
+                    },
+                    "heading": 1.5708,
+                    "intention": "NO COMM: In junction!",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "FLASHING_RED",
+            "log": "ALERT: Both vehicles entering junction simultaneously!"
+        },
+        {
+            "step": 30,
+            "timestamp": 3.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 350,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "NO COMM: DANGER - Vehicle in path!",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 270
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 4
+                    },
+                    "heading": 1.5708,
+                    "intention": "NO COMM: DANGER - Vehicle approaching!",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "FLASHING_RED",
+            "log": "CRITICAL: Collision course detected - too late to stop!"
+        },
+        {
+            "step": 35,
+            "timestamp": 3.5,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 375,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 3,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "EMERGENCY BRAKE!",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 285
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 3
+                    },
+                    "heading": 1.5708,
+                    "intention": "EMERGENCY BRAKE!",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "FLASHING_RED",
+            "log": "EMERGENCY: Both vehicles braking - TOO LATE!"
+        },
+        {
+            "step": 40,
+            "timestamp": 4.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 390,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "COLLISION!",
+                    "crashed": true
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 295
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 1.5708,
+                    "intention": "COLLISION!",
+                    "crashed": true
+                }
+            ],
+            "traffic_light": "FLASHING_RED",
+            "collision_event": {
+                "vehicles_involved": [
+                    "A",
+                    "B"
+                ],
+                "collision_point": {
+                    "x": 395,
+                    "y": 297
+                },
+                "root_cause": "No V2V communication - Vehicle B merged without knowing A was approaching",
+                "severity": "MODERATE"
+            },
+            "log": "COLLISION DETECTED! Vehicle A and B collided at T-junction. ROOT CAUSE: No intention sharing - B could not coordinate with A"
+        },
+        {
+            "step": 45,
+            "timestamp": 4.5,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 390,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "CRASHED",
+                    "crashed": true
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 295
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 1.5708,
+                    "intention": "CRASHED",
+                    "crashed": true
+                }
+            ],
+            "traffic_light": "FLASHING_RED",
+            "log": "SYSTEM: Simulation ended - collision at T-junction due to lack of AI coordination"
+        }
+    ],
+    "analysis": {
+        "collision_cause": "Without V2V intention sharing, Vehicle B attempted to merge without knowing Vehicle A was approaching on the main road",
+        "ai_comparison": "With AI, Vehicle B would have broadcast merge intent and waited for Vehicle A to pass or acknowledge",
+        "safety_recommendation": "T-junction merges require intention sharing for safe coordination"
+    }
+}

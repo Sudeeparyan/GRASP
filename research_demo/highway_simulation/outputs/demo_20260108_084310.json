@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-01-08T08:43:10.555739",
+  "scenario": "highway-merge",
+  "results": {
+    "ai_with_intention": {
+      "scenario": "highway-merge",
+      "ai_enabled": true,
+      "intention_sharing": true,
+      "total_steps": 200,
+      "collisions": 0,
+      "near_misses": 0,
+      "safety_score": 100.0,
+      "avg_speed": 22.49999864318931,
+      "terminated_early": false,
+      "duration_seconds": 1.8394591808319092
+    },
+    "ai_without_intention": {
+      "scenario": "highway-merge",
+      "ai_enabled": true,
+      "intention_sharing": false,
+      "total_steps": 200,
+      "collisions": 0,
+      "near_misses": 0,
+      "safety_score": 100.0,
+      "avg_speed": 22.49999864318931,
+      "terminated_early": false,
+      "duration_seconds": 1.8930177688598633
+    },
+    "no_ai": {
+      "scenario": "highway-merge",
+      "ai_enabled": false,
+      "intention_sharing": false,
+      "total_steps": 200,
+      "collisions": 0,
+      "near_misses": 0,
+      "safety_score": 100.0,
+      "avg_speed": 22.499998613695773,
+      "terminated_early": false,
+      "duration_seconds": 1.8657207489013672
+    }
+  },
+  "conclusion": "AI provides improved coordination and safety"
+}

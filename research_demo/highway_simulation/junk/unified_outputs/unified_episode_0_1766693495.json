@@ -1,0 +1,1929 @@
+{
+  "episode": 0,
+  "config": {
+    "scenario": "highway-merge",
+    "llm_model": "gemini-1.5-flash",
+    "num_cavs": 4,
+    "intention_sharing": true
+  },
+  "results": {
+    "total_steps": 100,
+    "total_reward": 99.05657672667333,
+    "collisions": 0,
+    "near_misses": 0,
+    "successful_avoidances": 43,
+    "avg_speed": 30.0,
+    "avg_safety_score": 0.85,
+    "avg_ttc": 5.403368940258748,
+    "emergency_brakes": 15,
+    "decision_distribution": {
+      "llm": 0,
+      "isdt": 0,
+      "mappo": 0,
+      "qfairmix": 0,
+      "hybrid": 100
+    }
+  },
+  "trajectory": [
+    {
+      "step": 1,
+      "position": [
+        30.0,
+        4.0
+      ],
+      "velocity": [
+        30.0,
+        0.0
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 8.068612024381888,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 2,
+      "position": [
+        35.97340536152905,
+        3.469639038685807
+      ],
+      "velocity": [
+        29.79121751161085,
+        -3.533179754256929
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 5.9634677005276995,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 3,
+      "position": [
+        41.842777288174744,
+        2.2394652505023935
+      ],
+      "velocity": [
+        29.167776054940596,
+        -7.017181771112529
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 3.1091134664472913,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 4,
+      "position": [
+        47.52642097486198,
+        0.32660121842629664
+      ],
+      "velocity": [
+        28.138353207235145,
+        -10.403512809858006
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.1079558667513028,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 5,
+      "position": [
+        52.945226736789174,
+        -2.2423282233713535
+      ],
+      "velocity": [
+        26.717277332744402,
+        -13.645039095774777
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -4.0
+      },
+      "collision_risk": 0.0,
+      "ttc": 1.6348872242067587,
+      "safety_score": 1.0,
+      "intention": "DEFENSIVE_BRAKE - Close proximity"
+    },
+    {
+      "step": 6,
+      "position": [
+        54.51784664515209,
+        -7.7696825974163595
+      ],
+      "velocity": [
+        0.7588342716105712,
+        -29.990401306888664
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -8.0
+      },
+      "collision_risk": 0.0,
+      "ttc": 0.5402260946249879,
+      "safety_score": 0.0,
+      "intention": "EMERGENCY_BRAKE - Imminent collision"
+    },
+    {
+      "step": 7,
+      "position": [
+        50.4109631139682,
+        -11.78941982934389
+      ],
+      "velocity": [
+        -25.993021985438276,
+        -14.978745209947409
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -8.0
+      },
+      "collision_risk": 0.0,
+      "ttc": 0.33722938017751425,
+      "safety_score": 0.0,
+      "intention": "EMERGENCY_BRAKE - Imminent collision"
+    },
+    {
+      "step": 8,
+      "position": [
+        44.91860411434048,
+        -10.098629371699216
+      ],
+      "velocity": [
+        -25.567393755413875,
+        15.694214747977151
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -8.0
+      },
+      "collision_risk": 0.0,
+      "ttc": 0.2750992361975873,
+      "safety_score": 0.0,
+      "intention": "EMERGENCY_BRAKE - Imminent collision"
+    },
+    {
+      "step": 9,
+      "position": [
+        43.78340709694481,
+        -4.465148433225219
+      ],
+      "velocity": [
+        1.5906955001859509,
+        29.95779844757769
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -8.0
+      },
+      "collision_risk": 0.0,
+      "ttc": 0.31354866892865807,
+      "safety_score": 0.0,
+      "intention": "EMERGENCY_BRAKE - Imminent collision"
+    },
+    {
+      "step": 10,
+      "position": [
+        48.19229828172308,
+        -0.7791671156873353
+      ],
+      "velocity": [
+        27.08560367956541,
+        12.898452361175453
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -8.0
+      },
+      "collision_risk": 0.12213491412618827,
+      "ttc": 0.4891094387478951,
+      "safety_score": 0.0,
+      "intention": "EMERGENCY_BRAKE - Imminent collision"
+    },
+    {
+      "step": 11,
+      "position": [
+        53.53548001426511,
+        -2.8946313024517885
+      ],
+      "velocity": [
+        24.26065839070294,
+        -17.647108954432593
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -8.0
+      },
+      "collision_risk": 0.14789732729526972,
+      "ttc": 0.6259605062908286,
+      "safety_score": 0.0,
+      "intention": "EMERGENCY_BRAKE - Imminent collision"
+    },
+    {
+      "step": 12,
+      "position": [
+        54.22628989228749,
+        -8.599678319337853
+      ],
+      "velocity": [
+        -3.9304666147345353,
+        -29.74140938473591
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -8.0
+      },
+      "collision_risk": 0.0,
+      "ttc": 0.3998919233964262,
+      "safety_score": 0.0,
+      "intention": "EMERGENCY_BRAKE - Imminent collision"
+    },
+    {
+      "step": 13,
+      "position": [
+        49.54243888167991,
+        -11.929290828757566
+      ],
+      "velocity": [
+        -28.01201961624151,
+        -10.739029612553495
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -8.0
+      },
+      "collision_risk": 0.0,
+      "ttc": 0.46821357215567794,
+      "safety_score": 0.0,
+      "intention": "EMERGENCY_BRAKE - Imminent collision"
+    },
+    {
+      "step": 14,
+      "position": [
+        44.381213963996984,
+        -9.402130940356605
+      ],
+      "velocity": [
+        -22.80508784677857,
+        19.491741027951104
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -8.0
+      },
+      "collision_risk": 0.0,
+      "ttc": 0.6266463435147045,
+      "safety_score": 0.0,
+      "intention": "EMERGENCY_BRAKE - Imminent collision"
+    },
+    {
+      "step": 15,
+      "position": [
+        44.139029231190186,
+        -3.660517377284882
+      ],
+      "velocity": [
+        6.246124958163083,
+        29.342561629943155
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -8.0
+      },
+      "collision_risk": 0.0,
+      "ttc": 0.9869718741978541,
+      "safety_score": 0.0,
+      "intention": "EMERGENCY_BRAKE - Imminent collision"
+    },
+    {
+      "step": 16,
+      "position": [
+        49.06910540621163,
+        -0.7077003052433604
+      ],
+      "velocity": [
+        28.766586384911882,
+        8.513724670166535
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.5
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.549794034214437,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 17,
+      "position": [
+        54.99815883711813,
+        -1.175382848797335
+      ],
+      "velocity": [
+        29.40804913167185,
+        -5.930147238406029
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.5
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.7916712205659904,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 18,
+      "position": [
+        60.01990988732751,
+        -4.36198259426434
+      ],
+      "velocity": [
+        23.2191032956361,
+        -18.99666397414506
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -4.0
+      },
+      "collision_risk": 0.0,
+      "ttc": 1.5525275561362426,
+      "safety_score": 1.0,
+      "intention": "DEFENSIVE_BRAKE - Close proximity"
+    },
+    {
+      "step": 19,
+      "position": [
+        60.38554807274155,
+        -10.097057874486998
+      ],
+      "velocity": [
+        -5.613483397106366,
+        -29.470134104723908
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -8.0
+      },
+      "collision_risk": 0.0,
+      "ttc": 0.8840411195019763,
+      "safety_score": 0.0,
+      "intention": "EMERGENCY_BRAKE - Imminent collision"
+    },
+    {
+      "step": 20,
+      "position": [
+        55.520131583423236,
+        -13.155243960702695
+      ],
+      "velocity": [
+        -28.576788787014234,
+        -9.130560914991893
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -8.0
+      },
+      "collision_risk": 0.0,
+      "ttc": 0.8877927361405985,
+      "safety_score": 0.0,
+      "intention": "EMERGENCY_BRAKE - Imminent collision"
+    },
+    {
+      "step": 21,
+      "position": [
+        50.510786542517316,
+        -10.338997875289506
+      ],
+      "velocity": [
+        -21.66110456253484,
+        20.75563897187779
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -8.0
+      },
+      "collision_risk": 0.0,
+      "ttc": 1.1151484635651239,
+      "safety_score": 0.0,
+      "intention": "EMERGENCY_BRAKE - Imminent collision"
+    },
+    {
+      "step": 22,
+      "position": [
+        50.59512623007593,
+        -4.592897756986975
+      ],
+      "velocity": [
+        7.902747833808649,
+        28.94039696816947
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -4.0
+      },
+      "collision_risk": 0.0,
+      "ttc": 1.7461111971164807,
+      "safety_score": 1.0,
+      "intention": "DEFENSIVE_BRAKE - Close proximity"
+    },
+    {
+      "step": 23,
+      "position": [
+        55.684967727177494,
+        -1.9248847722290798
+      ],
+      "velocity": [
+        29.203736189991297,
+        6.865988096799511
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 4.461537415840735,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 24,
+      "position": [
+        61.621207939889636,
+        -1.0740578218981724
+      ],
+      "velocity": [
+        29.80912090414377,
+        3.378803178958334
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 4.6756929232113995,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 25,
+      "position": [
+        67.61633953766844,
+        -0.9282789216952166
+      ],
+      "velocity": [
+        29.99959745569225,
+        -0.15541073458151383
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 4.606871605235347,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 26,
+      "position": [
+        73.58691728763358,
+        -1.489577143722813
+      ],
+      "velocity": [
+        29.772514633409262,
+        -3.6874615121288077
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 4.2328724581413235,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 27,
+      "position": [
+        79.44983771780117,
+        -2.7501398720127397
+      ],
+      "velocity": [
+        29.13103316507526,
+        -7.168187130320005
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 3.691834461061007,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 28,
+      "position": [
+        85.12349582039532,
+        -4.6924215450194655
+      ],
+      "velocity": [
+        28.084081723837855,
+        -10.549139952090721
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 3.148278030522701,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 29,
+      "position": [
+        90.52892089828747,
+        -7.289387869353459
+      ],
+      "velocity": [
+        26.646232651505322,
+        -13.783261061223918
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.6917899200587017,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 30,
+      "position": [
+        95.59087574490671,
+        -10.504892105584236
+      ],
+      "velocity": [
+        24.837499128560978,
+        -16.825535267525147
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.34621531799473,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 31,
+      "position": [
+        100.23890385832034,
+        -14.294178188654058
+      ],
+      "velocity": [
+        22.68305661405503,
+        -19.6336176657175
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.5
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.105216778498376,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 32,
+      "position": [
+        103.0425236181849,
+        -19.539377688214234
+      ],
+      "velocity": [
+        10.865492756855238,
+        -27.96320917117215
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -4.0
+      },
+      "collision_risk": 0.0,
+      "ttc": 1.5424202254061,
+      "safety_score": 1.0,
+      "intention": "DEFENSIVE_BRAKE - Close proximity"
+    },
+    {
+      "step": 33,
+      "position": [
+        100.53871060861958,
+        -24.711968931061982
+      ],
+      "velocity": [
+        -19.388496878744828,
+        -22.892928794343945
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -8.0
+      },
+      "collision_risk": 0.0,
+      "ttc": 1.1821905999258986,
+      "safety_score": 0.0,
+      "intention": "EMERGENCY_BRAKE - Imminent collision"
+    },
+    {
+      "step": 34,
+      "position": [
+        94.79824997480861,
+        -24.980094767415782
+      ],
+      "velocity": [
+        -29.370485303983298,
+        6.113476343988015
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -8.0
+      },
+      "collision_risk": 0.0,
+      "ttc": 1.2625934204956888,
+      "safety_score": 0.0,
+      "intention": "EMERGENCY_BRAKE - Imminent collision"
+    },
+    {
+      "step": 35,
+      "position": [
+        91.82318641595835,
+        -20.0634112741192
+      ],
+      "velocity": [
+        -8.643620054031565,
+        28.727823314019865
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -4.0
+      },
+      "collision_risk": 0.0,
+      "ttc": 1.6584481760382226,
+      "safety_score": 1.0,
+      "intention": "DEFENSIVE_BRAKE - Close proximity"
+    },
+    {
+      "step": 36,
+      "position": [
+        94.72415261510221,
+        -15.102647737739076
+      ],
+      "velocity": [
+        21.12074187722955,
+        21.305263728840394
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 3.0810698063999133,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 37,
+      "position": [
+        99.3062270458087,
+        -11.233869083706763
+      ],
+      "velocity": [
+        23.482931391232515,
+        18.669545609753513
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 3.3675662019955945,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 38,
+      "position": [
+        104.3120492602652,
+        -7.931657957857307
+      ],
+      "velocity": [
+        25.518265915199944,
+        15.773969211366705
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 3.7117332167347654,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 39,
+      "position": [
+        109.6719440572472,
+        -5.241977283926786
+      ],
+      "velocity": [
+        27.19841596869063,
+        12.658837576731708
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 4.115969518832463,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 40,
+      "position": [
+        115.3113079585402,
+        -3.2022642768535614
+      ],
+      "velocity": [
+        28.499995824435565,
+        9.36750970147111
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 4.5620149978289275,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 41,
+      "position": [
+        121.15164760226124,
+        -1.8409093604520597
+      ],
+      "velocity": [
+        29.404889010360115,
+        5.945797027178344
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 4.980309899762051,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 42,
+      "position": [
+        127.11167227882008,
+        -1.1768610058574225
+      ],
+      "velocity": [
+        29.90050046972537,
+        2.4413257996328395
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 5.22166506530298,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 43,
+      "position": [
+        133.10842540269454,
+        -1.219361990928515
+      ],
+      "velocity": [
+        29.97993186961396,
+        -1.097125832940395
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 5.117989393066249,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 44,
+      "position": [
+        139.0584391712541,
+        -1.9678207515705282
+      ],
+      "velocity": [
+        29.64207761767089,
+        -4.6203067547484755
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 4.661092631250038,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 45,
+      "position": [
+        144.8788963391288,
+        -3.4118196156165626
+      ],
+      "velocity": [
+        28.891640250658394,
+        -8.07917840046472
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 4.036017958130178,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 46,
+      "position": [
+        150.48878293758054,
+        -5.531259804662177
+      ],
+      "velocity": [
+        27.739064980634147,
+        -11.425597314808376
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 3.431999683888707,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 47,
+      "position": [
+        155.81001589436895,
+        -8.296641185596645
+      ],
+      "velocity": [
+        26.200394309793573,
+        -14.612985253237502
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.9370900050203113,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 48,
+      "position": [
+        160.7685298589596,
+        -11.6694728780162
+      ],
+      "velocity": [
+        24.29704473756797,
+        -17.59697749673564
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.566741109310143,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 49,
+      "position": [
+        165.2953081057365,
+        -15.602809002343434
+      ],
+      "velocity": [
+        22.05550866795492,
+        -20.33604035690737
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.3079589592048255,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 50,
+      "position": [
+        169.3273431662498,
+        -20.041902111664484
+      ],
+      "velocity": [
+        19.506985666182945,
+        -22.79204927643263
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.140933838759131,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 51,
+      "position": [
+        172.8085138196191,
+        -24.92496521227568
+      ],
+      "velocity": [
+        16.686948197187174,
+        -24.930819478396447
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.0463131458329706,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 52,
+      "position": [
+        175.69036623440988,
+        -30.184031766503228
+      ],
+      "velocity": [
+        13.63464789030944,
+        -26.72258177847493
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.0072280133799145,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 53,
+      "position": [
+        177.9327883894001,
+        -35.74590170756075
+      ],
+      "velocity": [
+        10.3925692024418,
+        -28.142396937227257
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.0098150198275135,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 54,
+      "position": [
+        179.50456838608724,
+        -41.533160299022185
+      ],
+      "velocity": [
+        7.005838083984685,
+        -29.170502785193637
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.044355870466061,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 55,
+      "position": [
+        180.38382888187743,
+        -47.46525565757577
+      ],
+      "velocity": [
+        3.5215938782991874,
+        -29.792589289223013
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.1013476847865276,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 56,
+      "position": [
+        180.55833159715377,
+        -53.45961994120012
+      ],
+      "velocity": [
+        -0.011666802920127643,
+        -29.999997731428408
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.173925330861535,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 57,
+      "position": [
+        180.02564765784115,
+        -59.432818597132176
+      ],
+      "velocity": [
+        -3.5447650958630956,
+        -29.789841228431392
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.2591576444278005,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 58,
+      "position": [
+        178.79319140249788,
+        -65.30171167343671
+      ],
+      "velocity": [
+        -7.028524396974779,
+        -29.165044913408423
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.3541631661179454,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 59,
+      "position": [
+        176.87811718337878,
+        -70.98461103007637
+      ],
+      "velocity": [
+        -10.414454843866183,
+        -28.13430522165195
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.456993343865283,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 60,
+      "position": [
+        174.30708059787833,
+        -76.40241734245485
+      ],
+      "velocity": [
+        -13.655428237589675,
+        -26.71196884634374
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.5663663145941897,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 61,
+      "position": [
+        171.11586747373383,
+        -81.47972107167156
+      ],
+      "velocity": [
+        -16.70633401214894,
+        -24.917833049334675
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.6814770854545684,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 62,
+      "position": [
+        167.34889577208125,
+        -86.14585207726698
+      ],
+      "velocity": [
+        -19.52470712091377,
+        -22.776870106371927
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.801865869260026,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 63,
+      "position": [
+        163.05859734129143,
+        -90.33586326307454
+      ],
+      "velocity": [
+        -22.071319100493696,
+        -20.318879722174206
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 2.9273285693692714,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 64,
+      "position": [
+        158.30468812685186,
+        -93.99143456497752
+      ],
+      "velocity": [
+        -24.310724085151502,
+        -17.578074253331472
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 3.0578571382825492,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 65,
+      "position": [
+        153.1533369951203,
+        -97.06168469811622
+      ],
+      "velocity": [
+        -26.21175217187332,
+        -14.592602512242095
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 3.1936010233497023,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 66,
+      "position": [
+        147.67624473995338,
+        -99.5038793649724
+      ],
+      "velocity": [
+        -27.747943269029594,
+        -11.40401878018075
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 3.3348436694116828,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 67,
+      "position": [
+        141.94964609136247,
+        -101.28402606690094
+      ],
+      "velocity": [
+        -28.897915389959955,
+        -8.05670442021523
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 3.4819900757286066,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 68,
+      "position": [
+        136.05324861707152,
+        -102.37734724002671
+      ],
+      "velocity": [
+        -29.645662265265333,
+        -4.597250140445157
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 3.635562856547952,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 69,
+      "position": [
+        130.06912328622806,
+        -102.7686251300075
+      ],
+      "velocity": [
+        -29.98077613139164,
+        -1.073807505737117
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 3.7962052984811905,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 70,
+      "position": [
+        124.08056213732587,
+        -102.45241360540851
+      ],
+      "velocity": [
+        -29.898592594547964,
+        2.464581275844171
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 3.964690683776008,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 71,
+      "position": [
+        118.17091895026746,
+        -101.43311396149394
+      ],
+      "velocity": [
+        -29.400255553622763,
+        5.968665963318258
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 4.1419377653528695,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 72,
+      "position": [
+        112.42244905905861,
+        -99.72491365933516
+      ],
+      "velocity": [
+        -28.492701278446763,
+        9.389673788646666
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 4.329032821646997,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 73,
+      "position": [
+        106.91516445358708,
+        -97.35158885291564
+      ],
+      "velocity": [
+        -27.18856186501459,
+        12.67998831672468
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 4.527259257033486,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 74,
+      "position": [
+        101.72572010613268,
+        -94.3461734528247
+      ],
+      "velocity": [
+        -25.50598941145576,
+        15.793812210568625
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 4.742247270585063,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 75,
+      "position": [
+        96.92634702364334,
+        -90.75049933278729
+      ],
+      "velocity": [
+        -23.46840336202021,
+        18.687804676781017
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 4.979019218991147,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 76,
+      "position": [
+        92.58384687644373,
+        -86.61461407881791
+      ],
+      "velocity": [
+        -21.10416453575515,
+        21.32168471879684
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 5.231119140975662,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 77,
+      "position": [
+        88.75866219697134,
+        -81.99608438525095
+      ],
+      "velocity": [
+        -18.4461803770135,
+        23.658791801330047
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 5.501180624222832,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 78,
+      "position": [
+        85.50403509028804,
+        -76.95919479356122
+      ],
+      "velocity": [
+        -15.531446922246,
+        25.666596122225776
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 5.792340998985739,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 79,
+      "position": [
+        82.86526616613466,
+        -71.574052926595
+      ],
+      "velocity": [
+        -12.400533858364472,
+        27.317151389329677
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 6.108376364462019,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 80,
+      "position": [
+        80.8790840073291,
+        -65.91561367230655
+      ],
+      "velocity": [
+        -9.097019840062737,
+        28.587483800249103
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 6.45387727129069,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 81,
+      "position": [
+        79.57313395077199,
+        -60.062635899223125
+      ],
+      "velocity": [
+        -5.666885925818754,
+        29.459911810861847
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 6.834479655716163,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 82,
+      "position": [
+        78.96559329663133,
+        -54.09658622494145
+      ],
+      "velocity": [
+        -2.1578755752407828,
+        29.922292241768165
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 7.257170956627688,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 83,
+      "position": [
+        79.06491830154506,
+        -48.10050509591817
+      ],
+      "velocity": [
+        1.3811698841527162,
+        29.968189297171584
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 7.730698393230557,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 84,
+      "position": [
+        79.86972647740086,
+        -42.15785096140001
+      ],
+      "velocity": [
+        4.900991071192779,
+        29.59696414364299
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 8.266114954593117,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 85,
+      "position": [
+        81.36881583395663,
+        -36.351338629243
+      ],
+      "velocity": [
+        8.352596184138402,
+        28.813783801936125
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 8.877507030170076,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 86,
+      "position": [
+        83.54132079746708,
+        -30.761787972351822
+      ],
+      "velocity": [
+        11.687942909361757,
+        27.62954922809093
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 9.582949506275074,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 87,
+      "position": [
+        86.35700263511092,
+        -25.466999010401327
+      ],
+      "velocity": [
+        14.860607114267324,
+        26.060743584851668
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 10.405710534811202,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 88,
+      "position": [
+        89.77667034284976,
+        -20.540669024389608
+      ],
+      "velocity": [
+        17.82642901702022,
+        24.12920281528463
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 11.375625397554073,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 89,
+      "position": [
+        93.75272613845124,
+        -16.051366776523704
+      ],
+      "velocity": [
+        20.54412783915539,
+        21.861811711942824
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 12.530231256529609,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 90,
+      "position": [
+        98.22982796705006,
+        -12.061578113099639
+      ],
+      "velocity": [
+        22.975876385821,
+        19.290129711940068
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 13.914320716425992,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 91,
+      "position": [
+        103.14565979794311,
+        -8.626836234470515
+      ],
+      "velocity": [
+        25.087827556169735,
+        16.449951626430106
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 15.574103434783934,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 92,
+      "position": [
+        108.43179899098662,
+        -5.7949487377293
+      ],
+      "velocity": [
+        26.850585455488158,
+        13.380809418623672
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 17.55629384835482,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 93,
+      "position": [
+        114.01466865986764,
+        -3.6053321907698423
+      ],
+      "velocity": [
+        28.239614551733105,
+        10.12542196501183
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 19.88275743752016,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 94,
+      "position": [
+        119.8165617764647,
+        -2.0884634996782934
+      ],
+      "velocity": [
+        29.23558118149398,
+        6.729100458476971
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 22.323438431707206,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 95,
+      "position": [
+        125.75672276196107,
+        -1.265455705780363
+      ],
+      "velocity": [
+        29.824622652016522,
+        3.2391177293860247
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 24.308777638012764,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 96,
+      "position": [
+        131.7524715102245,
+        -1.1477641167542962
+      ],
+      "velocity": [
+        29.998540193702055,
+        -0.29594973702002814
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 24.983984890938647,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 97,
+      "position": [
+        137.72035419836044,
+        -1.737026862121382
+      ],
+      "velocity": [
+        29.754913077408737,
+        -3.8268979285905376
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 23.90823202121429,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 98,
+      "position": [
+        143.5773048664993,
+        -3.025042092395436
+      ],
+      "velocity": [
+        29.09713230817515,
+        -7.304580168671555
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 21.595644470466713,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 99,
+      "position": [
+        149.24180159898333,
+        -4.993882139252477
+      ],
+      "velocity": [
+        28.034353426388975,
+        -10.680591180469024
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 18.93118383538572,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    },
+    {
+      "step": 100,
+      "position": [
+        154.63500121426048,
+        -7.616143047744304
+      ],
+      "velocity": [
+        26.581369073353326,
+        -13.907940831991464
+      ],
+      "action": {
+        "steering": 0.0,
+        "acceleration": -0.125
+      },
+      "collision_risk": 0.0,
+      "ttc": 16.47605781248479,
+      "safety_score": 1.0,
+      "intention": "MAINTAIN - Continuing current path"
+    }
+  ]
+}

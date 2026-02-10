@@ -1,0 +1,1004 @@
+{
+    "scenario": "highway_merge",
+    "mode": "without_ai",
+    "description": "No AI control - vehicles follow simple physics with no coordination, leading to collision",
+    "total_steps": 50,
+    "outcome": {
+        "collision": true,
+        "collision_step": 25,
+        "safety_score": 0.0,
+        "avg_speed": 18.5,
+        "near_misses": 2,
+        "coordination_events": 0
+    },
+    "initial_state": {
+        "vehicles": [
+            {
+                "id": "ego_0",
+                "type": "CAV",
+                "position": {
+                    "x": 100,
+                    "y": 280
+                },
+                "velocity": {
+                    "vx": 25,
+                    "vy": 0
+                },
+                "heading": 0,
+                "lane": 1,
+                "intention": null
+            },
+            {
+                "id": "vehicle_1",
+                "type": "HDV",
+                "position": {
+                    "x": 50,
+                    "y": 340
+                },
+                "velocity": {
+                    "vx": 22,
+                    "vy": -3
+                },
+                "heading": -0.15,
+                "lane": 2,
+                "intention": null
+            },
+            {
+                "id": "vehicle_2",
+                "type": "HDV",
+                "position": {
+                    "x": 180,
+                    "y": 280
+                },
+                "velocity": {
+                    "vx": 22,
+                    "vy": 0
+                },
+                "heading": 0,
+                "lane": 1,
+                "intention": null
+            },
+            {
+                "id": "vehicle_3",
+                "type": "HDV",
+                "position": {
+                    "x": 250,
+                    "y": 320
+                },
+                "velocity": {
+                    "vx": 20,
+                    "vy": 0
+                },
+                "heading": 0,
+                "lane": 2,
+                "intention": null
+            }
+        ]
+    },
+    "steps": [
+        {
+            "step": 0,
+            "timestamp": 0.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 100,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_1",
+                    "position": {
+                        "x": 50,
+                        "y": 340
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": -3
+                    },
+                    "heading": -0.15,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_2",
+                    "position": {
+                        "x": 180,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_3",
+                    "position": {
+                        "x": 250,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "log": "NO AI: Vehicles following basic physics only"
+        },
+        {
+            "step": 5,
+            "timestamp": 0.5,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 112.5,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_1",
+                    "position": {
+                        "x": 61,
+                        "y": 332
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": -3
+                    },
+                    "heading": -0.15,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_2",
+                    "position": {
+                        "x": 191,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_3",
+                    "position": {
+                        "x": 260,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "log": "NO AI: vehicle_1 approaching merge zone without communication"
+        },
+        {
+            "step": 10,
+            "timestamp": 1.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 125,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_1",
+                    "position": {
+                        "x": 72,
+                        "y": 318
+                    },
+                    "velocity": {
+                        "vx": 23,
+                        "vy": -4
+                    },
+                    "heading": -0.18,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_2",
+                    "position": {
+                        "x": 202,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_3",
+                    "position": {
+                        "x": 270,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "warning": "POTENTIAL COLLISION: vehicle_1 merge path intersects with ego_0"
+        },
+        {
+            "step": 15,
+            "timestamp": 1.5,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 137.5,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_1",
+                    "position": {
+                        "x": 88,
+                        "y": 302
+                    },
+                    "velocity": {
+                        "vx": 24,
+                        "vy": -4.5
+                    },
+                    "heading": -0.2,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_2",
+                    "position": {
+                        "x": 213,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_3",
+                    "position": {
+                        "x": 280,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "warning": "CRITICAL: Collision imminent - no coordination between vehicles"
+        },
+        {
+            "step": 18,
+            "timestamp": 1.8,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 145,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_1",
+                    "position": {
+                        "x": 102,
+                        "y": 289
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": -5
+                    },
+                    "heading": -0.22,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_2",
+                    "position": {
+                        "x": 219.6,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_3",
+                    "position": {
+                        "x": 286,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "warning": "EMERGENCY: vehicle_1 entering ego_0 lane without clearance!"
+        },
+        {
+            "step": 20,
+            "timestamp": 2.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 150,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_1",
+                    "position": {
+                        "x": 118,
+                        "y": 282
+                    },
+                    "velocity": {
+                        "vx": 26,
+                        "vy": -3
+                    },
+                    "heading": -0.12,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_2",
+                    "position": {
+                        "x": 224,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_3",
+                    "position": {
+                        "x": 290,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "warning": "DANGER: Vehicles on collision course - distance < 35m"
+        },
+        {
+            "step": 22,
+            "timestamp": 2.2,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 155,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_1",
+                    "position": {
+                        "x": 135,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 27,
+                        "vy": -1
+                    },
+                    "heading": -0.04,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_2",
+                    "position": {
+                        "x": 228.4,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_3",
+                    "position": {
+                        "x": 294,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "warning": "IMMINENT COLLISION: Distance = 20m, closing fast!"
+        },
+        {
+            "step": 25,
+            "timestamp": 2.5,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 162,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 0.3,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "vehicle_1",
+                    "position": {
+                        "x": 155,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": -0.2,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "vehicle_2",
+                    "position": {
+                        "x": 235,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_3",
+                    "position": {
+                        "x": 300,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "collision_event": {
+                "type": "SIDE_COLLISION",
+                "vehicles_involved": [
+                    "ego_0",
+                    "vehicle_1"
+                ],
+                "impact_speed": 26.5,
+                "location": {
+                    "x": 158,
+                    "y": 280
+                },
+                "severity": "HIGH",
+                "cause": "Uncoordinated merge - no intention sharing"
+            },
+            "log": "💥 COLLISION! ego_0 and vehicle_1 collided during uncoordinated merge"
+        },
+        {
+            "step": 30,
+            "timestamp": 3.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 162,
+                        "y": 283
+                    },
+                    "velocity": {
+                        "vx": -2,
+                        "vy": 1
+                    },
+                    "heading": 0.4,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "vehicle_1",
+                    "position": {
+                        "x": 152,
+                        "y": 278
+                    },
+                    "velocity": {
+                        "vx": -3,
+                        "vy": -1
+                    },
+                    "heading": -0.3,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "vehicle_2",
+                    "position": {
+                        "x": 246,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_3",
+                    "position": {
+                        "x": 310,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 18,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "log": "POST-COLLISION: Vehicles spinning after impact"
+        },
+        {
+            "step": 35,
+            "timestamp": 3.5,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 160,
+                        "y": 286
+                    },
+                    "velocity": {
+                        "vx": -1,
+                        "vy": 0.5
+                    },
+                    "heading": 0.5,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "vehicle_1",
+                    "position": {
+                        "x": 148,
+                        "y": 276
+                    },
+                    "velocity": {
+                        "vx": -1.5,
+                        "vy": -0.5
+                    },
+                    "heading": -0.4,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "vehicle_2",
+                    "position": {
+                        "x": 256,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 15,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_3",
+                    "position": {
+                        "x": 319,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 15,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "log": "Other vehicles slowing due to collision ahead"
+        },
+        {
+            "step": 40,
+            "timestamp": 4.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 158,
+                        "y": 288
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 0.5,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "vehicle_1",
+                    "position": {
+                        "x": 145,
+                        "y": 274
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": -0.4,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "vehicle_2",
+                    "position": {
+                        "x": 266,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 10,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_3",
+                    "position": {
+                        "x": 327,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 10,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "log": "Collision aftermath - traffic halted"
+        },
+        {
+            "step": 45,
+            "timestamp": 4.5,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 158,
+                        "y": 288
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 0.5,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "vehicle_1",
+                    "position": {
+                        "x": 145,
+                        "y": 274
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": -0.4,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "vehicle_2",
+                    "position": {
+                        "x": 271,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_3",
+                    "position": {
+                        "x": 332,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "log": "Vehicles coming to stop due to accident"
+        },
+        {
+            "step": 50,
+            "timestamp": 5.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 158,
+                        "y": 288
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 0.5,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "vehicle_1",
+                    "position": {
+                        "x": 145,
+                        "y": 274
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": -0.4,
+                    "intention": null,
+                    "crashed": true
+                },
+                {
+                    "id": "vehicle_2",
+                    "position": {
+                        "x": 273,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "vehicle_3",
+                    "position": {
+                        "x": 334,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "log": "DEMO COMPLETE: Without AI, collision occurred at step 25 due to lack of coordination"
+        }
+    ],
+    "summary": {
+        "total_ai_decisions": 0,
+        "coordination_events": 0,
+        "collision_occurred": true,
+        "collision_step": 25,
+        "collision_timestamp": 2.5,
+        "vehicles_crashed": [
+            "ego_0",
+            "vehicle_1"
+        ],
+        "cause_analysis": "Without AI decision-making and intention sharing, vehicle_1 attempted merge without awareness of ego_0's position and speed. No yielding or coordination occurred, resulting in side collision.",
+        "key_events": [
+            {
+                "step": 10,
+                "event": "Merge path intersection detected but no action taken"
+            },
+            {
+                "step": 18,
+                "event": "Emergency situation - vehicles too close"
+            },
+            {
+                "step": 25,
+                "event": "COLLISION - side impact during uncoordinated merge"
+            }
+        ]
+    }
+}

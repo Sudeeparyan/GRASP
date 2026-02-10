@@ -1,0 +1,4437 @@
+{
+    "scenario": "human_driver",
+    "mode": "with_ai",
+    "description": "AI-enabled collision avoidance",
+    "total_steps": 100,
+    "outcome": {
+        "collision": false,
+        "safety_score": 20.0,
+        "avg_speed": 8.468999999999998,
+        "near_misses": 16,
+        "coordination_events": 18
+    },
+    "initial_state": {
+        "vehicles": [
+            {
+                "id": "ai_car",
+                "type": "CAV",
+                "position": {
+                    "x": 341.22,
+                    "y": 400.0
+                },
+                "velocity": {
+                    "vx": 12.2,
+                    "vy": 0
+                },
+                "speed": 12.2,
+                "decision": {
+                    "action": "accelerate",
+                    "acceleration": 2.0,
+                    "steering": 0.0,
+                    "intention": "reaching_target_speed",
+                    "reasoning": "CLEAR: accelerating to target speed"
+                }
+            },
+            {
+                "id": "human_car",
+                "type": "HDV",
+                "position": {
+                    "x": 400.0,
+                    "y": 458.8
+                },
+                "velocity": {
+                    "vx": 0,
+                    "vy": -12
+                },
+                "speed": 12.0,
+                "decision": {
+                    "acceleration": 0,
+                    "steering": 0
+                }
+            }
+        ]
+    },
+    "trajectory": [
+        {
+            "step": 0,
+            "time": 0.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 341.22,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.2,
+                        "vy": 0
+                    },
+                    "speed": 12.2,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 458.8
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 1,
+            "time": 0.1,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 342.46000000000004,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.399999999999999,
+                        "vy": 0
+                    },
+                    "speed": 12.399999999999999,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 457.6
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 2,
+            "time": 0.2,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 343.72,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.599999999999998,
+                        "vy": 0
+                    },
+                    "speed": 12.599999999999998,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 456.40000000000003
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 3,
+            "time": 0.30000000000000004,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 345.0,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.799999999999997,
+                        "vy": 0
+                    },
+                    "speed": 12.799999999999997,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 455.20000000000005
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 4,
+            "time": 0.4,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 346.3,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.999999999999996,
+                        "vy": 0
+                    },
+                    "speed": 12.999999999999996,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 454.00000000000006
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 5,
+            "time": 0.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 347.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.199999999999996,
+                        "vy": 0
+                    },
+                    "speed": 13.199999999999996,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 452.80000000000007
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 6,
+            "time": 0.6000000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 348.96,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.399999999999995,
+                        "vy": 0
+                    },
+                    "speed": 13.399999999999995,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 451.6000000000001
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 7,
+            "time": 0.7000000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 350.32,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.599999999999994,
+                        "vy": 0
+                    },
+                    "speed": 13.599999999999994,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 450.4000000000001
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 8,
+            "time": 0.8,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 351.7,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.799999999999994,
+                        "vy": 0
+                    },
+                    "speed": 13.799999999999994,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 449.2000000000001
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 9,
+            "time": 0.9,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 353.09999999999997,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.999999999999993,
+                        "vy": 0
+                    },
+                    "speed": 13.999999999999993,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 448.0000000000001
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 10,
+            "time": 1.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 354.52,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.199999999999992,
+                        "vy": 0
+                    },
+                    "speed": 14.199999999999992,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 446.8000000000001
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 11,
+            "time": 1.1,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 355.96,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.399999999999991,
+                        "vy": 0
+                    },
+                    "speed": 14.399999999999991,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 445.60000000000014
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 12,
+            "time": 1.2000000000000002,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 357.41999999999996,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.59999999999999,
+                        "vy": 0
+                    },
+                    "speed": 14.59999999999999,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 444.40000000000015
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 13,
+            "time": 1.3,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 358.9,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.79999999999999,
+                        "vy": 0
+                    },
+                    "speed": 14.79999999999999,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 443.20000000000016
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 14,
+            "time": 1.4000000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 360.4,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.99999999999999,
+                        "vy": 0
+                    },
+                    "speed": 14.99999999999999,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 442.00000000000017
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 15,
+            "time": 1.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 361.91999999999996,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.199999999999989,
+                        "vy": 0
+                    },
+                    "speed": 15.199999999999989,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 440.8000000000002
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 16,
+            "time": 1.6,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 363.46,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.399999999999988,
+                        "vy": 0
+                    },
+                    "speed": 15.399999999999988,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 439.6000000000002
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 17,
+            "time": 1.7000000000000002,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 365.02,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.599999999999987,
+                        "vy": 0
+                    },
+                    "speed": 15.599999999999987,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 438.4000000000002
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 18,
+            "time": 1.8,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 366.59999999999997,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.799999999999986,
+                        "vy": 0
+                    },
+                    "speed": 15.799999999999986,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 437.2000000000002
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 19,
+            "time": 1.9000000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 368.2,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.999999999999986,
+                        "vy": 0
+                    },
+                    "speed": 15.999999999999986,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 436.0000000000002
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 20,
+            "time": 2.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 369.82,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 16.199999999999985,
+                        "vy": 0
+                    },
+                    "speed": 16.199999999999985,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 434.80000000000024
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 21,
+            "time": 2.1,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 371.38,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.599999999999985,
+                        "vy": 0
+                    },
+                    "speed": 15.599999999999985,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.8s, dist=30.2m"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 433.60000000000025
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 22,
+            "time": 2.2,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 372.88,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.999999999999986,
+                        "vy": 0
+                    },
+                    "speed": 14.999999999999986,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.8s, dist=28.6m"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 432.40000000000026
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 23,
+            "time": 2.3000000000000003,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 374.32,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.399999999999986,
+                        "vy": 0
+                    },
+                    "speed": 14.399999999999986,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.8s, dist=27.1m"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 431.2000000000003
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 24,
+            "time": 2.4000000000000004,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 375.7,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.799999999999986,
+                        "vy": 0
+                    },
+                    "speed": 13.799999999999986,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.0s, dist=25.7m"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 430.0000000000003
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 25,
+            "time": 2.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 377.02,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.199999999999987,
+                        "vy": 0
+                    },
+                    "speed": 13.199999999999987,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.0s, dist=24.3m"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 428.8000000000003
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 26,
+            "time": 2.6,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 378.28,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.599999999999987,
+                        "vy": 0
+                    },
+                    "speed": 12.599999999999987,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.0s, dist=23.0m"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 427.6000000000003
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 27,
+            "time": 2.7,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 379.47999999999996,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.999999999999988,
+                        "vy": 0
+                    },
+                    "speed": 11.999999999999988,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.0s, dist=21.7m"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 426.4000000000003
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 28,
+            "time": 2.8000000000000003,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 380.61999999999995,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.399999999999988,
+                        "vy": 0
+                    },
+                    "speed": 11.399999999999988,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.0s, dist=20.5m"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 425.20000000000033
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 29,
+            "time": 2.9000000000000004,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 381.67999999999995,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 10.599999999999987,
+                        "vy": 0
+                    },
+                    "speed": 10.599999999999987,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 424.00000000000034
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 30,
+            "time": 3.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 382.65999999999997,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 9.799999999999986,
+                        "vy": 0
+                    },
+                    "speed": 9.799999999999986,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 422.80000000000035
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 31,
+            "time": 3.1,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.55999999999995,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 8.999999999999986,
+                        "vy": 0
+                    },
+                    "speed": 8.999999999999986,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 421.60000000000036
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 32,
+            "time": 3.2,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 384.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 8.199999999999985,
+                        "vy": 0
+                    },
+                    "speed": 8.199999999999985,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 420.4000000000004
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 33,
+            "time": 3.3000000000000003,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 385.11999999999995,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.399999999999985,
+                        "vy": 0
+                    },
+                    "speed": 7.399999999999985,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 419.2000000000004
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 34,
+            "time": 3.4000000000000004,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 385.78,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 6.599999999999985,
+                        "vy": 0
+                    },
+                    "speed": 6.599999999999985,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 418.0000000000004
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 35,
+            "time": 3.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 386.35999999999996,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 5.799999999999986,
+                        "vy": 0
+                    },
+                    "speed": 5.799999999999986,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 416.8000000000004
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 36,
+            "time": 3.6,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 386.85999999999996,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 4.999999999999986,
+                        "vy": 0
+                    },
+                    "speed": 4.999999999999986,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 415.6000000000004
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 37,
+            "time": 3.7,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 387.28,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 4.199999999999986,
+                        "vy": 0
+                    },
+                    "speed": 4.199999999999986,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 414.40000000000043
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 38,
+            "time": 3.8000000000000003,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 387.61999999999995,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 3.399999999999986,
+                        "vy": 0
+                    },
+                    "speed": 3.399999999999986,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 413.20000000000044
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 39,
+            "time": 3.9000000000000004,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 387.92999999999995,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 3.0999999999999863,
+                        "vy": 0
+                    },
+                    "speed": 3.0999999999999863,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=12.4m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 412.00000000000045
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 40,
+            "time": 4.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 388.2099999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 2.7999999999999865,
+                        "vy": 0
+                    },
+                    "speed": 2.7999999999999865,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=12.1m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 410.80000000000047
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 41,
+            "time": 4.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 388.4599999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 2.4999999999999867,
+                        "vy": 0
+                    },
+                    "speed": 2.4999999999999867,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=11.8m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 409.6000000000005
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 42,
+            "time": 4.2,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 388.6799999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 2.199999999999987,
+                        "vy": 0
+                    },
+                    "speed": 2.199999999999987,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=11.5m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 408.4000000000005
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 43,
+            "time": 4.3,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 388.8699999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.8999999999999868,
+                        "vy": 0
+                    },
+                    "speed": 1.8999999999999868,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=11.3m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 407.2000000000005
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 44,
+            "time": 4.4,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.0299999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.5999999999999868,
+                        "vy": 0
+                    },
+                    "speed": 1.5999999999999868,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=11.1m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 406.0000000000005
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 45,
+            "time": 4.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.1599999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.2999999999999867,
+                        "vy": 0
+                    },
+                    "speed": 1.2999999999999867,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=11.0m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 404.8000000000005
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 46,
+            "time": 4.6000000000000005,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.25999999999993,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0.9999999999999867,
+                        "vy": 0
+                    },
+                    "speed": 0.9999999999999867,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.8m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 403.60000000000053
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 47,
+            "time": 4.7,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.3299999999999,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0.6999999999999866,
+                        "vy": 0
+                    },
+                    "speed": 0.6999999999999866,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.7m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 402.40000000000055
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 48,
+            "time": 4.800000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.36999999999995,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0.3999999999999866,
+                        "vy": 0
+                    },
+                    "speed": 0.3999999999999866,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.7m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 401.20000000000056
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 49,
+            "time": 4.9,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0.09999999999998654,
+                        "vy": 0
+                    },
+                    "speed": 0.09999999999998654,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 400.00000000000057
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 50,
+            "time": 5.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 398.8000000000006
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 51,
+            "time": 5.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 397.6000000000006
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 52,
+            "time": 5.2,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 396.4000000000006
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 53,
+            "time": 5.300000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 395.2000000000006
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 54,
+            "time": 5.4,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 394.0000000000006
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 55,
+            "time": 5.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 392.80000000000064
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 56,
+            "time": 5.6000000000000005,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 391.60000000000065
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 57,
+            "time": 5.7,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 390.40000000000066
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 58,
+            "time": 5.800000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 389.20000000000067
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 59,
+            "time": 5.9,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 388.0000000000007
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 60,
+            "time": 6.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 386.8000000000007
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 61,
+            "time": 6.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 385.6000000000007
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 62,
+            "time": 6.2,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 384.4000000000007
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 63,
+            "time": 6.300000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 383.2000000000007
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 64,
+            "time": 6.4,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 382.00000000000074
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 65,
+            "time": 6.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 380.80000000000075
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 66,
+            "time": 6.6000000000000005,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 379.60000000000076
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 67,
+            "time": 6.7,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 378.4000000000008
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 68,
+            "time": 6.800000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 377.2000000000008
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 69,
+            "time": 6.9,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 376.0000000000008
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 70,
+            "time": 7.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 374.8000000000008
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 71,
+            "time": 7.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 373.6000000000008
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 72,
+            "time": 7.2,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 372.40000000000083
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 73,
+            "time": 7.300000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 371.20000000000084
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 74,
+            "time": 7.4,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 370.00000000000085
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 75,
+            "time": 7.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 368.80000000000086
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 76,
+            "time": 7.6000000000000005,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 367.6000000000009
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 77,
+            "time": 7.7,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 366.4000000000009
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 78,
+            "time": 7.800000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 365.2000000000009
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 79,
+            "time": 7.9,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 364.0000000000009
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 80,
+            "time": 8.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 362.8000000000009
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 81,
+            "time": 8.1,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 361.60000000000093
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 82,
+            "time": 8.200000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 360.40000000000094
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 83,
+            "time": 8.3,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 359.20000000000095
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 84,
+            "time": 8.4,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 358.00000000000097
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 85,
+            "time": 8.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 356.800000000001
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 86,
+            "time": 8.6,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 355.600000000001
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 87,
+            "time": 8.700000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 354.400000000001
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 88,
+            "time": 8.8,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 353.200000000001
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 89,
+            "time": 8.9,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 352.000000000001
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 90,
+            "time": 9.0,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 350.80000000000103
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 91,
+            "time": 9.1,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 349.60000000000105
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 92,
+            "time": 9.200000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 348.40000000000106
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 93,
+            "time": 9.3,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 347.20000000000107
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 94,
+            "time": 9.4,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 346.0000000000011
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 95,
+            "time": 9.5,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 344.8000000000011
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 96,
+            "time": 9.600000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 343.6000000000011
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 97,
+            "time": 9.700000000000001,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 342.4000000000011
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 98,
+            "time": 9.8,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 341.2000000000011
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 99,
+            "time": 9.9,
+            "vehicles": [
+                {
+                    "id": "ai_car",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.37999999999994,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=10.6m, slowing"
+                    }
+                },
+                {
+                    "id": "human_car",
+                    "type": "HDV",
+                    "position": {
+                        "x": 400.0,
+                        "y": 340.00000000000114
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -12
+                    },
+                    "speed": 12.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        }
+    ],
+    "reasoning_log": [
+        "[ai_car] CRITICAL: TTC=2.8s, dist=30.2m",
+        "[ai_car] CRITICAL: TTC=2.8s, dist=28.6m",
+        "[ai_car] CRITICAL: TTC=2.8s, dist=27.1m",
+        "[ai_car] CRITICAL: TTC=2.0s, dist=25.7m",
+        "[ai_car] CRITICAL: TTC=2.0s, dist=24.3m",
+        "[ai_car] CRITICAL: TTC=2.0s, dist=23.0m",
+        "[ai_car] CRITICAL: TTC=2.0s, dist=21.7m",
+        "[ai_car] CRITICAL: TTC=2.0s, dist=20.5m",
+        "[ai_car] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[ai_car] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[ai_car] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[ai_car] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[ai_car] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[ai_car] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[ai_car] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[ai_car] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[ai_car] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[ai_car] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[ai_car] CAUTION: dist=12.4m, slowing",
+        "[ai_car] CAUTION: dist=12.1m, slowing",
+        "[ai_car] CAUTION: dist=11.8m, slowing",
+        "[ai_car] CAUTION: dist=11.5m, slowing",
+        "[ai_car] CAUTION: dist=11.3m, slowing",
+        "[ai_car] CAUTION: dist=11.1m, slowing",
+        "[ai_car] CAUTION: dist=11.0m, slowing",
+        "[ai_car] CAUTION: dist=10.8m, slowing",
+        "[ai_car] CAUTION: dist=10.7m, slowing",
+        "[ai_car] CAUTION: dist=10.7m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing",
+        "[ai_car] CAUTION: dist=10.6m, slowing"
+    ]
+}

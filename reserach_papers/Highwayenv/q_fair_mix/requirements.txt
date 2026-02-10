@@ -1,0 +1,36 @@
+# Q-FAIR-MIX Implementation Requirements
+# Paper: Multi-Agent RL for Twin-Vehicles Cooperative Driving
+
+# Core Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+
+# Highway Environment
+highway-env>=1.8.0
+gymnasium>=0.28.0
+
+# Optimization for Bézier Curves
+cvxopt>=1.3.0
+
+# Visualization & Logging
+matplotlib>=3.7.0
+seaborn>=0.12.0
+tensorboard>=2.13.0
+pygame>=2.3.0
+
+# Data Processing
+pandas>=2.0.0
+scipy>=1.10.0
+
+# Configuration
+pyyaml>=6.0
+hydra-core>=1.3.0
+
+# Utilities
+tqdm>=4.65.0
+colorama>=0.4.6
+
+# Testing
+pytest>=7.3.0
+pytest-cov>=4.1.0

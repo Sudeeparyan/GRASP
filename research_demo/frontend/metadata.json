@@ -1,0 +1,5 @@
+{
+  "name": "AutoDrive AI Sim",
+  "description": "An autonomous driving simulation demonstrating collision avoidance via Gemini AI intention sharing.",
+  "requestFramePermissions": []
+}

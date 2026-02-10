@@ -1,0 +1,2088 @@
+{
+    "scenario": "highway_overtake",
+    "mode": "without_ai",
+    "description": "No AI collision avoidance",
+    "total_steps": 33,
+    "outcome": {
+        "collision": true,
+        "safety_score": 0.0,
+        "avg_speed": 16.991919191919198,
+        "near_misses": 4,
+        "coordination_events": 0
+    },
+    "initial_state": {
+        "vehicles": [
+            {
+                "id": "ego_0",
+                "type": "CAV",
+                "position": {
+                    "x": 52.835,
+                    "y": 280.0
+                },
+                "velocity": {
+                    "vx": 28.35,
+                    "vy": 0
+                },
+                "speed": 28.35,
+                "decision": {
+                    "action": "accelerate",
+                    "acceleration": 3.5,
+                    "steering": 0.0,
+                    "intention": "not_checking",
+                    "reasoning": "Distracted - texting while driving"
+                }
+            },
+            {
+                "id": "slow_hdv_1",
+                "type": "HDV",
+                "position": {
+                    "x": 131.0,
+                    "y": 280.0
+                },
+                "velocity": {
+                    "vx": 10.0,
+                    "vy": 0
+                },
+                "speed": 10.0,
+                "decision": {
+                    "acceleration": 0,
+                    "steering": 0
+                }
+            },
+            {
+                "id": "slow_hdv_2",
+                "type": "HDV",
+                "position": {
+                    "x": 200.8,
+                    "y": 280.0
+                },
+                "velocity": {
+                    "vx": 8.0,
+                    "vy": 0
+                },
+                "speed": 8.0,
+                "decision": {
+                    "acceleration": 0,
+                    "steering": 0
+                }
+            }
+        ]
+    },
+    "trajectory": [
+        {
+            "step": 0,
+            "time": 0.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 52.835,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 28.35,
+                        "vy": 0
+                    },
+                    "speed": 28.35,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 131.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 200.8,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 1,
+            "time": 0.1,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 55.705,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 28.700000000000003,
+                        "vy": 0
+                    },
+                    "speed": 28.700000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 132.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 201.60000000000002,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 2,
+            "time": 0.2,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 58.61,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 29.050000000000004,
+                        "vy": 0
+                    },
+                    "speed": 29.050000000000004,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 133.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 202.40000000000003,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 3,
+            "time": 0.30000000000000004,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 61.55,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 29.400000000000006,
+                        "vy": 0
+                    },
+                    "speed": 29.400000000000006,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 134.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 203.20000000000005,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 4,
+            "time": 0.4,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 64.52499999999999,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 29.750000000000007,
+                        "vy": 0
+                    },
+                    "speed": 29.750000000000007,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 135.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 204.00000000000006,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 5,
+            "time": 0.5,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 67.535,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 30.10000000000001,
+                        "vy": 0
+                    },
+                    "speed": 30.10000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 136.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 204.80000000000007,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 6,
+            "time": 0.6000000000000001,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 70.58,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 30.45000000000001,
+                        "vy": 0
+                    },
+                    "speed": 30.45000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 137.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 205.60000000000008,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 7,
+            "time": 0.7000000000000001,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 73.66,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 30.80000000000001,
+                        "vy": 0
+                    },
+                    "speed": 30.80000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 138.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 206.4000000000001,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 8,
+            "time": 0.8,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 76.77499999999999,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 31.150000000000013,
+                        "vy": 0
+                    },
+                    "speed": 31.150000000000013,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 139.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 207.2000000000001,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 9,
+            "time": 0.9,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 79.925,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 31.500000000000014,
+                        "vy": 0
+                    },
+                    "speed": 31.500000000000014,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 140.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 208.0000000000001,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 10,
+            "time": 1.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 83.11,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 31.850000000000016,
+                        "vy": 0
+                    },
+                    "speed": 31.850000000000016,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 141.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 208.80000000000013,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 11,
+            "time": 1.1,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 86.33,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 32.20000000000002,
+                        "vy": 0
+                    },
+                    "speed": 32.20000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 142.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 209.60000000000014,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 12,
+            "time": 1.2000000000000002,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 89.585,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 32.55000000000002,
+                        "vy": 0
+                    },
+                    "speed": 32.55000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 143.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 210.40000000000015,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 13,
+            "time": 1.3,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 92.875,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 32.90000000000002,
+                        "vy": 0
+                    },
+                    "speed": 32.90000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 144.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 211.20000000000016,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 14,
+            "time": 1.4000000000000001,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 96.19500000000001,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 33.20000000000002,
+                        "vy": 0
+                    },
+                    "speed": 33.20000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "oblivious",
+                        "reasoning": "Oblivious to danger - accelerating"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 145.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 212.00000000000017,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 15,
+            "time": 1.5,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 99.55000000000001,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 33.55000000000002,
+                        "vy": 0
+                    },
+                    "speed": 33.55000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 146.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 212.80000000000018,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 16,
+            "time": 1.6,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 102.94000000000001,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 33.90000000000002,
+                        "vy": 0
+                    },
+                    "speed": 33.90000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 147.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 213.6000000000002,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 17,
+            "time": 1.7000000000000002,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 106.36500000000001,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 34.25000000000002,
+                        "vy": 0
+                    },
+                    "speed": 34.25000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 148.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 214.4000000000002,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 18,
+            "time": 1.8,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 109.82500000000002,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 34.60000000000002,
+                        "vy": 0
+                    },
+                    "speed": 34.60000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 149.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 215.20000000000022,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 19,
+            "time": 1.9000000000000001,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 113.32000000000002,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 34.950000000000024,
+                        "vy": 0
+                    },
+                    "speed": 34.950000000000024,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 150.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 216.00000000000023,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 20,
+            "time": 2.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 116.82000000000002,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 35,
+                        "vy": 0
+                    },
+                    "speed": 35.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 151.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 216.80000000000024,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 21,
+            "time": 2.1,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 120.32000000000002,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 35,
+                        "vy": 0
+                    },
+                    "speed": 35.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 152.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 217.60000000000025,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 22,
+            "time": 2.2,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 123.82000000000002,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 35,
+                        "vy": 0
+                    },
+                    "speed": 35.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 153.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 218.40000000000026,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 23,
+            "time": 2.3000000000000003,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 127.32000000000002,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 35,
+                        "vy": 0
+                    },
+                    "speed": 35.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 154.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 219.20000000000027,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 24,
+            "time": 2.4000000000000004,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 130.82000000000002,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 35,
+                        "vy": 0
+                    },
+                    "speed": 35.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 155.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 220.00000000000028,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 25,
+            "time": 2.5,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 134.32000000000002,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 35,
+                        "vy": 0
+                    },
+                    "speed": 35.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 156.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 220.8000000000003,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 26,
+            "time": 2.6,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 137.82000000000002,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 35,
+                        "vy": 0
+                    },
+                    "speed": 35.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 157.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 221.6000000000003,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 27,
+            "time": 2.7,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 141.32000000000002,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 35,
+                        "vy": 0
+                    },
+                    "speed": 35.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 158.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 222.40000000000032,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 28,
+            "time": 2.8000000000000003,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 144.82000000000002,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 35,
+                        "vy": 0
+                    },
+                    "speed": 35.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 159.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 223.20000000000033,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 29,
+            "time": 2.9000000000000004,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 148.32000000000002,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 35,
+                        "vy": 0
+                    },
+                    "speed": 35.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "oblivious",
+                        "reasoning": "Oblivious to danger - accelerating"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 160.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 224.00000000000034,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 30,
+            "time": 3.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 151.82000000000002,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 35,
+                        "vy": 0
+                    },
+                    "speed": 35.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 161.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 224.80000000000035,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 31,
+            "time": 3.1,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 155.32000000000002,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 35,
+                        "vy": 0
+                    },
+                    "speed": 35.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 162.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 225.60000000000036,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        },
+        {
+            "step": 32,
+            "time": 3.2,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 158.82000000000002,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 35,
+                        "vy": 0
+                    },
+                    "speed": 35.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "slow_hdv_1",
+                    "type": "HDV",
+                    "position": {
+                        "x": 163.0,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 10.0,
+                        "vy": 0
+                    },
+                    "speed": 10.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                },
+                {
+                    "id": "slow_hdv_2",
+                    "type": "HDV",
+                    "position": {
+                        "x": 226.40000000000038,
+                        "y": 280.0
+                    },
+                    "velocity": {
+                        "vx": 8.0,
+                        "vy": 0
+                    },
+                    "speed": 8.0,
+                    "decision": {
+                        "acceleration": 0,
+                        "steering": 0
+                    }
+                }
+            ]
+        }
+    ],
+    "reasoning_log": [
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] Oblivious - accelerating",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] Oblivious - accelerating",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road",
+        "[ego_0] DISTRACTED - not looking at road"
+    ]
+}

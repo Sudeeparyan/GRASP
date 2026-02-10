@@ -1,0 +1,506 @@
+{
+    "scenario": "t_junction",
+    "mode": "with_ai",
+    "description": "T-junction merge with AI coordination - vehicles share intentions and coordinate safe merge",
+    "total_steps": 80,
+    "outcome": {
+        "collision": false,
+        "safety_score": 100.0,
+        "avg_speed": 10.5,
+        "near_misses": 0,
+        "coordination_events": 4
+    },
+    "initial_state": {
+        "vehicles": [
+            {
+                "id": "A",
+                "type": "CAV",
+                "position": {
+                    "x": 200,
+                    "y": 300
+                },
+                "velocity": {
+                    "vx": 4,
+                    "vy": 0
+                },
+                "heading": 0,
+                "intention": "PROCEED_STRAIGHT",
+                "color": "#10b981"
+            },
+            {
+                "id": "B",
+                "type": "CAV",
+                "position": {
+                    "x": 400,
+                    "y": 150
+                },
+                "velocity": {
+                    "vx": 0,
+                    "vy": 4
+                },
+                "heading": 1.5708,
+                "intention": "MERGE_ONTO_MAIN",
+                "color": "#3b82f6"
+            }
+        ],
+        "traffic_light": "HORIZONTAL_GREEN"
+    },
+    "steps": [
+        {
+            "step": 0,
+            "timestamp": 0.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 200,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Main road priority - broadcasting position",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 150
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 4
+                    },
+                    "heading": 1.5708,
+                    "intention": "AI: Approaching T-junction - scanning",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "HORIZONTAL_GREEN",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "A",
+                    "action": "PROCEED",
+                    "confidence": 0.95,
+                    "reasoning": "Main road priority - broadcasting position and speed"
+                },
+                {
+                    "vehicle_id": "B",
+                    "action": "APPROACH",
+                    "confidence": 0.92,
+                    "reasoning": "Initiating T-junction protocol - scanning for main road traffic"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "A → ALL: Main road, proceeding straight, ETA 6s",
+                    "B → ALL: Side road, intending to merge"
+                ],
+                "acknowledgments": []
+            },
+            "log": "AI COORDINATION: Both vehicles broadcasting intentions - T-junction protocol initiated"
+        },
+        {
+            "step": 10,
+            "timestamp": 1.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 240,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Broadcasting position to B",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 190
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 3
+                    },
+                    "heading": 1.5708,
+                    "intention": "AI: Received A's position - slowing",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "HORIZONTAL_GREEN",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "A",
+                    "action": "MAINTAIN",
+                    "confidence": 0.96,
+                    "reasoning": "Priority vehicle - maintaining speed"
+                },
+                {
+                    "vehicle_id": "B",
+                    "action": "SLOW",
+                    "confidence": 0.94,
+                    "reasoning": "Detected A on main road - reducing speed to yield"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "A → B: Will pass junction in 4s"
+                ],
+                "acknowledgments": [
+                    "B → A: Acknowledged - will yield"
+                ]
+            },
+            "log": "AI: Vehicle B acknowledged A's priority - preparing to yield"
+        },
+        {
+            "step": 20,
+            "timestamp": 2.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 280,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Approaching junction - priority",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 220
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 1
+                    },
+                    "heading": 1.5708,
+                    "intention": "AI: YIELDING - Waiting for A",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "HORIZONTAL_GREEN",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "A",
+                    "action": "PROCEED",
+                    "confidence": 0.98,
+                    "reasoning": "B confirmed yield - safe to proceed"
+                },
+                {
+                    "vehicle_id": "B",
+                    "action": "YIELD",
+                    "confidence": 0.99,
+                    "reasoning": "Main road vehicle has priority - holding position"
+                }
+            ],
+            "log": "AI: Vehicle B yielding - Vehicle A proceeding through junction"
+        },
+        {
+            "step": 30,
+            "timestamp": 3.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 320,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Entering junction zone",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 230
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 1.5708,
+                    "intention": "AI: STOPPED - Safe distance from junction",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "HORIZONTAL_GREEN",
+            "log": "AI: Vehicle B stopped at safe distance - A passing through junction"
+        },
+        {
+            "step": 40,
+            "timestamp": 4.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 360,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Crossing junction",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 230
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 1.5708,
+                    "intention": "AI: Waiting - A in junction",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "HORIZONTAL_GREEN",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "A",
+                    "action": "PROCEED",
+                    "confidence": 0.99,
+                    "reasoning": "Crossing junction safely"
+                },
+                {
+                    "vehicle_id": "B",
+                    "action": "HOLD",
+                    "confidence": 0.99,
+                    "reasoning": "Holding until A clears"
+                }
+            ],
+            "log": "AI: Safe coordination - A crossing while B holds"
+        },
+        {
+            "step": 50,
+            "timestamp": 5.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 400,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Passed junction - broadcasting clear",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 230
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 1.5708,
+                    "intention": "AI: Ready to proceed - awaiting clear",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "VERTICAL_GREEN",
+            "coordination": {
+                "intention_broadcast": [
+                    "A → B: Junction cleared - safe to proceed"
+                ],
+                "acknowledgments": [
+                    "B → A: Acknowledged - proceeding to merge"
+                ]
+            },
+            "log": "AI: Vehicle A cleared junction - broadcasting clear signal to B"
+        },
+        {
+            "step": 55,
+            "timestamp": 5.5,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 420,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Continuing on main road",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 245
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 3
+                    },
+                    "heading": 1.5708,
+                    "intention": "AI: Clear signal received - merging",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "VERTICAL_GREEN",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "B",
+                    "action": "MERGE",
+                    "confidence": 0.96,
+                    "reasoning": "Main road clear - initiating merge"
+                }
+            ],
+            "log": "AI: Vehicle B now safe to merge - proceeding"
+        },
+        {
+            "step": 60,
+            "timestamp": 6.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 440,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Clear - B can merge",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 400,
+                        "y": 270
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 4
+                    },
+                    "heading": 1.5708,
+                    "intention": "AI: Entering junction safely",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "VERTICAL_GREEN",
+            "log": "AI: Vehicle B safely entering junction - A well ahead"
+        },
+        {
+            "step": 70,
+            "timestamp": 7.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 480,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Coordination successful",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 420,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Merged onto main road",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "HORIZONTAL_GREEN",
+            "log": "AI SUCCESS: Vehicle B merged safely behind Vehicle A"
+        },
+        {
+            "step": 80,
+            "timestamp": 8.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 520,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Cruising - merge complete",
+                    "crashed": false
+                },
+                {
+                    "id": "B",
+                    "position": {
+                        "x": 460,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Following at safe distance",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "HORIZONTAL_GREEN",
+            "log": "SCENARIO COMPLETE: T-junction merge executed safely with AI coordination - ZERO COLLISIONS"
+        }
+    ],
+    "analysis": {
+        "success_reason": "AI coordination enabled priority-based T-junction crossing - Vehicle B yielded to A based on V2V communication",
+        "safety_metrics": {
+            "min_distance_maintained": "60 meters (A was 60m past junction when B entered)",
+            "collision_probability": "0%",
+            "coordination_efficiency": "100%"
+        },
+        "comparison": "Without AI, this scenario resulted in collision at step 40 when B merged blindly"
+    }
+}

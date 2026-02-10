@@ -1,0 +1,1311 @@
+{
+    "scenario": "highway_merge",
+    "mode": "with_ai",
+    "description": "AI-enabled collision avoidance with intention sharing - vehicles coordinate to avoid collision",
+    "total_steps": 100,
+    "outcome": {
+        "collision": false,
+        "safety_score": 100.0,
+        "avg_speed": 22.5,
+        "near_misses": 0,
+        "coordination_events": 5
+    },
+    "initial_state": {
+        "vehicles": [
+            {
+                "id": "ego_0",
+                "type": "CAV",
+                "position": {
+                    "x": 100,
+                    "y": 280
+                },
+                "velocity": {
+                    "vx": 25,
+                    "vy": 0
+                },
+                "heading": 0,
+                "lane": 1,
+                "intention": "MAINTAIN_LANE"
+            },
+            {
+                "id": "cav_1",
+                "type": "CAV",
+                "position": {
+                    "x": 50,
+                    "y": 340
+                },
+                "velocity": {
+                    "vx": 20,
+                    "vy": -2
+                },
+                "heading": -0.1,
+                "lane": 2,
+                "intention": "MERGE_LEFT"
+            },
+            {
+                "id": "hdv_0",
+                "type": "HDV",
+                "position": {
+                    "x": 180,
+                    "y": 280
+                },
+                "velocity": {
+                    "vx": 22,
+                    "vy": 0
+                },
+                "heading": 0,
+                "lane": 1,
+                "intention": null
+            },
+            {
+                "id": "hdv_1",
+                "type": "HDV",
+                "position": {
+                    "x": 250,
+                    "y": 320
+                },
+                "velocity": {
+                    "vx": 20,
+                    "vy": 0
+                },
+                "heading": 0,
+                "lane": 2,
+                "intention": null
+            }
+        ]
+    },
+    "steps": [
+        {
+            "step": 0,
+            "timestamp": 0.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 100,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "cav_1",
+                    "position": {
+                        "x": 50,
+                        "y": 340
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": -2
+                    },
+                    "heading": -0.1,
+                    "intention": "MERGE_LEFT",
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_0",
+                    "position": {
+                        "x": 180,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_1",
+                    "position": {
+                        "x": 250,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "ego_0",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.95,
+                    "reasoning": "No immediate threats detected, maintaining current speed"
+                },
+                {
+                    "vehicle_id": "cav_1",
+                    "action": "PREPARE_MERGE",
+                    "acceleration": 0.5,
+                    "steering": -0.05,
+                    "confidence": 0.88,
+                    "reasoning": "Accelerating to match mainline speed for merge"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "cav_1 → ego_0: MERGE_LEFT intent"
+                ],
+                "acknowledgments": []
+            }
+        },
+        {
+            "step": 5,
+            "timestamp": 0.5,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 112.5,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "cav_1",
+                    "position": {
+                        "x": 62.5,
+                        "y": 335
+                    },
+                    "velocity": {
+                        "vx": 21,
+                        "vy": -2
+                    },
+                    "heading": -0.1,
+                    "intention": "MERGE_LEFT",
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_0",
+                    "position": {
+                        "x": 191,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_1",
+                    "position": {
+                        "x": 260,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "ego_0",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.92,
+                    "reasoning": "Received merge intention from cav_1, monitoring situation"
+                },
+                {
+                    "vehicle_id": "cav_1",
+                    "action": "CONTINUE_MERGE",
+                    "acceleration": 0.8,
+                    "steering": -0.08,
+                    "confidence": 0.85,
+                    "reasoning": "Gap detected, continuing merge maneuver"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "cav_1 → ego_0: MERGE_LEFT active"
+                ],
+                "acknowledgments": [
+                    "ego_0 → cav_1: Acknowledged merge intent"
+                ]
+            }
+        },
+        {
+            "step": 10,
+            "timestamp": 1.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 125,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "cav_1",
+                    "position": {
+                        "x": 77,
+                        "y": 328
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": -2.5
+                    },
+                    "heading": -0.12,
+                    "intention": "MERGE_LEFT",
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_0",
+                    "position": {
+                        "x": 202,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_1",
+                    "position": {
+                        "x": 270,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "ego_0",
+                    "action": "SLIGHT_DECELERATE",
+                    "acceleration": -0.5,
+                    "steering": 0,
+                    "confidence": 0.94,
+                    "reasoning": "Creating safe gap for merging vehicle cav_1"
+                },
+                {
+                    "vehicle_id": "cav_1",
+                    "action": "ACCELERATE_MERGE",
+                    "acceleration": 1.2,
+                    "steering": -0.1,
+                    "confidence": 0.90,
+                    "reasoning": "Gap confirmed by ego_0, accelerating into merge zone"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "cav_1: MERGE_IMMINENT",
+                    "ego_0: CREATING_GAP"
+                ],
+                "acknowledgments": [
+                    "Gap coordination successful"
+                ]
+            },
+            "log": "AI COORDINATION: ego_0 slowing down to create safe merge gap for cav_1"
+        },
+        {
+            "step": 15,
+            "timestamp": 1.5,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 135,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 23,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "YIELD_MERGE",
+                    "crashed": false
+                },
+                {
+                    "id": "cav_1",
+                    "position": {
+                        "x": 95,
+                        "y": 318
+                    },
+                    "velocity": {
+                        "vx": 24,
+                        "vy": -3
+                    },
+                    "heading": -0.15,
+                    "intention": "MERGE_LEFT",
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_0",
+                    "position": {
+                        "x": 213,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_1",
+                    "position": {
+                        "x": 280,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "ego_0",
+                    "action": "YIELD_FOR_MERGE",
+                    "acceleration": -1.0,
+                    "steering": 0,
+                    "confidence": 0.96,
+                    "reasoning": "Yielding to allow safe merge completion"
+                },
+                {
+                    "vehicle_id": "cav_1",
+                    "action": "COMPLETE_MERGE",
+                    "acceleration": 1.5,
+                    "steering": -0.12,
+                    "confidence": 0.93,
+                    "reasoning": "Completing merge into main lane with safe gap"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "ego_0: YIELD_ACTIVE",
+                    "cav_1: MERGE_COMPLETING"
+                ],
+                "acknowledgments": [
+                    "Merge coordination: SAFE"
+                ]
+            },
+            "log": "AI DECISION: Coordinated yield maneuver - ego_0 yields, cav_1 merges safely"
+        },
+        {
+            "step": 20,
+            "timestamp": 2.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 142,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 21,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "RESUME_SPEED",
+                    "crashed": false
+                },
+                {
+                    "id": "cav_1",
+                    "position": {
+                        "x": 118,
+                        "y": 305
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": -2
+                    },
+                    "heading": -0.08,
+                    "intention": "COMPLETING_MERGE",
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_0",
+                    "position": {
+                        "x": 224,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_1",
+                    "position": {
+                        "x": 290,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "ego_0",
+                    "action": "ACCELERATE",
+                    "acceleration": 0.8,
+                    "steering": 0,
+                    "confidence": 0.94,
+                    "reasoning": "Merge complete, resuming target speed"
+                },
+                {
+                    "vehicle_id": "cav_1",
+                    "action": "STABILIZE_LANE",
+                    "acceleration": 0.5,
+                    "steering": 0.02,
+                    "confidence": 0.97,
+                    "reasoning": "Merge complete, stabilizing in lane"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "cav_1: MERGE_COMPLETE"
+                ],
+                "acknowledgments": [
+                    "ego_0: Acknowledged, resuming normal operation"
+                ]
+            },
+            "log": "SUCCESS: Merge completed safely through AI coordination"
+        },
+        {
+            "step": 25,
+            "timestamp": 2.5,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 155,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 23,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "cav_1",
+                    "position": {
+                        "x": 143,
+                        "y": 290
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": -0.5
+                    },
+                    "heading": -0.02,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_0",
+                    "position": {
+                        "x": 235,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_1",
+                    "position": {
+                        "x": 300,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "ego_0",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0.3,
+                    "steering": 0,
+                    "confidence": 0.96,
+                    "reasoning": "Normal operation, maintaining safe following distance"
+                },
+                {
+                    "vehicle_id": "cav_1",
+                    "action": "LANE_KEEPING",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.98,
+                    "reasoning": "Successfully merged, now in lane keeping mode"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "All clear - normal operation"
+                ],
+                "acknowledgments": []
+            },
+            "log": "COORDINATION SUCCESS: Vehicles now in stable formation"
+        },
+        {
+            "step": 30,
+            "timestamp": 3.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 170,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 24,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "cav_1",
+                    "position": {
+                        "x": 168,
+                        "y": 285
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_0",
+                    "position": {
+                        "x": 246,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_1",
+                    "position": {
+                        "x": 310,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "ego_0",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0.2,
+                    "steering": 0,
+                    "confidence": 0.97,
+                    "reasoning": "Safe following distance maintained"
+                },
+                {
+                    "vehicle_id": "cav_1",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.98,
+                    "reasoning": "Stable in lane, monitoring traffic ahead"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            }
+        },
+        {
+            "step": 40,
+            "timestamp": 4.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 200,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "cav_1",
+                    "position": {
+                        "x": 218,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_0",
+                    "position": {
+                        "x": 268,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_1",
+                    "position": {
+                        "x": 330,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "ego_0",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.98,
+                    "reasoning": "Cruising at optimal speed"
+                },
+                {
+                    "vehicle_id": "cav_1",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.98,
+                    "reasoning": "Cruising at optimal speed, good separation"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            }
+        },
+        {
+            "step": 50,
+            "timestamp": 5.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 250,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "cav_1",
+                    "position": {
+                        "x": 268,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_0",
+                    "position": {
+                        "x": 290,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_1",
+                    "position": {
+                        "x": 350,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "ego_0",
+                    "action": "SLIGHT_DECELERATE",
+                    "acceleration": -0.3,
+                    "steering": 0,
+                    "confidence": 0.92,
+                    "reasoning": "HDV ahead slowing, adjusting speed proactively"
+                },
+                {
+                    "vehicle_id": "cav_1",
+                    "action": "SLIGHT_DECELERATE",
+                    "acceleration": -0.2,
+                    "steering": 0,
+                    "confidence": 0.93,
+                    "reasoning": "Following ego_0 deceleration for safe distance"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [
+                    "ego_0: ADJUSTING_SPEED"
+                ],
+                "acknowledgments": [
+                    "cav_1: Following adjustment"
+                ]
+            },
+            "log": "PROACTIVE: AI detecting slow traffic ahead, adjusting speeds"
+        },
+        {
+            "step": 60,
+            "timestamp": 6.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 295,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 23,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "cav_1",
+                    "position": {
+                        "x": 313,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 23,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_0",
+                    "position": {
+                        "x": 320,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_1",
+                    "position": {
+                        "x": 370,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "ego_0",
+                    "action": "SLIGHT_ACCELERATE",
+                    "acceleration": 0.5,
+                    "steering": 0,
+                    "confidence": 0.95,
+                    "reasoning": "Traffic clearing, gradually increasing speed"
+                },
+                {
+                    "vehicle_id": "cav_1",
+                    "action": "MATCH_SPEED",
+                    "acceleration": 0.5,
+                    "steering": 0,
+                    "confidence": 0.94,
+                    "reasoning": "Matching ego_0 acceleration"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            }
+        },
+        {
+            "step": 70,
+            "timestamp": 7.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 345,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "cav_1",
+                    "position": {
+                        "x": 363,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_0",
+                    "position": {
+                        "x": 370,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_1",
+                    "position": {
+                        "x": 390,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "ego_0",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.97,
+                    "reasoning": "Optimal cruising speed reached"
+                },
+                {
+                    "vehicle_id": "cav_1",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.97,
+                    "reasoning": "Optimal cruising speed reached"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            }
+        },
+        {
+            "step": 80,
+            "timestamp": 8.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 395,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "cav_1",
+                    "position": {
+                        "x": 413,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_0",
+                    "position": {
+                        "x": 414,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_1",
+                    "position": {
+                        "x": 410,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "ego_0",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.98,
+                    "reasoning": "Stable traffic flow"
+                },
+                {
+                    "vehicle_id": "cav_1",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.98,
+                    "reasoning": "Stable traffic flow"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            }
+        },
+        {
+            "step": 90,
+            "timestamp": 9.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 445,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "cav_1",
+                    "position": {
+                        "x": 463,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_0",
+                    "position": {
+                        "x": 458,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_1",
+                    "position": {
+                        "x": 430,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "ego_0",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.98,
+                    "reasoning": "Simulation completing successfully"
+                },
+                {
+                    "vehicle_id": "cav_1",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.98,
+                    "reasoning": "Simulation completing successfully"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            }
+        },
+        {
+            "step": 100,
+            "timestamp": 10.0,
+            "vehicles": [
+                {
+                    "id": "ego_0",
+                    "position": {
+                        "x": 495,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "cav_1",
+                    "position": {
+                        "x": 513,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 25,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "MAINTAIN_LANE",
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_0",
+                    "position": {
+                        "x": 502,
+                        "y": 280
+                    },
+                    "velocity": {
+                        "vx": 22,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                },
+                {
+                    "id": "hdv_1",
+                    "position": {
+                        "x": 450,
+                        "y": 320
+                    },
+                    "velocity": {
+                        "vx": 20,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": null,
+                    "crashed": false
+                }
+            ],
+            "ai_decisions": [
+                {
+                    "vehicle_id": "ego_0",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.99,
+                    "reasoning": "Demo complete - no collisions"
+                },
+                {
+                    "vehicle_id": "cav_1",
+                    "action": "MAINTAIN_SPEED",
+                    "acceleration": 0,
+                    "steering": 0,
+                    "confidence": 0.99,
+                    "reasoning": "Demo complete - no collisions"
+                }
+            ],
+            "coordination": {
+                "intention_broadcast": [],
+                "acknowledgments": []
+            },
+            "log": "DEMO COMPLETE: AI with intention sharing successfully avoided all collisions"
+        }
+    ],
+    "summary": {
+        "total_ai_decisions": 24,
+        "coordination_events": 5,
+        "collision_avoided": true,
+        "average_confidence": 0.945,
+        "key_events": [
+            {
+                "step": 10,
+                "event": "AI detected merge intent, initiated coordination"
+            },
+            {
+                "step": 15,
+                "event": "ego_0 yielded to allow safe merge"
+            },
+            {
+                "step": 20,
+                "event": "cav_1 completed merge successfully"
+            },
+            {
+                "step": 50,
+                "event": "Proactive speed adjustment for traffic ahead"
+            }
+        ]
+    }
+}

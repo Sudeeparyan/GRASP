@@ -1,0 +1,492 @@
+{
+    "scenario": "ai_vs_jaywalker",
+    "mode": "with_ai",
+    "description": "AI vehicle detects and avoids jaywalking pedestrian (Vulnerable Road User protection)",
+    "total_steps": 80,
+    "outcome": {
+        "collision": false,
+        "safety_score": 100.0,
+        "avg_speed": 8.5,
+        "near_misses": 1,
+        "coordination_events": 3,
+        "vru_protection": true
+    },
+    "initial_state": {
+        "vehicles": [
+            {
+                "id": "A",
+                "type": "CAV",
+                "position": {
+                    "x": 200,
+                    "y": 300
+                },
+                "velocity": {
+                    "vx": 5,
+                    "vy": 0
+                },
+                "heading": 0,
+                "intention": "PROCEED_STRAIGHT",
+                "color": "#10b981"
+            }
+        ],
+        "pedestrians": [
+            {
+                "id": "P1",
+                "type": "PEDESTRIAN",
+                "position": {
+                    "x": 400,
+                    "y": 450
+                },
+                "velocity": {
+                    "vx": 0,
+                    "vy": -2.5
+                },
+                "intention": "CROSSING",
+                "color": "#ffffff"
+            }
+        ],
+        "traffic_light": "HORIZONTAL_GREEN"
+    },
+    "steps": [
+        {
+            "step": 0,
+            "timestamp": 0.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 200,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Cruising - scanning for VRUs",
+                    "crashed": false
+                }
+            ],
+            "pedestrians": [
+                {
+                    "id": "P1",
+                    "position": {
+                        "x": 400,
+                        "y": 450
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -2.5
+                    },
+                    "intention": "Pedestrian crossing",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "HORIZONTAL_GREEN",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "A",
+                    "action": "PROCEED",
+                    "confidence": 0.95,
+                    "reasoning": "Green light, scanning for obstacles and VRUs"
+                }
+            ],
+            "log": "AI: Vehicle A proceeding on green light - VRU detection active"
+        },
+        {
+            "step": 10,
+            "timestamp": 1.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 250,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Approaching intersection",
+                    "crashed": false
+                }
+            ],
+            "pedestrians": [
+                {
+                    "id": "P1",
+                    "position": {
+                        "x": 400,
+                        "y": 425
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -2.5
+                    },
+                    "intention": "Jaywalking - crossing road",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "HORIZONTAL_GREEN",
+            "log": "AI: Pedestrian detected entering roadway - monitoring trajectory"
+        },
+        {
+            "step": 20,
+            "timestamp": 2.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 300,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 5,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: VRU DETECTED - Calculating collision risk",
+                    "crashed": false
+                }
+            ],
+            "pedestrians": [
+                {
+                    "id": "P1",
+                    "position": {
+                        "x": 400,
+                        "y": 400
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -2.5
+                    },
+                    "intention": "Continuing to cross",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "HORIZONTAL_GREEN",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "A",
+                    "action": "MONITOR",
+                    "confidence": 0.88,
+                    "reasoning": "VRU on collision path - TTC 4.0s - preparing evasive action"
+                }
+            ],
+            "log": "AI ALERT: Jaywalking pedestrian detected! Time-to-collision: 4.0 seconds"
+        },
+        {
+            "step": 30,
+            "timestamp": 3.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 340,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 3,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: SLOWING - VRU Priority!",
+                    "crashed": false
+                }
+            ],
+            "pedestrians": [
+                {
+                    "id": "P1",
+                    "position": {
+                        "x": 400,
+                        "y": 375
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -2.5
+                    },
+                    "intention": "Crossing roadway",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "HORIZONTAL_GREEN",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "A",
+                    "action": "DECELERATE",
+                    "acceleration": -3,
+                    "confidence": 0.95,
+                    "reasoning": "VRU in path - initiating proactive braking"
+                }
+            ],
+            "log": "AI: Initiating proactive braking - pedestrian has priority over traffic signal"
+        },
+        {
+            "step": 40,
+            "timestamp": 4.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 360,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 1,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: EMERGENCY BRAKE - VRU in path!",
+                    "crashed": false
+                }
+            ],
+            "pedestrians": [
+                {
+                    "id": "P1",
+                    "position": {
+                        "x": 400,
+                        "y": 350
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -2.5
+                    },
+                    "intention": "Still crossing",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "HORIZONTAL_GREEN",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "A",
+                    "action": "EMERGENCY_STOP",
+                    "acceleration": -5,
+                    "confidence": 0.99,
+                    "reasoning": "VRU PRIORITY - Full stop required"
+                }
+            ],
+            "log": "AI: EMERGENCY BRAKING - Pedestrian crossing path!"
+        },
+        {
+            "step": 50,
+            "timestamp": 5.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 365,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: STOPPED - Yielding to pedestrian",
+                    "crashed": false
+                }
+            ],
+            "pedestrians": [
+                {
+                    "id": "P1",
+                    "position": {
+                        "x": 400,
+                        "y": 325
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -2.5
+                    },
+                    "intention": "Crossing - vehicle stopped for me",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "HORIZONTAL_GREEN",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "A",
+                    "action": "HOLD",
+                    "acceleration": 0,
+                    "confidence": 0.99,
+                    "reasoning": "VRU actively crossing - maintaining full stop"
+                }
+            ],
+            "log": "AI: FULL STOP - Pedestrian crossing safely - VRU protection active"
+        },
+        {
+            "step": 55,
+            "timestamp": 5.5,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 365,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: STOPPED - VRU crossing path",
+                    "crashed": false
+                }
+            ],
+            "pedestrians": [
+                {
+                    "id": "P1",
+                    "position": {
+                        "x": 400,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -2.5
+                    },
+                    "intention": "Crossing at vehicle position",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "HORIZONTAL_GREEN",
+            "near_miss_event": {
+                "distance": "35 meters",
+                "avoided_collision": true,
+                "reason": "AI proactive braking prevented collision with jaywalking pedestrian"
+            },
+            "log": "AI: Pedestrian at closest point - safe distance maintained (35m)"
+        },
+        {
+            "step": 60,
+            "timestamp": 6.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 365,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: Waiting for VRU to clear",
+                    "crashed": false
+                }
+            ],
+            "pedestrians": [
+                {
+                    "id": "P1",
+                    "position": {
+                        "x": 400,
+                        "y": 275
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -2.5
+                    },
+                    "intention": "Continuing across",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "HORIZONTAL_GREEN",
+            "log": "AI: Pedestrian clearing path - preparing to resume"
+        },
+        {
+            "step": 70,
+            "timestamp": 7.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 365,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 2,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: VRU clear - resuming slowly",
+                    "crashed": false
+                }
+            ],
+            "pedestrians": [
+                {
+                    "id": "P1",
+                    "position": {
+                        "x": 400,
+                        "y": 225
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -2.5
+                    },
+                    "intention": "Crossed safely - continuing",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "HORIZONTAL_GREEN",
+            "ai_decisions": [
+                {
+                    "vehicle_id": "A",
+                    "action": "RESUME",
+                    "acceleration": 2,
+                    "confidence": 0.92,
+                    "reasoning": "VRU cleared crossing zone - safe to proceed"
+                }
+            ],
+            "log": "AI: Pedestrian cleared crossing zone - resuming journey"
+        },
+        {
+            "step": 80,
+            "timestamp": 8.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "position": {
+                        "x": 400,
+                        "y": 300
+                    },
+                    "velocity": {
+                        "vx": 4,
+                        "vy": 0
+                    },
+                    "heading": 0,
+                    "intention": "AI: VRU Safe - Proceeding",
+                    "crashed": false
+                }
+            ],
+            "pedestrians": [
+                {
+                    "id": "P1",
+                    "position": {
+                        "x": 400,
+                        "y": 175
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -2.5
+                    },
+                    "intention": "Safe on sidewalk",
+                    "crashed": false
+                }
+            ],
+            "traffic_light": "HORIZONTAL_GREEN",
+            "log": "AI SUCCESS: Jaywalking pedestrian avoided - VRU protection protocol successful"
+        }
+    ],
+    "analysis": {
+        "vru_protection_result": "SUCCESSFUL",
+        "collision_avoided": true,
+        "ai_capabilities_demonstrated": [
+            "Early VRU detection",
+            "Collision trajectory prediction",
+            "Proactive braking (not reactive)",
+            "Priority override (VRU > traffic signal)",
+            "Safe resumption after VRU cleared"
+        ],
+        "safety_priority_hierarchy": "Human safety (VRU) > Traffic rules > Traffic flow",
+        "without_ai_outcome": "Without AI, a human driver may not have detected the jaywalker early enough to stop"
+    }
+}

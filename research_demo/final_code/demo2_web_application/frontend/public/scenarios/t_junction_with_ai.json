@@ -1,0 +1,4738 @@
+{
+    "scenario": "t_junction",
+    "mode": "with_ai",
+    "description": "AI-enabled collision avoidance",
+    "total_steps": 100,
+    "outcome": {
+        "collision": false,
+        "safety_score": 45.0,
+        "avg_speed": 12.57985167238345,
+        "near_misses": 11,
+        "coordination_events": 27
+    },
+    "initial_state": {
+        "vehicles": [
+            {
+                "id": "main_0",
+                "type": "CAV",
+                "position": {
+                    "x": 311.52,
+                    "y": 400.0
+                },
+                "velocity": {
+                    "vx": 15.2,
+                    "vy": 0
+                },
+                "speed": 15.2,
+                "decision": {
+                    "action": "accelerate",
+                    "acceleration": 2.0,
+                    "steering": 0.0,
+                    "intention": "reaching_target_speed",
+                    "reasoning": "CLEAR: accelerating to target speed"
+                }
+            },
+            {
+                "id": "merge_0",
+                "type": "CAV",
+                "position": {
+                    "x": 400.02,
+                    "y": 488.5
+                },
+                "velocity": {
+                    "vx": 0.2,
+                    "vy": -15
+                },
+                "speed": 15.001333274079341,
+                "decision": {
+                    "action": "accelerate",
+                    "acceleration": 2.0,
+                    "steering": 0.0,
+                    "intention": "reaching_target_speed",
+                    "reasoning": "CLEAR: accelerating to target speed"
+                }
+            }
+        ]
+    },
+    "trajectory": [
+        {
+            "step": 0,
+            "time": 0.0,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 311.52,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.2,
+                        "vy": 0
+                    },
+                    "speed": 15.2,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.02,
+                        "y": 488.5
+                    },
+                    "velocity": {
+                        "vx": 0.2,
+                        "vy": -15
+                    },
+                    "speed": 15.001333274079341,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 1,
+            "time": 0.1,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 313.06,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.399999999999999,
+                        "vy": 0
+                    },
+                    "speed": 15.399999999999999,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.06,
+                        "y": 487.0
+                    },
+                    "velocity": {
+                        "vx": 0.4,
+                        "vy": -15
+                    },
+                    "speed": 15.005332385522154,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 2,
+            "time": 0.2,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 314.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.599999999999998,
+                        "vy": 0
+                    },
+                    "speed": 15.599999999999998,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.12,
+                        "y": 485.5
+                    },
+                    "velocity": {
+                        "vx": 0.6000000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.011995203836165,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 3,
+            "time": 0.30000000000000004,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 316.2,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.799999999999997,
+                        "vy": 0
+                    },
+                    "speed": 15.799999999999997,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.2,
+                        "y": 484.0
+                    },
+                    "velocity": {
+                        "vx": 0.8,
+                        "vy": -15
+                    },
+                    "speed": 15.02131818450032,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 4,
+            "time": 0.4,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 317.8,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.999999999999996,
+                        "vy": 0
+                    },
+                    "speed": 15.999999999999996,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.3,
+                        "y": 482.5
+                    },
+                    "velocity": {
+                        "vx": 1.0,
+                        "vy": -15
+                    },
+                    "speed": 15.033296378372908,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 5,
+            "time": 0.5,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 319.42,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 16.199999999999996,
+                        "vy": 0
+                    },
+                    "speed": 16.199999999999996,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.42,
+                        "y": 481.0
+                    },
+                    "velocity": {
+                        "vx": 1.2,
+                        "vy": -15
+                    },
+                    "speed": 15.047923444781343,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 6,
+            "time": 0.6000000000000001,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 321.06,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 16.399999999999995,
+                        "vy": 0
+                    },
+                    "speed": 16.399999999999995,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.56,
+                        "y": 479.5
+                    },
+                    "velocity": {
+                        "vx": 1.4,
+                        "vy": -15
+                    },
+                    "speed": 15.065191668213187,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 7,
+            "time": 0.7000000000000001,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 322.72,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 16.599999999999994,
+                        "vy": 0
+                    },
+                    "speed": 16.599999999999994,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.72,
+                        "y": 478.0
+                    },
+                    "velocity": {
+                        "vx": 1.5999999999999999,
+                        "vy": -15
+                    },
+                    "speed": 15.085091978506462,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 8,
+            "time": 0.8,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 324.40000000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 16.799999999999994,
+                        "vy": 0
+                    },
+                    "speed": 16.799999999999994,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.90000000000003,
+                        "y": 476.5
+                    },
+                    "velocity": {
+                        "vx": 1.7999999999999998,
+                        "vy": -15
+                    },
+                    "speed": 15.107613974417006,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 9,
+            "time": 0.9,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 326.1,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 16.999999999999993,
+                        "vy": 0
+                    },
+                    "speed": 16.999999999999993,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.1,
+                        "y": 475.0
+                    },
+                    "velocity": {
+                        "vx": 1.9999999999999998,
+                        "vy": -15
+                    },
+                    "speed": 15.132745950421556,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 10,
+            "time": 1.0,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 327.82000000000005,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 17.199999999999992,
+                        "vy": 0
+                    },
+                    "speed": 17.199999999999992,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.32000000000005,
+                        "y": 473.5
+                    },
+                    "velocity": {
+                        "vx": 2.1999999999999997,
+                        "vy": -15
+                    },
+                    "speed": 15.16047492659778,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 11,
+            "time": 1.1,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 329.56000000000006,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 17.39999999999999,
+                        "vy": 0
+                    },
+                    "speed": 17.39999999999999,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.56000000000006,
+                        "y": 472.0
+                    },
+                    "velocity": {
+                        "vx": 2.4,
+                        "vy": -15
+                    },
+                    "speed": 15.190786681406594,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 12,
+            "time": 1.2000000000000002,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 331.32000000000005,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 17.59999999999999,
+                        "vy": 0
+                    },
+                    "speed": 17.59999999999999,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.82000000000005,
+                        "y": 470.5
+                    },
+                    "velocity": {
+                        "vx": 2.6,
+                        "vy": -15
+                    },
+                    "speed": 15.223665787188052,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 13,
+            "time": 1.3,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 333.1,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 17.79999999999999,
+                        "vy": 0
+                    },
+                    "speed": 17.79999999999999,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.1,
+                        "y": 469.0
+                    },
+                    "velocity": {
+                        "vx": 2.8000000000000003,
+                        "vy": -15
+                    },
+                    "speed": 15.25909564816998,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 14,
+            "time": 1.4000000000000001,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 334.90000000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 17.99999999999999,
+                        "vy": 0
+                    },
+                    "speed": 17.99999999999999,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.40000000000003,
+                        "y": 467.5
+                    },
+                    "velocity": {
+                        "vx": 3.0000000000000004,
+                        "vy": -15
+                    },
+                    "speed": 15.297058540778355,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 15,
+            "time": 1.5,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 336.72,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 18.19999999999999,
+                        "vy": 0
+                    },
+                    "speed": 18.19999999999999,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.72,
+                        "y": 466.0
+                    },
+                    "velocity": {
+                        "vx": 3.2000000000000006,
+                        "vy": -15
+                    },
+                    "speed": 15.337535656030274,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 16,
+            "time": 1.6,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 338.56,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 18.399999999999988,
+                        "vy": 0
+                    },
+                    "speed": 18.399999999999988,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.06,
+                        "y": 464.5
+                    },
+                    "velocity": {
+                        "vx": 3.400000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.380507143784303,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 17,
+            "time": 1.7000000000000002,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 340.42,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 18.599999999999987,
+                        "vy": 0
+                    },
+                    "speed": 18.599999999999987,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.42,
+                        "y": 463.0
+                    },
+                    "velocity": {
+                        "vx": 3.600000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.42595215861893,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 18,
+            "time": 1.8,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 342.3,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 18.799999999999986,
+                        "vy": 0
+                    },
+                    "speed": 18.799999999999986,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.8,
+                        "y": 461.5
+                    },
+                    "velocity": {
+                        "vx": 3.800000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.47384890710776,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 19,
+            "time": 1.9000000000000001,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 344.2,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 18.999999999999986,
+                        "vy": 0
+                    },
+                    "speed": 18.999999999999986,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 404.2,
+                        "y": 460.0
+                    },
+                    "velocity": {
+                        "vx": 4.000000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.524174696260024,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 20,
+            "time": 2.0,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 346.12,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 19.199999999999985,
+                        "vy": 0
+                    },
+                    "speed": 19.199999999999985,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 404.62,
+                        "y": 458.5
+                    },
+                    "velocity": {
+                        "vx": 4.200000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.576905982896603,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 21,
+            "time": 2.1,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 348.06,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 19.399999999999984,
+                        "vy": 0
+                    },
+                    "speed": 19.399999999999984,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 405.06,
+                        "y": 457.0
+                    },
+                    "velocity": {
+                        "vx": 4.400000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.632018423735305,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 22,
+            "time": 2.2,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 350.02,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 19.599999999999984,
+                        "vy": 0
+                    },
+                    "speed": 19.599999999999984,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 405.52,
+                        "y": 455.5
+                    },
+                    "velocity": {
+                        "vx": 4.600000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.68948692596415,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 23,
+            "time": 2.3000000000000003,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 352.0,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 19.799999999999983,
+                        "vy": 0
+                    },
+                    "speed": 19.799999999999983,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 406.0,
+                        "y": 454.0
+                    },
+                    "velocity": {
+                        "vx": 4.800000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.749285698088025,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 24,
+            "time": 2.4000000000000004,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 354.0,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 19.999999999999982,
+                        "vy": 0
+                    },
+                    "speed": 19.999999999999982,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 406.5,
+                        "y": 452.5
+                    },
+                    "velocity": {
+                        "vx": 5.000000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.811388300841898,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 25,
+            "time": 2.5,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 356.02,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 20.19999999999998,
+                        "vy": 0
+                    },
+                    "speed": 20.19999999999998,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 407.02,
+                        "y": 451.0
+                    },
+                    "velocity": {
+                        "vx": 5.200000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.875767697972908,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 26,
+            "time": 2.6,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 358.06,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 20.39999999999998,
+                        "vy": 0
+                    },
+                    "speed": 20.39999999999998,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 407.56,
+                        "y": 449.5
+                    },
+                    "velocity": {
+                        "vx": 5.400000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.942396306703708,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 27,
+            "time": 2.7,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 360.12,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 20.59999999999998,
+                        "vy": 0
+                    },
+                    "speed": 20.59999999999998,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 408.04,
+                        "y": 448.0
+                    },
+                    "velocity": {
+                        "vx": 4.8000000000000025,
+                        "vy": -15
+                    },
+                    "speed": 15.749285698088025,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "yielding_lower_priority",
+                        "reasoning": "CROSS-TRAFFIC: TTC=3.0s, priority=1 - BRAKING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 28,
+            "time": 2.8000000000000003,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 362.2,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 20.79999999999998,
+                        "vy": 0
+                    },
+                    "speed": 20.79999999999998,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 408.46000000000004,
+                        "y": 446.5
+                    },
+                    "velocity": {
+                        "vx": 4.200000000000003,
+                        "vy": -15
+                    },
+                    "speed": 15.576905982896603,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "yielding_lower_priority",
+                        "reasoning": "CROSS-TRAFFIC: TTC=3.0s, priority=1 - BRAKING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 29,
+            "time": 2.9000000000000004,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 364.3,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 20.99999999999998,
+                        "vy": 0
+                    },
+                    "speed": 20.99999999999998,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 408.82000000000005,
+                        "y": 445.0
+                    },
+                    "velocity": {
+                        "vx": 3.6000000000000028,
+                        "vy": -15
+                    },
+                    "speed": 15.42595215861893,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "yielding_lower_priority",
+                        "reasoning": "CROSS-TRAFFIC: TTC=3.0s, priority=1 - BRAKING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 30,
+            "time": 3.0,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 366.34000000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 20.399999999999977,
+                        "vy": 0
+                    },
+                    "speed": 20.399999999999977,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=44.5m"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.12000000000006,
+                        "y": 443.5
+                    },
+                    "velocity": {
+                        "vx": 3.0000000000000027,
+                        "vy": -15
+                    },
+                    "speed": 15.297058540778355,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "yielding_lower_priority",
+                        "reasoning": "CROSS-TRAFFIC: TTC=2.5s, priority=1 - BRAKING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 31,
+            "time": 3.1,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 368.32000000000005,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 19.799999999999976,
+                        "vy": 0
+                    },
+                    "speed": 19.799999999999976,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=42.8m"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.36000000000007,
+                        "y": 442.0
+                    },
+                    "velocity": {
+                        "vx": 2.4000000000000026,
+                        "vy": -15
+                    },
+                    "speed": 15.190786681406596,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "yielding_lower_priority",
+                        "reasoning": "CROSS-TRAFFIC: TTC=2.5s, priority=1 - BRAKING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 32,
+            "time": 3.2,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 370.24000000000007,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 19.199999999999974,
+                        "vy": 0
+                    },
+                    "speed": 19.199999999999974,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=41.0m"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.5400000000001,
+                        "y": 440.5
+                    },
+                    "velocity": {
+                        "vx": 1.8000000000000025,
+                        "vy": -15
+                    },
+                    "speed": 15.107613974417006,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "yielding_lower_priority",
+                        "reasoning": "CROSS-TRAFFIC: TTC=2.5s, priority=1 - BRAKING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 33,
+            "time": 3.3000000000000003,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 372.1000000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 18.599999999999973,
+                        "vy": 0
+                    },
+                    "speed": 18.599999999999973,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=39.3m"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.6600000000001,
+                        "y": 439.0
+                    },
+                    "velocity": {
+                        "vx": 1.2000000000000024,
+                        "vy": -15
+                    },
+                    "speed": 15.047923444781343,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "yielding_lower_priority",
+                        "reasoning": "CROSS-TRAFFIC: TTC=2.5s, priority=1 - BRAKING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 34,
+            "time": 3.4000000000000004,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 373.9000000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 17.99999999999997,
+                        "vy": 0
+                    },
+                    "speed": 17.99999999999997,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.5s, dist=37.6m"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.7200000000001,
+                        "y": 437.5
+                    },
+                    "velocity": {
+                        "vx": 0.6000000000000023,
+                        "vy": -15
+                    },
+                    "speed": 15.011995203836165,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "yielding_lower_priority",
+                        "reasoning": "CROSS-TRAFFIC: TTC=2.5s, priority=1 - BRAKING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 35,
+            "time": 3.5,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 375.6400000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 17.39999999999997,
+                        "vy": 0
+                    },
+                    "speed": 17.39999999999997,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.0s, dist=35.8m"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.7200000000001,
+                        "y": 436.0
+                    },
+                    "velocity": {
+                        "vx": 2.220446049250313e-15,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "yielding_lower_priority",
+                        "reasoning": "CROSS-TRAFFIC: TTC=2.0s, priority=1 - BRAKING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 36,
+            "time": 3.6,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 377.3200000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 16.79999999999997,
+                        "vy": 0
+                    },
+                    "speed": 16.79999999999997,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.0s, dist=34.1m"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.7200000000001,
+                        "y": 434.5
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "yielding_lower_priority",
+                        "reasoning": "CROSS-TRAFFIC: TTC=2.0s, priority=1 - BRAKING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 37,
+            "time": 3.7,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 378.9400000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 16.199999999999967,
+                        "vy": 0
+                    },
+                    "speed": 16.199999999999967,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.0s, dist=32.4m"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.7200000000001,
+                        "y": 433.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "yielding_lower_priority",
+                        "reasoning": "CROSS-TRAFFIC: TTC=2.0s, priority=1 - BRAKING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 38,
+            "time": 3.8000000000000003,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 380.5000000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.599999999999968,
+                        "vy": 0
+                    },
+                    "speed": 15.599999999999968,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.0s, dist=30.8m"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.7200000000001,
+                        "y": 431.5
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "yielding_lower_priority",
+                        "reasoning": "CROSS-TRAFFIC: TTC=2.0s, priority=1 - BRAKING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 39,
+            "time": 3.9000000000000004,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 382.0000000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.999999999999968,
+                        "vy": 0
+                    },
+                    "speed": 14.999999999999968,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.0s, dist=29.2m"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.7200000000001,
+                        "y": 430.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "yielding_lower_priority",
+                        "reasoning": "CROSS-TRAFFIC: TTC=2.0s, priority=1 - BRAKING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 40,
+            "time": 4.0,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 383.4400000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 14.399999999999968,
+                        "vy": 0
+                    },
+                    "speed": 14.399999999999968,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "collision_avoidance",
+                        "reasoning": "CRITICAL: TTC=2.0s, dist=27.7m"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.7200000000001,
+                        "y": 428.5
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "hard_brake",
+                        "acceleration": -6.0,
+                        "steering": 0.0,
+                        "intention": "yielding_lower_priority",
+                        "reasoning": "CROSS-TRAFFIC: TTC=2.0s, priority=1 - BRAKING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 41,
+            "time": 4.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 384.8000000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 13.599999999999968,
+                        "vy": 0
+                    },
+                    "speed": 13.599999999999968,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.7200000000001,
+                        "y": 427.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 42,
+            "time": 4.2,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 386.0800000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.799999999999967,
+                        "vy": 0
+                    },
+                    "speed": 12.799999999999967,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.7200000000001,
+                        "y": 425.5
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 43,
+            "time": 4.3,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 387.2800000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.999999999999966,
+                        "vy": 0
+                    },
+                    "speed": 11.999999999999966,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.7200000000001,
+                        "y": 424.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 44,
+            "time": 4.4,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 388.4000000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.199999999999966,
+                        "vy": 0
+                    },
+                    "speed": 11.199999999999966,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.7200000000001,
+                        "y": 422.5
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 45,
+            "time": 4.5,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 389.4400000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 10.399999999999965,
+                        "vy": 0
+                    },
+                    "speed": 10.399999999999965,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.7200000000001,
+                        "y": 421.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 46,
+            "time": 4.6000000000000005,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 390.4000000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 9.599999999999964,
+                        "vy": 0
+                    },
+                    "speed": 9.599999999999964,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.7200000000001,
+                        "y": 419.5
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 47,
+            "time": 4.7,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 391.2800000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 8.799999999999963,
+                        "vy": 0
+                    },
+                    "speed": 8.799999999999963,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.7200000000001,
+                        "y": 418.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 48,
+            "time": 4.800000000000001,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 392.0800000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.999999999999964,
+                        "vy": 0
+                    },
+                    "speed": 7.999999999999964,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.7200000000001,
+                        "y": 416.5
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": -15
+                    },
+                    "speed": 15.0,
+                    "decision": {
+                        "action": "emergency_brake",
+                        "acceleration": -8.0,
+                        "steering": 0.0,
+                        "intention": "yielding_to_cross_traffic",
+                        "reasoning": "CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 49,
+            "time": 4.9,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 392.8500000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.699999999999964,
+                        "vy": 0
+                    },
+                    "speed": 7.699999999999964,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=17.6m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.74000000000007,
+                        "y": 415.0
+                    },
+                    "velocity": {
+                        "vx": 0.2,
+                        "vy": -15
+                    },
+                    "speed": 15.001333274079341,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 50,
+            "time": 5.0,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 393.5900000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.399999999999964,
+                        "vy": 0
+                    },
+                    "speed": 7.399999999999964,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.9m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.7800000000001,
+                        "y": 413.5
+                    },
+                    "velocity": {
+                        "vx": 0.4,
+                        "vy": -15
+                    },
+                    "speed": 15.005332385522154,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 51,
+            "time": 5.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 394.30000000000007,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.099999999999964,
+                        "vy": 0
+                    },
+                    "speed": 7.099999999999964,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.2m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.8400000000001,
+                        "y": 412.0
+                    },
+                    "velocity": {
+                        "vx": 0.6000000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.011995203836165,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 52,
+            "time": 5.2,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 394.9800000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 6.799999999999964,
+                        "vy": 0
+                    },
+                    "speed": 6.799999999999964,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=15.5m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.9200000000001,
+                        "y": 410.5
+                    },
+                    "velocity": {
+                        "vx": 0.8,
+                        "vy": -15
+                    },
+                    "speed": 15.02131818450032,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 53,
+            "time": 5.300000000000001,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 395.63000000000005,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 6.4999999999999645,
+                        "vy": 0
+                    },
+                    "speed": 6.4999999999999645,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=14.9m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 410.0200000000001,
+                        "y": 409.0
+                    },
+                    "velocity": {
+                        "vx": 1.0,
+                        "vy": -15
+                    },
+                    "speed": 15.033296378372908,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 54,
+            "time": 5.4,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 396.25000000000006,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 6.199999999999965,
+                        "vy": 0
+                    },
+                    "speed": 6.199999999999965,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=14.4m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 410.1400000000001,
+                        "y": 407.5
+                    },
+                    "velocity": {
+                        "vx": 1.2,
+                        "vy": -15
+                    },
+                    "speed": 15.047923444781343,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 55,
+            "time": 5.5,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 396.84000000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 5.899999999999965,
+                        "vy": 0
+                    },
+                    "speed": 5.899999999999965,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=13.9m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 410.2800000000001,
+                        "y": 406.0
+                    },
+                    "velocity": {
+                        "vx": 1.4,
+                        "vy": -15
+                    },
+                    "speed": 15.065191668213187,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 56,
+            "time": 5.6000000000000005,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 397.40000000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 5.599999999999965,
+                        "vy": 0
+                    },
+                    "speed": 5.599999999999965,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=13.4m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 410.4400000000001,
+                        "y": 404.5
+                    },
+                    "velocity": {
+                        "vx": 1.5999999999999999,
+                        "vy": -15
+                    },
+                    "speed": 15.085091978506462,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 57,
+            "time": 5.7,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 397.93,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 5.299999999999965,
+                        "vy": 0
+                    },
+                    "speed": 5.299999999999965,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=13.0m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 410.6200000000001,
+                        "y": 403.0
+                    },
+                    "velocity": {
+                        "vx": 1.7999999999999998,
+                        "vy": -15
+                    },
+                    "speed": 15.107613974417006,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 58,
+            "time": 5.800000000000001,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 398.43,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 4.999999999999965,
+                        "vy": 0
+                    },
+                    "speed": 4.999999999999965,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=12.7m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 410.8200000000001,
+                        "y": 401.5
+                    },
+                    "velocity": {
+                        "vx": 1.9999999999999998,
+                        "vy": -15
+                    },
+                    "speed": 15.132745950421556,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 59,
+            "time": 5.9,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 398.9,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 4.6999999999999655,
+                        "vy": 0
+                    },
+                    "speed": 4.6999999999999655,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=12.4m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 411.04000000000013,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 2.1999999999999997,
+                        "vy": -15
+                    },
+                    "speed": 15.16047492659778,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 60,
+            "time": 6.0,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 399.34,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 4.399999999999966,
+                        "vy": 0
+                    },
+                    "speed": 4.399999999999966,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=12.1m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 411.28000000000014,
+                        "y": 398.5
+                    },
+                    "velocity": {
+                        "vx": 2.4,
+                        "vy": -15
+                    },
+                    "speed": 15.190786681406594,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 61,
+            "time": 6.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 399.75,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 4.099999999999966,
+                        "vy": 0
+                    },
+                    "speed": 4.099999999999966,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=11.9m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 411.54000000000013,
+                        "y": 397.0
+                    },
+                    "velocity": {
+                        "vx": 2.6,
+                        "vy": -15
+                    },
+                    "speed": 15.223665787188052,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 62,
+            "time": 6.2,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.13,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 3.799999999999966,
+                        "vy": 0
+                    },
+                    "speed": 3.799999999999966,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=11.8m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 411.8200000000001,
+                        "y": 395.5
+                    },
+                    "velocity": {
+                        "vx": 2.8000000000000003,
+                        "vy": -15
+                    },
+                    "speed": 15.25909564816998,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 63,
+            "time": 6.300000000000001,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.48,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 3.4999999999999662,
+                        "vy": 0
+                    },
+                    "speed": 3.4999999999999662,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=11.7m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 412.1200000000001,
+                        "y": 394.0
+                    },
+                    "velocity": {
+                        "vx": 3.0000000000000004,
+                        "vy": -15
+                    },
+                    "speed": 15.297058540778355,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 64,
+            "time": 6.4,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.8,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 3.1999999999999664,
+                        "vy": 0
+                    },
+                    "speed": 3.1999999999999664,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=11.6m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 412.4400000000001,
+                        "y": 392.5
+                    },
+                    "velocity": {
+                        "vx": 3.2000000000000006,
+                        "vy": -15
+                    },
+                    "speed": 15.337535656030274,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 65,
+            "time": 6.5,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.09000000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 2.8999999999999666,
+                        "vy": 0
+                    },
+                    "speed": 2.8999999999999666,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=11.6m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 412.7800000000001,
+                        "y": 391.0
+                    },
+                    "velocity": {
+                        "vx": 3.400000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.380507143784303,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 66,
+            "time": 6.6000000000000005,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.35,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 2.599999999999967,
+                        "vy": 0
+                    },
+                    "speed": 2.599999999999967,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=11.7m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 413.1400000000001,
+                        "y": 389.5
+                    },
+                    "velocity": {
+                        "vx": 3.600000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.42595215861893,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 67,
+            "time": 6.7,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.58000000000004,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 2.299999999999967,
+                        "vy": 0
+                    },
+                    "speed": 2.299999999999967,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=11.8m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 413.5200000000001,
+                        "y": 388.0
+                    },
+                    "velocity": {
+                        "vx": 3.800000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.47384890710776,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 68,
+            "time": 6.800000000000001,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.78000000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.999999999999967,
+                        "vy": 0
+                    },
+                    "speed": 1.999999999999967,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=11.9m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 413.9200000000001,
+                        "y": 386.5
+                    },
+                    "velocity": {
+                        "vx": 4.000000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.524174696260024,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 69,
+            "time": 6.9,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.95000000000005,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.6999999999999669,
+                        "vy": 0
+                    },
+                    "speed": 1.6999999999999669,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=12.1m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 414.3400000000001,
+                        "y": 385.0
+                    },
+                    "velocity": {
+                        "vx": 4.200000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.576905982896603,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 70,
+            "time": 7.0,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.09000000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.3999999999999668,
+                        "vy": 0
+                    },
+                    "speed": 1.3999999999999668,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=12.4m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 414.7800000000001,
+                        "y": 383.5
+                    },
+                    "velocity": {
+                        "vx": 4.400000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.632018423735305,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 71,
+            "time": 7.1000000000000005,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.20000000000005,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.0999999999999668,
+                        "vy": 0
+                    },
+                    "speed": 1.0999999999999668,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=12.7m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 415.24000000000007,
+                        "y": 382.0
+                    },
+                    "velocity": {
+                        "vx": 4.600000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.68948692596415,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 72,
+            "time": 7.2,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.28000000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0.7999999999999667,
+                        "vy": 0
+                    },
+                    "speed": 0.7999999999999667,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=13.0m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 415.7200000000001,
+                        "y": 380.5
+                    },
+                    "velocity": {
+                        "vx": 4.800000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.749285698088025,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 73,
+            "time": 7.300000000000001,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.33000000000004,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0.4999999999999667,
+                        "vy": 0
+                    },
+                    "speed": 0.4999999999999667,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=13.4m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 416.2200000000001,
+                        "y": 379.0
+                    },
+                    "velocity": {
+                        "vx": 5.000000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.811388300841898,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 74,
+            "time": 7.4,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.35,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0.19999999999996665,
+                        "vy": 0
+                    },
+                    "speed": 0.19999999999996665,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=13.9m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 416.74000000000007,
+                        "y": 377.5
+                    },
+                    "velocity": {
+                        "vx": 5.200000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.875767697972908,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 75,
+            "time": 7.5,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.35,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=14.4m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 417.2800000000001,
+                        "y": 376.0
+                    },
+                    "velocity": {
+                        "vx": 5.400000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.942396306703708,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 76,
+            "time": 7.6000000000000005,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.35,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=14.9m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 417.8400000000001,
+                        "y": 374.5
+                    },
+                    "velocity": {
+                        "vx": 5.600000000000002,
+                        "vy": -15
+                    },
+                    "speed": 16.011246047700347,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 77,
+            "time": 7.7,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.35,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=15.5m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 418.4200000000001,
+                        "y": 373.0
+                    },
+                    "velocity": {
+                        "vx": 5.8000000000000025,
+                        "vy": -15
+                    },
+                    "speed": 16.082288394379702,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 78,
+            "time": 7.800000000000001,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.35,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.1m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 419.0200000000001,
+                        "y": 371.5
+                    },
+                    "velocity": {
+                        "vx": 6.000000000000003,
+                        "vy": -15
+                    },
+                    "speed": 16.15549442140351,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 79,
+            "time": 7.9,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.35,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=16.7m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 419.6400000000001,
+                        "y": 370.0
+                    },
+                    "velocity": {
+                        "vx": 6.200000000000003,
+                        "vy": -15
+                    },
+                    "speed": 16.230834852218788,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 80,
+            "time": 8.0,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.35,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=17.3m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 420.2800000000001,
+                        "y": 368.5
+                    },
+                    "velocity": {
+                        "vx": 6.400000000000003,
+                        "vy": -15
+                    },
+                    "speed": 16.308280105516953,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 81,
+            "time": 8.1,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.35,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=17.9m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 420.9400000000001,
+                        "y": 367.0
+                    },
+                    "velocity": {
+                        "vx": 6.600000000000003,
+                        "vy": -15
+                    },
+                    "speed": 16.387800340497197,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 82,
+            "time": 8.200000000000001,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.35,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=18.6m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 421.6200000000001,
+                        "y": 365.5
+                    },
+                    "velocity": {
+                        "vx": 6.800000000000003,
+                        "vy": -15
+                    },
+                    "speed": 16.469365500832147,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 83,
+            "time": 8.3,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.35,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=19.3m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 422.3200000000001,
+                        "y": 364.0
+                    },
+                    "velocity": {
+                        "vx": 7.0000000000000036,
+                        "vy": -15
+                    },
+                    "speed": 16.552945357246852,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 84,
+            "time": 8.4,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.35,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "brake",
+                        "acceleration": -3.0,
+                        "steering": 0.0,
+                        "intention": "maintaining_safe_distance",
+                        "reasoning": "CAUTION: dist=20.0m, slowing"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 423.04000000000013,
+                        "y": 362.5
+                    },
+                    "velocity": {
+                        "vx": 7.200000000000004,
+                        "vy": -15
+                    },
+                    "speed": 16.63850954863446,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 85,
+            "time": 8.5,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.37,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0.2,
+                        "vy": 0
+                    },
+                    "speed": 0.2,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 423.78000000000014,
+                        "y": 361.0
+                    },
+                    "velocity": {
+                        "vx": 7.400000000000004,
+                        "vy": -15
+                    },
+                    "speed": 16.72602762164406,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 86,
+            "time": 8.6,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.41,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0.4,
+                        "vy": 0
+                    },
+                    "speed": 0.4,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 424.54000000000013,
+                        "y": 359.5
+                    },
+                    "velocity": {
+                        "vx": 7.600000000000004,
+                        "vy": -15
+                    },
+                    "speed": 16.815469068687914,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 87,
+            "time": 8.700000000000001,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.47,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0.6000000000000001,
+                        "vy": 0
+                    },
+                    "speed": 0.6000000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 425.3200000000001,
+                        "y": 358.0
+                    },
+                    "velocity": {
+                        "vx": 7.800000000000004,
+                        "vy": -15
+                    },
+                    "speed": 16.906803364326446,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 88,
+            "time": 8.8,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.55,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0.8,
+                        "vy": 0
+                    },
+                    "speed": 0.8,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 426.1200000000001,
+                        "y": 356.5
+                    },
+                    "velocity": {
+                        "vx": 8.000000000000004,
+                        "vy": -15
+                    },
+                    "speed": 17.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 89,
+            "time": 8.9,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.65000000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.0,
+                        "vy": 0
+                    },
+                    "speed": 1.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 426.9400000000001,
+                        "y": 355.0
+                    },
+                    "velocity": {
+                        "vx": 8.200000000000003,
+                        "vy": -15
+                    },
+                    "speed": 17.095028517086483,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 90,
+            "time": 9.0,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.77000000000004,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.2,
+                        "vy": 0
+                    },
+                    "speed": 1.2,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 427.7800000000001,
+                        "y": 353.5
+                    },
+                    "velocity": {
+                        "vx": 8.400000000000002,
+                        "vy": -15
+                    },
+                    "speed": 17.191858538273284,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 91,
+            "time": 9.1,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.91,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.4,
+                        "vy": 0
+                    },
+                    "speed": 1.4,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 428.6400000000001,
+                        "y": 352.0
+                    },
+                    "velocity": {
+                        "vx": 8.600000000000001,
+                        "vy": -15
+                    },
+                    "speed": 17.29045979724079,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 92,
+            "time": 9.200000000000001,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.07000000000005,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.5999999999999999,
+                        "vy": 0
+                    },
+                    "speed": 1.5999999999999999,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 429.5200000000001,
+                        "y": 350.5
+                    },
+                    "velocity": {
+                        "vx": 8.8,
+                        "vy": -15
+                    },
+                    "speed": 17.3908021666627,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 93,
+            "time": 9.3,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.25000000000006,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.7999999999999998,
+                        "vy": 0
+                    },
+                    "speed": 1.7999999999999998,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 430.4200000000001,
+                        "y": 349.0
+                    },
+                    "velocity": {
+                        "vx": 9.0,
+                        "vy": -15
+                    },
+                    "speed": 17.4928556845359,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 94,
+            "time": 9.4,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.45000000000005,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.9999999999999998,
+                        "vy": 0
+                    },
+                    "speed": 1.9999999999999998,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 431.3400000000001,
+                        "y": 347.5
+                    },
+                    "velocity": {
+                        "vx": 9.2,
+                        "vy": -15
+                    },
+                    "speed": 17.596590578859303,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 95,
+            "time": 9.5,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.6700000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 2.1999999999999997,
+                        "vy": 0
+                    },
+                    "speed": 2.1999999999999997,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 432.2800000000001,
+                        "y": 346.0
+                    },
+                    "velocity": {
+                        "vx": 9.399999999999999,
+                        "vy": -15
+                    },
+                    "speed": 17.701977290687047,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 96,
+            "time": 9.600000000000001,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.9100000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 2.4,
+                        "vy": 0
+                    },
+                    "speed": 2.4,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 433.24000000000007,
+                        "y": 344.5
+                    },
+                    "velocity": {
+                        "vx": 9.599999999999998,
+                        "vy": -15
+                    },
+                    "speed": 17.808986495586996,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 97,
+            "time": 9.700000000000001,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 404.1700000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 2.6,
+                        "vy": 0
+                    },
+                    "speed": 2.6,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 434.2200000000001,
+                        "y": 343.0
+                    },
+                    "velocity": {
+                        "vx": 9.799999999999997,
+                        "vy": -15
+                    },
+                    "speed": 17.91758912354003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 98,
+            "time": 9.8,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 404.45000000000005,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 2.8000000000000003,
+                        "vy": 0
+                    },
+                    "speed": 2.8000000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 435.2200000000001,
+                        "y": 341.5
+                    },
+                    "velocity": {
+                        "vx": 9.999999999999996,
+                        "vy": -15
+                    },
+                    "speed": 18.027756377319946,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 99,
+            "time": 9.9,
+            "vehicles": [
+                {
+                    "id": "main_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 404.75000000000006,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 3.0000000000000004,
+                        "vy": 0
+                    },
+                    "speed": 3.0000000000000004,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                },
+                {
+                    "id": "merge_0",
+                    "type": "CAV",
+                    "position": {
+                        "x": 436.24000000000007,
+                        "y": 340.0
+                    },
+                    "velocity": {
+                        "vx": 10.199999999999996,
+                        "vy": -15
+                    },
+                    "speed": 18.139459749397165,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 2.0,
+                        "steering": 0.0,
+                        "intention": "reaching_target_speed",
+                        "reasoning": "CLEAR: accelerating to target speed"
+                    }
+                }
+            ]
+        }
+    ],
+    "reasoning_log": [
+        "[merge_0] CROSS-TRAFFIC: TTC=3.0s, priority=1 - BRAKING",
+        "[merge_0] CROSS-TRAFFIC: TTC=3.0s, priority=1 - BRAKING",
+        "[merge_0] CROSS-TRAFFIC: TTC=3.0s, priority=1 - BRAKING",
+        "[main_0] CRITICAL: TTC=2.5s, dist=44.5m",
+        "[merge_0] CROSS-TRAFFIC: TTC=2.5s, priority=1 - BRAKING",
+        "[main_0] CRITICAL: TTC=2.5s, dist=42.8m",
+        "[merge_0] CROSS-TRAFFIC: TTC=2.5s, priority=1 - BRAKING",
+        "[main_0] CRITICAL: TTC=2.5s, dist=41.0m",
+        "[merge_0] CROSS-TRAFFIC: TTC=2.5s, priority=1 - BRAKING",
+        "[main_0] CRITICAL: TTC=2.5s, dist=39.3m",
+        "[merge_0] CROSS-TRAFFIC: TTC=2.5s, priority=1 - BRAKING",
+        "[main_0] CRITICAL: TTC=2.5s, dist=37.6m",
+        "[merge_0] CROSS-TRAFFIC: TTC=2.5s, priority=1 - BRAKING",
+        "[main_0] CRITICAL: TTC=2.0s, dist=35.8m",
+        "[merge_0] CROSS-TRAFFIC: TTC=2.0s, priority=1 - BRAKING",
+        "[main_0] CRITICAL: TTC=2.0s, dist=34.1m",
+        "[merge_0] CROSS-TRAFFIC: TTC=2.0s, priority=1 - BRAKING",
+        "[main_0] CRITICAL: TTC=2.0s, dist=32.4m",
+        "[merge_0] CROSS-TRAFFIC: TTC=2.0s, priority=1 - BRAKING",
+        "[main_0] CRITICAL: TTC=2.0s, dist=30.8m",
+        "[merge_0] CROSS-TRAFFIC: TTC=2.0s, priority=1 - BRAKING",
+        "[main_0] CRITICAL: TTC=2.0s, dist=29.2m",
+        "[merge_0] CROSS-TRAFFIC: TTC=2.0s, priority=1 - BRAKING",
+        "[main_0] CRITICAL: TTC=2.0s, dist=27.7m",
+        "[merge_0] CROSS-TRAFFIC: TTC=2.0s, priority=1 - BRAKING",
+        "[main_0] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[merge_0] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[main_0] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[merge_0] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[main_0] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[merge_0] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[main_0] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[merge_0] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[main_0] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[merge_0] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[main_0] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[merge_0] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[main_0] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[merge_0] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[main_0] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[merge_0] CROSS-TRAFFIC EMERGENCY: TTC=1.5s - YIELDING",
+        "[main_0] CAUTION: dist=17.6m, slowing",
+        "[main_0] CAUTION: dist=16.9m, slowing",
+        "[main_0] CAUTION: dist=16.2m, slowing",
+        "[main_0] CAUTION: dist=15.5m, slowing",
+        "[main_0] CAUTION: dist=14.9m, slowing",
+        "[main_0] CAUTION: dist=14.4m, slowing",
+        "[main_0] CAUTION: dist=13.9m, slowing",
+        "[main_0] CAUTION: dist=13.4m, slowing",
+        "[main_0] CAUTION: dist=13.0m, slowing",
+        "[main_0] CAUTION: dist=12.7m, slowing",
+        "[main_0] CAUTION: dist=12.4m, slowing",
+        "[main_0] CAUTION: dist=12.1m, slowing",
+        "[main_0] CAUTION: dist=11.9m, slowing",
+        "[main_0] CAUTION: dist=11.8m, slowing",
+        "[main_0] CAUTION: dist=11.7m, slowing",
+        "[main_0] CAUTION: dist=11.6m, slowing",
+        "[main_0] CAUTION: dist=11.6m, slowing",
+        "[main_0] CAUTION: dist=11.7m, slowing",
+        "[main_0] CAUTION: dist=11.8m, slowing",
+        "[main_0] CAUTION: dist=11.9m, slowing",
+        "[main_0] CAUTION: dist=12.1m, slowing",
+        "[main_0] CAUTION: dist=12.4m, slowing",
+        "[main_0] CAUTION: dist=12.7m, slowing",
+        "[main_0] CAUTION: dist=13.0m, slowing",
+        "[main_0] CAUTION: dist=13.4m, slowing",
+        "[main_0] CAUTION: dist=13.9m, slowing",
+        "[main_0] CAUTION: dist=14.4m, slowing",
+        "[main_0] CAUTION: dist=14.9m, slowing",
+        "[main_0] CAUTION: dist=15.5m, slowing",
+        "[main_0] CAUTION: dist=16.1m, slowing",
+        "[main_0] CAUTION: dist=16.7m, slowing",
+        "[main_0] CAUTION: dist=17.3m, slowing",
+        "[main_0] CAUTION: dist=17.9m, slowing",
+        "[main_0] CAUTION: dist=18.6m, slowing",
+        "[main_0] CAUTION: dist=19.3m, slowing",
+        "[main_0] CAUTION: dist=20.0m, slowing"
+    ]
+}

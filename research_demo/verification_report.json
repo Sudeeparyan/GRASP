@@ -1,0 +1,257 @@
+{
+  "total_checks": 35,
+  "status_counts": {
+    "PASS": 18,
+    "FAIL": 3,
+    "PARTIAL": 4,
+    "UNKNOWN": 10
+  },
+  "pass_rate": 51.42857142857142,
+  "results": [
+    {
+      "category": "Models",
+      "claim": "GPT-4 Turbo support",
+      "status": "FAIL",
+      "actual": "Not found",
+      "notes": ""
+    },
+    {
+      "category": "Models",
+      "claim": "GPT-4o support",
+      "status": "PASS",
+      "actual": "Implemented",
+      "notes": ""
+    },
+    {
+      "category": "Models",
+      "claim": "GPT-4o-mini support",
+      "status": "PASS",
+      "actual": "Implemented",
+      "notes": ""
+    },
+    {
+      "category": "Models",
+      "claim": "Claude 3.5 Sonnet support",
+      "status": "PASS",
+      "actual": "Implemented",
+      "notes": ""
+    },
+    {
+      "category": "Models",
+      "claim": "Claude 3 Opus support",
+      "status": "FAIL",
+      "actual": "Not found",
+      "notes": ""
+    },
+    {
+      "category": "Models",
+      "claim": "Claude 3 Haiku support",
+      "status": "PASS",
+      "actual": "Implemented",
+      "notes": ""
+    },
+    {
+      "category": "Models",
+      "claim": "Gemini 2.0 Flash support",
+      "status": "PASS",
+      "actual": "Implemented",
+      "notes": ""
+    },
+    {
+      "category": "Models",
+      "claim": "Gemini 1.5 Pro support",
+      "status": "FAIL",
+      "actual": "Not found",
+      "notes": ""
+    },
+    {
+      "category": "Models",
+      "claim": "Gemini 1.5 Flash support",
+      "status": "PASS",
+      "actual": "Implemented",
+      "notes": ""
+    },
+    {
+      "category": "Scenarios",
+      "claim": "INTERSECTION_2_CARS: Two vehicles approaching intersection",
+      "status": "PASS",
+      "actual": "Implemented",
+      "notes": ""
+    },
+    {
+      "category": "Scenarios",
+      "claim": "INTERSECTION_4_CARS: Four-way intersection coordination",
+      "status": "PASS",
+      "actual": "Implemented",
+      "notes": ""
+    },
+    {
+      "category": "Scenarios",
+      "claim": "HIGHWAY_MERGE: Highway on-ramp merging",
+      "status": "PASS",
+      "actual": "Implemented",
+      "notes": ""
+    },
+    {
+      "category": "Scenarios",
+      "claim": "PEDESTRIAN_CROSSING: Jaywalking pedestrian detection",
+      "status": "PARTIAL",
+      "actual": "Similar scenario may exist",
+      "notes": "May use different naming convention"
+    },
+    {
+      "category": "Scenarios",
+      "claim": "T_JUNCTION_MERGE: T-junction traffic coordination",
+      "status": "PARTIAL",
+      "actual": "Similar scenario may exist",
+      "notes": "May use different naming convention"
+    },
+    {
+      "category": "Scenarios",
+      "claim": "AGGRESSIVE_DRIVER: Response to aggressive human driver",
+      "status": "PASS",
+      "actual": "Implemented",
+      "notes": ""
+    },
+    {
+      "category": "Scenarios",
+      "claim": "MULTI_LANE_OVERTAKE: Highway overtaking maneuver",
+      "status": "PARTIAL",
+      "actual": "Similar scenario may exist",
+      "notes": "May use different naming convention"
+    },
+    {
+      "category": "Scenarios",
+      "claim": "EMERGENCY_RESPONSE: Emergency vehicle right-of-way",
+      "status": "PARTIAL",
+      "actual": "Similar scenario may exist",
+      "notes": "May use different naming convention"
+    },
+    {
+      "category": "Metrics",
+      "claim": "Response Time (RT)",
+      "status": "PASS",
+      "actual": "Implemented",
+      "notes": ""
+    },
+    {
+      "category": "Metrics",
+      "claim": "Decision Accuracy (DA)",
+      "status": "UNKNOWN",
+      "actual": "Not verified",
+      "notes": ""
+    },
+    {
+      "category": "Metrics",
+      "claim": "Collision Avoidance Rate (CAR)",
+      "status": "UNKNOWN",
+      "actual": "Not verified",
+      "notes": ""
+    },
+    {
+      "category": "Metrics",
+      "claim": "Weighted Score (WS)",
+      "status": "PASS",
+      "actual": "Implemented",
+      "notes": ""
+    },
+    {
+      "category": "Metrics",
+      "claim": "Intention Clarity Score",
+      "status": "UNKNOWN",
+      "actual": "Not verified",
+      "notes": ""
+    },
+    {
+      "category": "Metrics",
+      "claim": "P95 Response Time",
+      "status": "UNKNOWN",
+      "actual": "Not verified",
+      "notes": ""
+    },
+    {
+      "category": "Metrics",
+      "claim": "P99 Response Time",
+      "status": "UNKNOWN",
+      "actual": "Not verified",
+      "notes": ""
+    },
+    {
+      "category": "Architecture",
+      "claim": "LLM Decision Engine",
+      "status": "PASS",
+      "actual": "File exists: True",
+      "notes": ""
+    },
+    {
+      "category": "Architecture",
+      "claim": "Unified Decision Service",
+      "status": "PASS",
+      "actual": "File exists: True",
+      "notes": ""
+    },
+    {
+      "category": "Architecture",
+      "claim": "Metrics Collection",
+      "status": "PASS",
+      "actual": "File exists: True",
+      "notes": ""
+    },
+    {
+      "category": "API Integration",
+      "claim": "OpenAI API integration",
+      "status": "PASS",
+      "actual": "Integrated",
+      "notes": ""
+    },
+    {
+      "category": "API Integration",
+      "claim": "Anthropic API integration",
+      "status": "PASS",
+      "actual": "Integrated",
+      "notes": ""
+    },
+    {
+      "category": "API Integration",
+      "claim": "Google API integration",
+      "status": "PASS",
+      "actual": "Integrated",
+      "notes": ""
+    },
+    {
+      "category": "Experimental Results",
+      "claim": "Claude 3.5 Sonnet: Weighted Score = 0.925",
+      "status": "UNKNOWN",
+      "actual": "Requires experimental execution",
+      "notes": "Found 3 comparison result files, but full 2160-trial dataset not present"
+    },
+    {
+      "category": "Experimental Results",
+      "claim": "Claude 3.5 Sonnet: Decision Accuracy = 96.0%",
+      "status": "UNKNOWN",
+      "actual": "Requires experimental execution",
+      "notes": "Found 3 comparison result files, but full 2160-trial dataset not present"
+    },
+    {
+      "category": "Experimental Results",
+      "claim": "Claude 3.5 Sonnet: Avg Response Time = 520ms",
+      "status": "UNKNOWN",
+      "actual": "Requires experimental execution",
+      "notes": "Found 3 comparison result files, but full 2160-trial dataset not present"
+    },
+    {
+      "category": "Experimental Results",
+      "claim": "Gemini 2.0 Flash: Avg Response Time = 150ms",
+      "status": "UNKNOWN",
+      "actual": "Requires experimental execution",
+      "notes": "Found 3 comparison result files, but full 2160-trial dataset not present"
+    },
+    {
+      "category": "Experimental Results",
+      "claim": "Overall: Avg Collision Reduction = 91%",
+      "status": "UNKNOWN",
+      "actual": "Requires experimental execution",
+      "notes": "Found 3 comparison result files, but full 2160-trial dataset not present"
+    }
+  ]
+}

@@ -1,0 +1,3521 @@
+{
+    "scenario": "intersection_4_cars",
+    "mode": "without_ai",
+    "description": "No AI collision avoidance",
+    "total_steps": 38,
+    "outcome": {
+        "collision": true,
+        "safety_score": 0.0,
+        "avg_speed": 14.38464945067242,
+        "near_misses": 5,
+        "coordination_events": 0
+    },
+    "initial_state": {
+        "vehicles": [
+            {
+                "id": "A",
+                "type": "CAV",
+                "position": {
+                    "x": 341.535,
+                    "y": 400.0
+                },
+                "velocity": {
+                    "vx": 15.35,
+                    "vy": 0
+                },
+                "speed": 15.35,
+                "decision": {
+                    "action": "accelerate",
+                    "acceleration": 3.5,
+                    "steering": 0.0,
+                    "intention": "not_checking",
+                    "reasoning": "Distracted - texting while driving"
+                }
+            },
+            {
+                "id": "B",
+                "type": "CAV",
+                "position": {
+                    "x": 400.035,
+                    "y": 458.5
+                },
+                "velocity": {
+                    "vx": 0.35000000000000003,
+                    "vy": -15
+                },
+                "speed": 15.004082777697542,
+                "decision": {
+                    "action": "accelerate",
+                    "acceleration": 3.5,
+                    "steering": 0.0,
+                    "intention": "not_checking",
+                    "reasoning": "Distracted - texting while driving"
+                }
+            },
+            {
+                "id": "C",
+                "type": "CAV",
+                "position": {
+                    "x": 470.0,
+                    "y": 400.0
+                },
+                "velocity": {
+                    "vx": 0,
+                    "vy": 0
+                },
+                "speed": 0.0,
+                "decision": {
+                    "action": "accelerate",
+                    "acceleration": 3.5,
+                    "steering": 0.0,
+                    "intention": "not_checking",
+                    "reasoning": "Distracted - texting while driving"
+                }
+            },
+            {
+                "id": "D",
+                "type": "CAV",
+                "position": {
+                    "x": 400.035,
+                    "y": 331.0
+                },
+                "velocity": {
+                    "vx": 0.35000000000000003,
+                    "vy": 10
+                },
+                "speed": 10.006123125366788,
+                "decision": {
+                    "action": "accelerate",
+                    "acceleration": 3.5,
+                    "steering": 0.0,
+                    "intention": "not_checking",
+                    "reasoning": "Distracted - texting while driving"
+                }
+            }
+        ]
+    },
+    "trajectory": [
+        {
+            "step": 0,
+            "time": 0.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 341.535,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.35,
+                        "vy": 0
+                    },
+                    "speed": 15.35,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.035,
+                        "y": 458.5
+                    },
+                    "velocity": {
+                        "vx": 0.35000000000000003,
+                        "vy": -15
+                    },
+                    "speed": 15.004082777697542,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 470.0,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0,
+                        "vy": 0
+                    },
+                    "speed": 0.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.035,
+                        "y": 331.0
+                    },
+                    "velocity": {
+                        "vx": 0.35000000000000003,
+                        "vy": 10
+                    },
+                    "speed": 10.006123125366788,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 1,
+            "time": 0.1,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 343.105,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 15.7,
+                        "vy": 0
+                    },
+                    "speed": 15.7,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.105,
+                        "y": 457.0
+                    },
+                    "velocity": {
+                        "vx": 0.7000000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.016324450410627,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 470.035,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0.35000000000000003,
+                        "vy": 0
+                    },
+                    "speed": 0.35000000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.105,
+                        "y": 332.0
+                    },
+                    "velocity": {
+                        "vx": 0.7000000000000001,
+                        "vy": 10
+                    },
+                    "speed": 10.024470060806207,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 2,
+            "time": 0.2,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 344.71000000000004,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 16.05,
+                        "vy": 0
+                    },
+                    "speed": 16.05,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.21000000000004,
+                        "y": 455.5
+                    },
+                    "velocity": {
+                        "vx": 1.05,
+                        "vy": -15
+                    },
+                    "speed": 15.03670509120931,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 470.105,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 0.7000000000000001,
+                        "vy": 0
+                    },
+                    "speed": 0.7000000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.21000000000004,
+                        "y": 333.0
+                    },
+                    "velocity": {
+                        "vx": 1.05,
+                        "vy": 10
+                    },
+                    "speed": 10.05497389355139,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 3,
+            "time": 0.30000000000000004,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 346.35,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 16.400000000000002,
+                        "vy": 0
+                    },
+                    "speed": 16.400000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.35,
+                        "y": 454.0
+                    },
+                    "velocity": {
+                        "vx": 1.4000000000000001,
+                        "vy": -15
+                    },
+                    "speed": 15.065191668213187,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 470.21000000000004,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.05,
+                        "vy": 0
+                    },
+                    "speed": 1.05,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.35,
+                        "y": 334.0
+                    },
+                    "velocity": {
+                        "vx": 1.4000000000000001,
+                        "vy": 10
+                    },
+                    "speed": 10.09752444909147,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 4,
+            "time": 0.4,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 348.02500000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 16.750000000000004,
+                        "vy": 0
+                    },
+                    "speed": 16.750000000000004,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.52500000000003,
+                        "y": 452.5
+                    },
+                    "velocity": {
+                        "vx": 1.7500000000000002,
+                        "vy": -15
+                    },
+                    "speed": 15.101738310538956,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 470.35,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.4000000000000001,
+                        "vy": 0
+                    },
+                    "speed": 1.4000000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.52500000000003,
+                        "y": 335.0
+                    },
+                    "velocity": {
+                        "vx": 1.7500000000000002,
+                        "vy": 10
+                    },
+                    "speed": 10.151970252123476,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 5,
+            "time": 0.5,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 349.735,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 17.100000000000005,
+                        "vy": 0
+                    },
+                    "speed": 17.100000000000005,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.735,
+                        "y": 451.0
+                    },
+                    "velocity": {
+                        "vx": 2.1,
+                        "vy": -15
+                    },
+                    "speed": 15.146286673637205,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 470.52500000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 1.7500000000000002,
+                        "vy": 0
+                    },
+                    "speed": 1.7500000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.735,
+                        "y": 336.0
+                    },
+                    "velocity": {
+                        "vx": 2.1,
+                        "vy": 10
+                    },
+                    "speed": 10.218121158021175,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 6,
+            "time": 0.6000000000000001,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 351.48,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 17.450000000000006,
+                        "vy": 0
+                    },
+                    "speed": 17.450000000000006,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.98,
+                        "y": 449.5
+                    },
+                    "velocity": {
+                        "vx": 2.45,
+                        "vy": -15
+                    },
+                    "speed": 15.198766397310013,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 470.735,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 2.1,
+                        "vy": 0
+                    },
+                    "speed": 2.1,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 400.98,
+                        "y": 337.0
+                    },
+                    "velocity": {
+                        "vx": 2.45,
+                        "vy": 10
+                    },
+                    "speed": 10.295751551003939,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 7,
+            "time": 0.7000000000000001,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 353.26,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 17.800000000000008,
+                        "vy": 0
+                    },
+                    "speed": 17.800000000000008,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.26,
+                        "y": 448.0
+                    },
+                    "velocity": {
+                        "vx": 2.8000000000000003,
+                        "vy": -15
+                    },
+                    "speed": 15.25909564816998,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 470.98,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 2.45,
+                        "vy": 0
+                    },
+                    "speed": 2.45,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.26,
+                        "y": 338.0
+                    },
+                    "velocity": {
+                        "vx": 2.8000000000000003,
+                        "vy": 10
+                    },
+                    "speed": 10.384603988597735,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 8,
+            "time": 0.8,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 355.075,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 18.15000000000001,
+                        "vy": 0
+                    },
+                    "speed": 18.15000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.575,
+                        "y": 446.5
+                    },
+                    "velocity": {
+                        "vx": 3.1500000000000004,
+                        "vy": -15
+                    },
+                    "speed": 15.327181737031763,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 471.26,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 2.8000000000000003,
+                        "vy": 0
+                    },
+                    "speed": 2.8000000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.575,
+                        "y": 339.0
+                    },
+                    "velocity": {
+                        "vx": 3.1500000000000004,
+                        "vy": 10
+                    },
+                    "speed": 10.484393163173536,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 9,
+            "time": 0.9,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 356.925,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 18.50000000000001,
+                        "vy": 0
+                    },
+                    "speed": 18.50000000000001,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.925,
+                        "y": 445.0
+                    },
+                    "velocity": {
+                        "vx": 3.5000000000000004,
+                        "vy": -15
+                    },
+                    "speed": 15.402921800749363,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 471.575,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 3.1500000000000004,
+                        "vy": 0
+                    },
+                    "speed": 3.1500000000000004,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.925,
+                        "y": 340.0
+                    },
+                    "velocity": {
+                        "vx": 3.5000000000000004,
+                        "vy": 10
+                    },
+                    "speed": 10.594810050208546,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 10,
+            "time": 1.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 358.81,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 18.850000000000012,
+                        "vy": 0
+                    },
+                    "speed": 18.850000000000012,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.31,
+                        "y": 443.5
+                    },
+                    "velocity": {
+                        "vx": 3.8500000000000005,
+                        "vy": -15
+                    },
+                    "speed": 15.48620353734252,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 471.925,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 3.5000000000000004,
+                        "vy": 0
+                    },
+                    "speed": 3.5000000000000004,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.31,
+                        "y": 341.0
+                    },
+                    "velocity": {
+                        "vx": 3.8500000000000005,
+                        "vy": 10
+                    },
+                    "speed": 10.715526118674715,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 11,
+            "time": 1.1,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 360.73,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 19.200000000000014,
+                        "vy": 0
+                    },
+                    "speed": 19.200000000000014,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.73,
+                        "y": 442.0
+                    },
+                    "velocity": {
+                        "vx": 4.2,
+                        "vy": -15
+                    },
+                    "speed": 15.576905982896603,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 472.31,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 3.8500000000000005,
+                        "vy": 0
+                    },
+                    "speed": 3.8500000000000005,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 402.73,
+                        "y": 342.0
+                    },
+                    "velocity": {
+                        "vx": 4.2,
+                        "vy": 10
+                    },
+                    "speed": 10.846197490364998,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 12,
+            "time": 1.2000000000000002,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 362.685,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 19.550000000000015,
+                        "vy": 0
+                    },
+                    "speed": 19.550000000000015,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.185,
+                        "y": 440.5
+                    },
+                    "velocity": {
+                        "vx": 4.55,
+                        "vy": -15
+                    },
+                    "speed": 15.674900318662317,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 472.73,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 4.2,
+                        "vy": 0
+                    },
+                    "speed": 4.2,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.185,
+                        "y": 343.0
+                    },
+                    "velocity": {
+                        "vx": 4.55,
+                        "vy": 10
+                    },
+                    "speed": 10.986468950486321,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 13,
+            "time": 1.3,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 364.675,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 19.900000000000016,
+                        "vy": 0
+                    },
+                    "speed": 19.900000000000016,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.675,
+                        "y": 439.0
+                    },
+                    "velocity": {
+                        "vx": 4.8999999999999995,
+                        "vy": -15
+                    },
+                    "speed": 15.78005069700348,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 473.185,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 4.55,
+                        "vy": 0
+                    },
+                    "speed": 4.55,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.675,
+                        "y": 344.0
+                    },
+                    "velocity": {
+                        "vx": 4.8999999999999995,
+                        "vy": 10
+                    },
+                    "speed": 11.13597772986279,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 14,
+            "time": 1.4000000000000001,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 366.695,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 20.200000000000017,
+                        "vy": 0
+                    },
+                    "speed": 20.200000000000017,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "oblivious",
+                        "reasoning": "Oblivious to danger - accelerating"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 404.195,
+                        "y": 437.5
+                    },
+                    "velocity": {
+                        "vx": 5.199999999999999,
+                        "vy": -15
+                    },
+                    "speed": 15.875767697972908,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "oblivious",
+                        "reasoning": "Oblivious to danger - accelerating"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 473.67,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 4.85,
+                        "vy": 0
+                    },
+                    "speed": 4.85,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "oblivious",
+                        "reasoning": "Oblivious to danger - accelerating"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 404.195,
+                        "y": 345.0
+                    },
+                    "velocity": {
+                        "vx": 5.199999999999999,
+                        "vy": 10
+                    },
+                    "speed": 11.271202242884296,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "oblivious",
+                        "reasoning": "Oblivious to danger - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 15,
+            "time": 1.5,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 368.75,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 20.55000000000002,
+                        "vy": 0
+                    },
+                    "speed": 20.55000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 404.75,
+                        "y": 436.0
+                    },
+                    "velocity": {
+                        "vx": 5.549999999999999,
+                        "vy": -15
+                    },
+                    "speed": 15.993826934164318,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 474.19,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 5.199999999999999,
+                        "vy": 0
+                    },
+                    "speed": 5.199999999999999,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 404.75,
+                        "y": 346.0
+                    },
+                    "velocity": {
+                        "vx": 5.549999999999999,
+                        "vy": 10
+                    },
+                    "speed": 11.436892060345764,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 16,
+            "time": 1.6,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 370.84,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 20.90000000000002,
+                        "vy": 0
+                    },
+                    "speed": 20.90000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 405.34,
+                        "y": 434.5
+                    },
+                    "velocity": {
+                        "vx": 5.899999999999999,
+                        "vy": -15
+                    },
+                    "speed": 16.118622769951532,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 474.745,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 5.549999999999999,
+                        "vy": 0
+                    },
+                    "speed": 5.549999999999999,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 405.34,
+                        "y": 347.0
+                    },
+                    "velocity": {
+                        "vx": 5.899999999999999,
+                        "vy": 10
+                    },
+                    "speed": 11.61077086157504,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 17,
+            "time": 1.7000000000000002,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 372.965,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 21.25000000000002,
+                        "vy": 0
+                    },
+                    "speed": 21.25000000000002,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 405.965,
+                        "y": 433.0
+                    },
+                    "velocity": {
+                        "vx": 6.249999999999998,
+                        "vy": -15
+                    },
+                    "speed": 16.25,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 475.335,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 5.899999999999999,
+                        "vy": 0
+                    },
+                    "speed": 5.899999999999999,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 405.965,
+                        "y": 348.0
+                    },
+                    "velocity": {
+                        "vx": 6.249999999999998,
+                        "vy": 10
+                    },
+                    "speed": 11.792476415070754,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 18,
+            "time": 1.8,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 375.125,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 21.600000000000023,
+                        "vy": 0
+                    },
+                    "speed": 21.600000000000023,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 406.625,
+                        "y": 431.5
+                    },
+                    "velocity": {
+                        "vx": 6.599999999999998,
+                        "vy": -15
+                    },
+                    "speed": 16.387800340497193,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 475.96,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 6.249999999999998,
+                        "vy": 0
+                    },
+                    "speed": 6.249999999999998,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 406.625,
+                        "y": 349.0
+                    },
+                    "velocity": {
+                        "vx": 6.599999999999998,
+                        "vy": 10
+                    },
+                    "speed": 11.981652640600126,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 19,
+            "time": 1.9000000000000001,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 377.32,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 21.950000000000024,
+                        "vy": 0
+                    },
+                    "speed": 21.950000000000024,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 407.32,
+                        "y": 430.0
+                    },
+                    "velocity": {
+                        "vx": 6.9499999999999975,
+                        "vy": -15
+                    },
+                    "speed": 16.531863173883334,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 476.62,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 6.599999999999998,
+                        "vy": 0
+                    },
+                    "speed": 6.599999999999998,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 407.32,
+                        "y": 350.0
+                    },
+                    "velocity": {
+                        "vx": 6.9499999999999975,
+                        "vy": 10
+                    },
+                    "speed": 12.17795138765137,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 20,
+            "time": 2.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 379.55,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 22.300000000000026,
+                        "vy": 0
+                    },
+                    "speed": 22.300000000000026,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 408.05,
+                        "y": 428.5
+                    },
+                    "velocity": {
+                        "vx": 7.299999999999997,
+                        "vy": -15
+                    },
+                    "speed": 16.68202625582396,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 477.315,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 6.9499999999999975,
+                        "vy": 0
+                    },
+                    "speed": 6.9499999999999975,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 408.05,
+                        "y": 351.0
+                    },
+                    "velocity": {
+                        "vx": 7.299999999999997,
+                        "vy": 10
+                    },
+                    "speed": 12.381033882515627,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 21,
+            "time": 2.1,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 381.815,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 22.650000000000027,
+                        "vy": 0
+                    },
+                    "speed": 22.650000000000027,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 408.815,
+                        "y": 427.0
+                    },
+                    "velocity": {
+                        "vx": 7.649999999999997,
+                        "vy": -15
+                    },
+                    "speed": 16.838126380331033,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 478.045,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.299999999999997,
+                        "vy": 0
+                    },
+                    "speed": 7.299999999999997,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 408.815,
+                        "y": 352.0
+                    },
+                    "velocity": {
+                        "vx": 7.649999999999997,
+                        "vy": 10
+                    },
+                    "speed": 12.59057186945851,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 22,
+            "time": 2.2,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 384.115,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 23.00000000000003,
+                        "vy": 0
+                    },
+                    "speed": 23.00000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.615,
+                        "y": 425.5
+                    },
+                    "velocity": {
+                        "vx": 7.9999999999999964,
+                        "vy": -15
+                    },
+                    "speed": 17.0,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 478.81,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.649999999999997,
+                        "vy": 0
+                    },
+                    "speed": 7.649999999999997,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.615,
+                        "y": 353.0
+                    },
+                    "velocity": {
+                        "vx": 7.9999999999999964,
+                        "vy": 10
+                    },
+                    "speed": 12.806248474865695,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 23,
+            "time": 2.3000000000000003,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 386.45,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 23.35000000000003,
+                        "vy": 0
+                    },
+                    "speed": 23.35000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 410.45,
+                        "y": 424.0
+                    },
+                    "velocity": {
+                        "vx": 8.349999999999996,
+                        "vy": -15
+                    },
+                    "speed": 17.167483799322486,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 479.61,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 7.9999999999999964,
+                        "vy": 0
+                    },
+                    "speed": 7.9999999999999964,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 410.45,
+                        "y": 354.0
+                    },
+                    "velocity": {
+                        "vx": 8.349999999999996,
+                        "vy": 10
+                    },
+                    "speed": 13.027758824909215,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 24,
+            "time": 2.4000000000000004,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 388.82,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 23.70000000000003,
+                        "vy": 0
+                    },
+                    "speed": 23.70000000000003,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 411.32,
+                        "y": 422.5
+                    },
+                    "velocity": {
+                        "vx": 8.699999999999996,
+                        "vy": -15
+                    },
+                    "speed": 17.34041521994211,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 480.445,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 8.349999999999996,
+                        "vy": 0
+                    },
+                    "speed": 8.349999999999996,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 411.32,
+                        "y": 355.0
+                    },
+                    "velocity": {
+                        "vx": 8.699999999999996,
+                        "vy": 10
+                    },
+                    "speed": 13.254810447531867,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 25,
+            "time": 2.5,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 391.225,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 24.050000000000033,
+                        "vy": 0
+                    },
+                    "speed": 24.050000000000033,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 412.22499999999997,
+                        "y": 421.0
+                    },
+                    "velocity": {
+                        "vx": 9.049999999999995,
+                        "vy": -15
+                    },
+                    "speed": 17.518632937532537,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 481.315,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 8.699999999999996,
+                        "vy": 0
+                    },
+                    "speed": 8.699999999999996,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 412.22499999999997,
+                        "y": 356.0
+                    },
+                    "velocity": {
+                        "vx": 9.049999999999995,
+                        "vy": 10
+                    },
+                    "speed": 13.487123488720636,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 26,
+            "time": 2.6,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 393.665,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 24.400000000000034,
+                        "vy": 0
+                    },
+                    "speed": 24.400000000000034,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 413.16499999999996,
+                        "y": 419.5
+                    },
+                    "velocity": {
+                        "vx": 9.399999999999995,
+                        "vy": -15
+                    },
+                    "speed": 17.701977290687047,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 482.21999999999997,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 9.049999999999995,
+                        "vy": 0
+                    },
+                    "speed": 9.049999999999995,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 413.16499999999996,
+                        "y": 357.0
+                    },
+                    "velocity": {
+                        "vx": 9.399999999999995,
+                        "vy": 10
+                    },
+                    "speed": 13.724430771438206,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 27,
+            "time": 2.7,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 396.14000000000004,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 24.750000000000036,
+                        "vy": 0
+                    },
+                    "speed": 24.750000000000036,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 414.14,
+                        "y": 418.0
+                    },
+                    "velocity": {
+                        "vx": 9.749999999999995,
+                        "vy": -15
+                    },
+                    "speed": 17.89029066281484,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 483.15999999999997,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 9.399999999999995,
+                        "vy": 0
+                    },
+                    "speed": 9.399999999999995,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 414.14,
+                        "y": 358.0
+                    },
+                    "velocity": {
+                        "vx": 9.749999999999995,
+                        "vy": 10
+                    },
+                    "speed": 13.966477723463418,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 28,
+            "time": 2.8000000000000003,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 398.65000000000003,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 25.100000000000037,
+                        "vy": 0
+                    },
+                    "speed": 25.100000000000037,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 415.15,
+                        "y": 416.5
+                    },
+                    "velocity": {
+                        "vx": 10.099999999999994,
+                        "vy": -15
+                    },
+                    "speed": 18.08341781854304,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 484.135,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 9.749999999999995,
+                        "vy": 0
+                    },
+                    "speed": 9.749999999999995,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 415.15,
+                        "y": 359.0
+                    },
+                    "velocity": {
+                        "vx": 10.099999999999994,
+                        "vy": 10
+                    },
+                    "speed": 14.21302219797042,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 29,
+            "time": 2.9000000000000004,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 401.19000000000005,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 25.400000000000038,
+                        "vy": 0
+                    },
+                    "speed": 25.400000000000038,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "oblivious",
+                        "reasoning": "Oblivious to danger - accelerating"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 416.19,
+                        "y": 415.0
+                    },
+                    "velocity": {
+                        "vx": 10.399999999999995,
+                        "vy": -15
+                    },
+                    "speed": 18.252671037412576,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "oblivious",
+                        "reasoning": "Oblivious to danger - accelerating"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 485.14,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 10.049999999999995,
+                        "vy": 0
+                    },
+                    "speed": 10.049999999999995,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "oblivious",
+                        "reasoning": "Oblivious to danger - accelerating"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 416.19,
+                        "y": 360.0
+                    },
+                    "velocity": {
+                        "vx": 10.399999999999995,
+                        "vy": 10
+                    },
+                    "speed": 14.427751037497144,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.0,
+                        "steering": 0.0,
+                        "intention": "oblivious",
+                        "reasoning": "Oblivious to danger - accelerating"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 30,
+            "time": 3.0,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 403.76500000000004,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 25.75000000000004,
+                        "vy": 0
+                    },
+                    "speed": 25.75000000000004,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 417.265,
+                        "y": 413.5
+                    },
+                    "velocity": {
+                        "vx": 10.749999999999995,
+                        "vy": -15
+                    },
+                    "speed": 18.454335533960574,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 486.18,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 10.399999999999995,
+                        "vy": 0
+                    },
+                    "speed": 10.399999999999995,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 417.265,
+                        "y": 361.0
+                    },
+                    "velocity": {
+                        "vx": 10.749999999999995,
+                        "vy": 10
+                    },
+                    "speed": 14.68204686002602,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 31,
+            "time": 3.1,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 406.37500000000006,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 26.10000000000004,
+                        "vy": 0
+                    },
+                    "speed": 26.10000000000004,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 418.375,
+                        "y": 412.0
+                    },
+                    "velocity": {
+                        "vx": 11.099999999999994,
+                        "vy": -15
+                    },
+                    "speed": 18.66038584810078,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 487.255,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 10.749999999999995,
+                        "vy": 0
+                    },
+                    "speed": 10.749999999999995,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 418.375,
+                        "y": 362.0
+                    },
+                    "velocity": {
+                        "vx": 11.099999999999994,
+                        "vy": 10
+                    },
+                    "speed": 14.940214188558338,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 32,
+            "time": 3.2,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 409.02000000000004,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 26.450000000000042,
+                        "vy": 0
+                    },
+                    "speed": 26.450000000000042,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 419.52,
+                        "y": 410.5
+                    },
+                    "velocity": {
+                        "vx": 11.449999999999994,
+                        "vy": -15
+                    },
+                    "speed": 18.870678313192663,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 488.365,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.099999999999994,
+                        "vy": 0
+                    },
+                    "speed": 11.099999999999994,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 419.52,
+                        "y": 363.0
+                    },
+                    "velocity": {
+                        "vx": 11.449999999999994,
+                        "vy": 10
+                    },
+                    "speed": 15.202055782031582,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 33,
+            "time": 3.3000000000000003,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 411.70000000000005,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 26.800000000000043,
+                        "vy": 0
+                    },
+                    "speed": 26.800000000000043,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 420.7,
+                        "y": 409.0
+                    },
+                    "velocity": {
+                        "vx": 11.799999999999994,
+                        "vy": -15
+                    },
+                    "speed": 19.085072700935665,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 489.51,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.449999999999994,
+                        "vy": 0
+                    },
+                    "speed": 11.449999999999994,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 420.7,
+                        "y": 364.0
+                    },
+                    "velocity": {
+                        "vx": 11.799999999999994,
+                        "vy": 10
+                    },
+                    "speed": 15.46738504078824,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 34,
+            "time": 3.4000000000000004,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 414.4150000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 27.150000000000045,
+                        "vy": 0
+                    },
+                    "speed": 27.150000000000045,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 421.91499999999996,
+                        "y": 407.5
+                    },
+                    "velocity": {
+                        "vx": 12.149999999999993,
+                        "vy": -15
+                    },
+                    "speed": 19.303432337281365,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 490.69,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 11.799999999999994,
+                        "vy": 0
+                    },
+                    "speed": 11.799999999999994,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 421.91499999999996,
+                        "y": 365.0
+                    },
+                    "velocity": {
+                        "vx": 12.149999999999993,
+                        "vy": 10
+                    },
+                    "speed": 15.736025546496798,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 35,
+            "time": 3.5,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 417.1650000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 27.500000000000046,
+                        "vy": 0
+                    },
+                    "speed": 27.500000000000046,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 423.16499999999996,
+                        "y": 406.0
+                    },
+                    "velocity": {
+                        "vx": 12.499999999999993,
+                        "vy": -15
+                    },
+                    "speed": 19.52562418976663,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 491.905,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.149999999999993,
+                        "vy": 0
+                    },
+                    "speed": 12.149999999999993,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 423.16499999999996,
+                        "y": 366.0
+                    },
+                    "velocity": {
+                        "vx": 12.499999999999993,
+                        "vy": 10
+                    },
+                    "speed": 16.007810593582118,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 36,
+            "time": 3.6,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 419.9500000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 27.850000000000048,
+                        "vy": 0
+                    },
+                    "speed": 27.850000000000048,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 424.45,
+                        "y": 404.5
+                    },
+                    "velocity": {
+                        "vx": 12.849999999999993,
+                        "vy": -15
+                    },
+                    "speed": 19.75151892893303,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 493.155,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.499999999999993,
+                        "vy": 0
+                    },
+                    "speed": 12.499999999999993,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 424.45,
+                        "y": 367.0
+                    },
+                    "velocity": {
+                        "vx": 12.849999999999993,
+                        "vy": 10
+                    },
+                    "speed": 16.28258271896691,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        },
+        {
+            "step": 37,
+            "time": 3.7,
+            "vehicles": [
+                {
+                    "id": "A",
+                    "type": "CAV",
+                    "position": {
+                        "x": 422.7700000000001,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 28.20000000000005,
+                        "vy": 0
+                    },
+                    "speed": 28.20000000000005,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "B",
+                    "type": "CAV",
+                    "position": {
+                        "x": 425.77,
+                        "y": 403.0
+                    },
+                    "velocity": {
+                        "vx": 13.199999999999992,
+                        "vy": -15
+                    },
+                    "speed": 19.980990966416048,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "C",
+                    "type": "CAV",
+                    "position": {
+                        "x": 494.44,
+                        "y": 400.0
+                    },
+                    "velocity": {
+                        "vx": 12.849999999999993,
+                        "vy": 0
+                    },
+                    "speed": 12.849999999999993,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                },
+                {
+                    "id": "D",
+                    "type": "CAV",
+                    "position": {
+                        "x": 425.77,
+                        "y": 368.0
+                    },
+                    "velocity": {
+                        "vx": 13.199999999999992,
+                        "vy": 10
+                    },
+                    "speed": 16.560193235587555,
+                    "decision": {
+                        "action": "accelerate",
+                        "acceleration": 3.5,
+                        "steering": 0.0,
+                        "intention": "not_checking",
+                        "reasoning": "Distracted - texting while driving"
+                    }
+                }
+            ]
+        }
+    ],
+    "reasoning_log": [
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] Oblivious - accelerating",
+        "[B] Oblivious - accelerating",
+        "[C] Oblivious - accelerating",
+        "[D] Oblivious - accelerating",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] Oblivious - accelerating",
+        "[B] Oblivious - accelerating",
+        "[C] Oblivious - accelerating",
+        "[D] Oblivious - accelerating",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road",
+        "[A] DISTRACTED - not looking at road",
+        "[B] DISTRACTED - not looking at road",
+        "[C] DISTRACTED - not looking at road",
+        "[D] DISTRACTED - not looking at road"
+    ]
+}

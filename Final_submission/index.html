@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GRASP: A Scalable RAG-Enhanced Multi-LLM Architecture for Intention-Aware Autonomous Vehicle Decision-Making — Interactive Demo">
+  <title>GRASP — AI-Powered Autonomous Vehicle Decision-Making Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════
+     NAVIGATION
+     ═══════════════════════════════════════════════════════ -->
+<nav id="main-nav">
+  <div class="nav-inner">
+    <div class="logo"><span class="text-gradient">GRASP</span></div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#architecture">Architecture</a></li>
+      <li><a href="#simulation">Simulation</a></li>
+      <li><a href="#rag-demo">RAG</a></li>
+      <li><a href="#a2a-demo">A2A</a></li>
+      <li><a href="#mcp-demo">MCP</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#conclusion">Conclusion</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════════
+     HERO SECTION
+     ═══════════════════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-content container">
+    <div class="hero-badge">📄 RESEARCH PAPER DEMO</div>
+    <h1 class="hero-title"><span class="text-gradient">GRASP</span></h1>
+    <p class="hero-subtitle">
+      A Scalable <strong>RAG-Enhanced Multi-LLM Architecture</strong> for
+      <strong>Intention-Aware</strong> Autonomous Vehicle Decision-Making
+    </p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="value text-gradient" style="font-size:2.4rem">0</span>
+        <span class="label">Collision Reduction</span>
+      </div>
+      <div class="hero-stat">
+        <span class="value text-gradient-warm" style="font-size:2.4rem">0</span>
+        <span class="label">Best Weighted Score</span>
+      </div>
+      <div class="hero-stat">
+        <span class="value text-gradient" style="font-size:2.4rem">0</span>
+        <span class="label">Regulatory Compliance</span>
+      </div>
+      <div class="hero-stat">
+        <span class="value text-gradient-warm" style="font-size:2.4rem">0</span>
+        <span class="label">LLMs Evaluated</span>
+      </div>
+    </div>
+    <p style="color: var(--text-secondary); font-size: 0.88rem; margin-bottom: 8px;">
+      <strong style="color: var(--text-primary);">Sudeep Aryan Gaddameedi</strong> &nbsp;•&nbsp; Mohit Garg &nbsp;•&nbsp; Eric Gyamfi
+    </p>
+    <p style="color: var(--text-muted); font-size: 0.82rem;">
+      School of Computing, National College of Ireland, Dublin, Ireland
+    </p>
+    <div style="margin-top:32px">
+      <a href="#architecture" class="btn-primary">Explore Architecture ↓</a>
+      <a href="#simulation" class="btn-secondary" style="margin-left:12px">Live Demo ▶</a>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- ═══════════════════════════════════════════════════════
+     SYSTEM ARCHITECTURE
+     ═══════════════════════════════════════════════════════ -->
+<section id="architecture">
+  <div class="container">
+    <h2 class="section-title"><span class="text-gradient">System Architecture</span></h2>
+    <p class="section-subtitle">
+      GRASP decouples autonomous vehicle intelligence into three orthogonal layers, enabling vendor-independent, knowledge-grounded, and proactively coordinated decision-making.
+    </p>
+
+    <!-- Three-Layer Architecture -->
+    <div class="arch-layers stagger-children">
+      <div class="glass-card arch-layer">
+        <span class="layer-icon">📚</span>
+        <div class="layer-name" style="color: #00d4ff">Knowledge Base Layer (RAG)</div>
+        <div class="layer-desc">Dynamic retrieval of traffic regulations, HD maps &amp; historical scenarios from vector databases to ground LLM decisions in current, domain-specific knowledge.</div>
+      </div>
+      <div class="glass-card arch-layer">
+        <span class="layer-icon">📡</span>
+        <div class="layer-name" style="color: #00ff88">Communication Layer (A2A)</div>
+        <div class="layer-desc">Semantic intention sharing — vehicles exchange planned actions, reasoning chains &amp; confidence scores in natural language rather than raw coordinates.</div>
+      </div>
+      <div class="glass-card arch-layer">
+        <span class="layer-icon">🧠</span>
+        <div class="layer-name" style="color: #ffaa00">Decision-Making Layer (LLM)</div>
+        <div class="layer-desc">Model-agnostic layer — seamlessly swap GPT-5, Claude 4.5, or Gemini 3 via the Model Context Protocol without re-engineering the vehicle stack.</div>
+      </div>
+    </div>
+
+    <!-- Decision Formula -->
+    <div class="formula-box">
+      <div class="formula">a*_t = argmax P(a | K_t, Γ_t, Φ_t; θ)</div>
+      <div class="formula-desc">
+        K_t = RAG knowledge &nbsp;&nbsp;|&nbsp;&nbsp; Γ_t = A2A intentions &nbsp;&nbsp;|&nbsp;&nbsp; Φ_t = MCP hardware state &nbsp;&nbsp;|&nbsp;&nbsp; θ = LLM weights
+      </div>
+    </div>
+
+    <!-- 7-Step Pipeline -->
+    <h3 style="text-align:center; margin: 40px 0 20px; color: var(--text-primary)">Real-Time Inference Pipeline</h3>
+    <p style="text-align:center; color: var(--text-secondary); margin-bottom: 24px; font-size:0.9rem">
+      Latency constraint: Σ Δτ_i ≤ 200ms
+    </p>
+    <div class="pipeline-container">
+      <div class="pipeline-steps">
+        <div class="pipeline-step" data-step="0">
+          <span class="step-icon">👁️</span>
+          <div class="step-name">Perception &amp; State</div>
+          <div class="step-latency">15ms</div>
+        </div>
+        <div class="pipeline-arrow">→</div>
+        <div class="pipeline-step" data-step="1">
+          <span class="step-icon">📚</span>
+          <div class="step-name">RAG Retrieval</div>
+          <div class="step-latency">45ms</div>
+        </div>
+        <div class="pipeline-arrow">→</div>
+        <div class="pipeline-step" data-step="2">
+          <span class="step-icon">🔌</span>
+          <div class="step-name">MCP Abstraction</div>
+          <div class="step-latency">10ms</div>
+        </div>
+        <div class="pipeline-arrow">→</div>
+        <div class="pipeline-step" data-step="3">
+          <span class="step-icon">🧠</span>
+          <div class="step-name">DSPy Decision</div>
+          <div class="step-latency">80ms</div>
+        </div>
+        <div class="pipeline-arrow">→</div>
+        <div class="pipeline-step" data-step="4">
+          <span class="step-icon">📡</span>
+          <div class="step-name">A2A Sharing</div>
+          <div class="step-latency">25ms</div>
+        </div>
+        <div class="pipeline-arrow">→</div>
+        <div class="pipeline-step" data-step="5">
+          <span class="step-icon">🛡️</span>
+          <div class="step-name">Safety Validation</div>
+          <div class="step-latency">15ms</div>
+        </div>
+        <div class="pipeline-arrow">→</div>
+        <div class="pipeline-step" data-step="6">
+          <span class="step-icon">🔄</span>
+          <div class="step-name">Optimization</div>
+          <div class="step-latency">async</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Safety validation layers -->
+    <div style="margin-top: 32px;">
+      <h3 style="text-align:center; margin-bottom: 16px; color: var(--text-primary)">Multi-Layer Safety Validation (Step 6)</h3>
+      <div class="arch-layers">
+        <div class="glass-card" style="text-align:center; padding: 20px; border-left: 3px solid #00d4ff;">
+          <div style="font-size:1.2rem; margin-bottom:6px;">🔍</div>
+          <div style="font-weight:600; font-size:0.9rem;">DSPy Assertions</div>
+          <div style="font-size:0.78rem; color: var(--text-secondary); margin-top:4px;">Schema compliance &amp; confidence thresholds</div>
+        </div>
+        <div class="glass-card" style="text-align:center; padding: 20px; border-left: 3px solid #00ff88;">
+          <div style="font-size:1.2rem; margin-bottom:6px;">📜</div>
+          <div style="font-weight:600; font-size:0.9rem;">RAG Regulatory Check</div>
+          <div style="font-size:0.78rem; color: var(--text-secondary); margin-top:4px;">Verification against traffic laws</div>
+        </div>
+        <div class="glass-card" style="text-align:center; padding: 20px; border-left: 3px solid #ffaa00;">
+          <div style="font-size:1.2rem; margin-bottom:6px;">⚙️</div>
+          <div style="font-weight:600; font-size:0.9rem;">Deterministic Fallback</div>
+          <div style="font-size:0.78rem; color: var(--text-secondary); margin-top:4px;">Physics-based safety constraints</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- ═══════════════════════════════════════════════════════
+     LIVE SIMULATION
+     ═══════════════════════════════════════════════════════ -->
+<section id="simulation">
+  <div class="container">
+    <h2 class="section-title"><span class="text-gradient">Live Traffic Simulation</span></h2>
+    <p class="section-subtitle">
+      Watch autonomous vehicles navigate 8 real-world scenarios using the GRASP pipeline.
+      Toggle RAG, A2A, and MCP to see their individual impact on safety metrics.
+    </p>
+
+    <div class="sim-wrapper">
+      <!-- Canvas -->
+      <div class="sim-canvas-wrap">
+        <canvas id="simCanvas"></canvas>
+      </div>
+
+      <!-- Sidebar Controls -->
+      <div class="sim-sidebar">
+        <!-- Run Simulation Button -->
+        <div class="glass-card" style="padding:16px">
+          <button id="run-simulation-btn" class="btn-primary" style="width: 100%; padding: 16px; font-size: 1rem; font-weight: 600; text-align: center; cursor: pointer;">
+            ▶ Run Simulation
+          </button>
+          <p style="margin-top: 12px; font-size: 0.75rem; color: var(--text-muted); text-align: center;">
+            Select a test scenario below, then click to run
+          </p>
+        </div>
+
+        <!-- Toggle Controls -->
+        <div class="glass-card" style="padding:16px">
+          <h3 style="font-size:0.85rem; margin-bottom:12px; color:var(--accent-blue);">🔧 GRASP Components</h3>
+          <div class="toggle-group">
+            <div class="toggle-row">
+              <span>📚 RAG Knowledge</span>
+              <button class="toggle-switch on" data-key="rag"></button>
+            </div>
+            <div class="toggle-row">
+              <span>📡 A2A Intentions</span>
+              <button class="toggle-switch on" data-key="a2a"></button>
+            </div>
+            <div class="toggle-row">
+              <span>🔌 MCP Protocol</span>
+              <button class="toggle-switch on" data-key="mcp"></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scenario Selector -->
+        <div class="glass-card" style="padding:16px; max-height: 280px; overflow-y: auto;">
+          <h3 style="font-size:0.85rem; margin-bottom:12px; color:var(--accent-blue);">🎯 Test Scenarios</h3>
+          <div class="scenario-selector">
+            <button class="scenario-btn" data-scenario="1">
+              <span>1. 2-Car Intersection</span>
+              <span class="complexity-badge complexity-Simple">Simple</span>
+            </button>
+            <button class="scenario-btn" data-scenario="2">
+              <span>2. 3-Car Intersection</span>
+              <span class="complexity-badge complexity-Moderate">Moderate</span>
+            </button>
+            <button class="scenario-btn" data-scenario="3">
+              <span>3. 4-Car Coordinated</span>
+              <span class="complexity-badge complexity-Complex">Complex</span>
+            </button>
+            <button class="scenario-btn" data-scenario="4">
+              <span>4. Highway Merge</span>
+              <span class="complexity-badge complexity-Moderate">Moderate</span>
+            </button>
+            <button class="scenario-btn" data-scenario="5">
+              <span>5. T-Junction Merge</span>
+              <span class="complexity-badge complexity-Moderate">Moderate</span>
+            </button>
+            <button class="scenario-btn" data-scenario="6">
+              <span>6. Pedestrian Crossing</span>
+              <span class="complexity-badge complexity-Critical">Critical</span>
+            </button>
+            <button class="scenario-btn" data-scenario="7">
+              <span>7. Aggressive Driver</span>
+              <span class="complexity-badge complexity-Critical">Critical</span>
+            </button>
+            <button class="scenario-btn" data-scenario="8">
+              <span>8. Emergency Response</span>
+              <span class="complexity-badge complexity-Critical">Critical</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Intention Messages Panel (below simulation) -->
+    <div style="margin-top: 24px;">
+      <div class="glass-card" style="padding:20px">
+        <h3 style="font-size:0.95rem; margin-bottom:16px; color:var(--accent-blue);">📡 A2A Intention Messages — Real-Time Feed</h3>
+        <div class="intention-panel" id="intention-panel"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- ═══════════════════════════════════════════════════════
+     RAG KNOWLEDGE SYSTEM DEMO
+     ═══════════════════════════════════════════════════════ -->
+<section id="rag-demo">
+  <div class="container">
+    <h2 class="section-title"><span class="text-gradient">RAG Knowledge Retrieval</span></h2>
+    <p class="section-subtitle">
+      The RAG system addresses knowledge obsolescence by dynamically retrieving traffic regulations, HD map data, and historical scenarios. Click a query to see the hybrid retrieval pipeline in action.
+    </p>
+
+    <div class="rag-demo">
+      <!-- Query Panel -->
+      <div class="glass-card rag-query-panel">
+        <h3 style="font-size:0.9rem; margin-bottom:16px; color:var(--accent-blue);">🔍 Scenario Query</h3>
+        <input type="text" id="rag-query-input" value="Vehicle approaching intersection from right side"
+               style="width:100%; padding:12px; background:var(--bg-tertiary); border:1px solid var(--border-subtle);
+               border-radius:var(--radius-sm); color:var(--text-primary); font-family:inherit; font-size:0.88rem; margin-bottom:12px;">
+        <button class="btn-primary" id="rag-query-btn" style="width:100%; justify-content:center; margin-bottom:16px;">
+          🔍 Retrieve Knowledge (Hybrid Search)
+        </button>
+
+        <h4 style="font-size:0.82rem; color:var(--text-secondary); margin-bottom:10px;">Preset Queries:</h4>
+        <div style="display:flex; flex-direction:column; gap:6px;">
+          <button class="btn-secondary rag-preset-btn" style="font-size:0.78rem; padding:8px 12px; text-align:left;">🚗 Vehicle approaching intersection from right side</button>
+          <button class="btn-secondary rag-preset-btn" style="font-size:0.78rem; padding:8px 12px; text-align:left;">🚶 Pedestrian detected at crosswalk ahead</button>
+          <button class="btn-secondary rag-preset-btn" style="font-size:0.78rem; padding:8px 12px; text-align:left;">🚑 Emergency vehicle with sirens approaching</button>
+          <button class="btn-secondary rag-preset-btn" style="font-size:0.78rem; padding:8px 12px; text-align:left;">⚠️ Vehicle attempting aggressive lane change</button>
+          <button class="btn-secondary rag-preset-btn" style="font-size:0.78rem; padding:8px 12px; text-align:left;">🛣️ Highway merge with traffic in target lane</button>
+        </div>
+
+        <div style="margin-top:20px; padding:14px; background:rgba(0,212,255,0.04); border-radius:var(--radius-sm); border: 1px solid rgba(0,212,255,0.1);">
+          <div style="font-size:0.78rem; color:var(--accent-blue); font-weight:600; margin-bottom:6px;">Retrieval Pipeline</div>
+          <div style="font-size:0.75rem; color:var(--text-secondary); line-height:1.8;">
+            1. Query construction from scenario context<br>
+            2. Hybrid search (dense vectors + sparse keywords)<br>
+            3. Cross-encoder re-ranking (precision: 0.72 → 0.89)<br>
+            4. Semantic chunking + citation injection<br>
+            <span style="color:var(--accent-green);">Total latency: ~45ms</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Results Panel -->
+      <div class="glass-card rag-results-panel">
+        <h3 style="font-size:0.9rem; margin-bottom:16px; color:var(--accent-green);">📄 Retrieved Knowledge (Top-K Results)</h3>
+        <div id="rag-results">
+          <div style="text-align:center; padding:40px; color:var(--text-muted);">
+            ← Click a query to retrieve knowledge from the vector database
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- ═══════════════════════════════════════════════════════
+     A2A INTENTION SHARING DEMO
+     ═══════════════════════════════════════════════════════ -->
+<section id="a2a-demo">
+  <div class="container">
+    <h2 class="section-title"><span class="text-gradient">A2A Semantic Intention Sharing</span></h2>
+    <p class="section-subtitle">
+      Vehicles exchange semantic intentions — planned actions, reasoning chains, confidence scores, and coordination requests — enabling proactive rather than reactive collision avoidance.
+    </p>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+      <!-- Message Format -->
+      <div class="glass-card">
+        <h3 style="font-size:0.95rem; margin-bottom:16px; color:var(--accent-blue);">📨 A2A Message Structure</h3>
+        <pre style="background:var(--bg-tertiary); padding:16px; border-radius:var(--radius-sm);
+                    font-size:0.75rem; color:var(--accent-green); overflow-x:auto; line-height:1.6;"><code>{
+  "action": "YIELD",
+  "confidence": 0.94,
+  "reasoning": "Vehicle-B approaching from right.
+                Right-of-way rule applies.",
+  "chainOfThought": [
+    "Perception: Vehicle-B at 45m, 40km/h, heading 270°",
+    "RAG: Right-of-way rule REG-001 applies",
+    "Decision: YIELD with confidence 0.94"
+  ],
+  "spatialContext": {
+    "position": [120, 300],
+    "heading": 0,
+    "intendedTrajectory": "straight"
+  },
+  "coordination": {
+    "type": "YIELD_REQUEST",
+    "priority": "HIGH"
+  },
+  "safetyConstraints": {
+    "maxDeceleration": -3.5,
+    "minSafeDistance": 8.0,
+    "regulatoryCompliance": true
+  }
+}</code></pre>
+      </div>
+
+      <!-- Key benefits -->
+      <div class="glass-card">
+        <h3 style="font-size:0.95rem; margin-bottom:16px; color:var(--accent-green);">✅ Intention Sharing Benefits</h3>
+
+        <div style="display:flex; flex-direction:column; gap:16px;">
+          <div style="padding:16px; background:rgba(0,255,136,0.04); border-radius:var(--radius-sm); border-left:3px solid var(--accent-green);">
+            <div style="font-weight:700; margin-bottom:4px;">91.1% Average Collision Reduction</div>
+            <div style="font-size:0.82rem; color:var(--text-secondary);">From ~4.5% collision rate down to 0.4% across all scenarios</div>
+          </div>
+
+          <div style="padding:16px; background:rgba(0,212,255,0.04); border-radius:var(--radius-sm); border-left:3px solid var(--accent-blue);">
+            <div style="font-weight:700; margin-bottom:4px;">Proactive vs Reactive Avoidance</div>
+            <div style="font-size:0.82rem; color:var(--text-secondary);">Vehicles coordinate before conflicts arise, not after — analogous to human turn signals and eye contact</div>
+          </div>
+
+          <div style="padding:16px; background:rgba(255,170,0,0.04); border-radius:var(--radius-sm); border-left:3px solid var(--accent-amber);">
+            <div style="font-weight:700; margin-bottom:4px;">Explainable Decision Audit Trail</div>
+            <div style="font-size:0.82rem; color:var(--text-secondary);">Chain-of-thought reasoning chains provide full transparency for safety certification (ISO 26262)</div>
+          </div>
+
+          <div style="padding:16px; background:rgba(124,58,237,0.04); border-radius:var(--radius-sm); border-left:3px solid var(--accent-purple);">
+            <div style="font-weight:700; margin-bottom:4px;">Semantic Communication</div>
+            <div style="font-size:0.82rem; color:var(--text-secondary);">Exchanges natural language reasoning — not raw coordinates — enabling human-interpretable inter-agent communication</div>
+          </div>
+
+          <div style="padding:14px; background:rgba(0,212,255,0.06); border-radius:var(--radius-sm); text-align:center;">
+            <div style="font-size:0.78rem; color:var(--text-secondary);">Protocol: JSON-RPC over MQTT &nbsp;|&nbsp; Rate: 10 Hz &nbsp;|&nbsp; Latency Budget: &lt;50ms</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- ═══════════════════════════════════════════════════════
+     MCP RESOURCE ABSTRACTION
+     ═══════════════════════════════════════════════════════ -->
+<section id="mcp-demo">
+  <div class="container">
+    <h2 class="section-title"><span class="text-gradient">Model Context Protocol (MCP)</span></h2>
+    <p class="section-subtitle">
+      MCP provides a standardized interface between LLMs and vehicle resources, enabling model-agnostic deployment and vendor-independent solutions.
+    </p>
+
+    <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+      <!-- Resources -->
+      <div class="glass-card">
+        <h3 style="font-size:0.95rem; margin-bottom:16px; color:var(--accent-blue);">📁 MCP Resources</h3>
+        <div class="mcp-grid" style="grid-template-columns: 1fr;">
+          <div class="glass-card mcp-item" style="padding:14px;">
+            <span class="mcp-icon">📡</span>
+            <div>
+              <div class="mcp-uri">sensor://lidar</div>
+              <div class="mcp-desc">Real-time LiDAR point cloud streams</div>
+            </div>
+          </div>
+          <div class="glass-card mcp-item" style="padding:14px;">
+            <span class="mcp-icon">🗺️</span>
+            <div>
+              <div class="mcp-uri">map://hd_map</div>
+              <div class="mcp-desc">HD map data with lane geometry &amp; speed limits</div>
+            </div>
+          </div>
+          <div class="glass-card mcp-item" style="padding:14px;">
+            <span class="mcp-icon">🚦</span>
+            <div>
+              <div class="mcp-uri">traffic://state</div>
+              <div class="mcp-desc">Current traffic conditions, density, signal states</div>
+            </div>
+          </div>
+          <div class="glass-card mcp-item" style="padding:14px;">
+            <span class="mcp-icon">📜</span>
+            <div>
+              <div class="mcp-uri">regulations://jurisdiction</div>
+              <div class="mcp-desc">Location-specific traffic laws &amp; right-of-way rules</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tools -->
+      <div class="glass-card">
+        <h3 style="font-size:0.95rem; margin-bottom:16px; color:var(--accent-green);">🔧 MCP Tools</h3>
+        <div class="mcp-grid" style="grid-template-columns: 1fr;">
+          <div class="glass-card mcp-item" style="padding:14px;">
+            <span class="mcp-icon">📈</span>
+            <div>
+              <div class="mcp-uri">predict_trajectory(vehicle_id, horizon)</div>
+              <div class="mcp-desc">Multi-agent trajectory forecasting</div>
+            </div>
+          </div>
+          <div class="glass-card mcp-item" style="padding:14px;">
+            <span class="mcp-icon">💥</span>
+            <div>
+              <div class="mcp-uri">check_collision(ego_path, other_paths)</div>
+              <div class="mcp-desc">Collision risk assessment</div>
+            </div>
+          </div>
+          <div class="glass-card mcp-item" style="padding:14px;">
+            <span class="mcp-icon">✅</span>
+            <div>
+              <div class="mcp-uri">evaluate_safety(action, context)</div>
+              <div class="mcp-desc">Regulatory compliance validation</div>
+            </div>
+          </div>
+          <div class="glass-card mcp-item" style="padding:14px;">
+            <span class="mcp-icon">🔍</span>
+            <div>
+              <div class="mcp-uri">retrieve_similar_scenarios(embedding, k)</div>
+              <div class="mcp-desc">Historical scenario matching</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MCP Benefits -->
+    <div class="mcp-benefits-grid" style="margin-top:32px;">
+      <div class="glass-card stat-card">
+        <div class="stat-value text-gradient">92%</div>
+        <div class="stat-label">Code Reuse</div>
+        <div style="font-size:0.75rem; color:var(--text-muted); margin-top:4px;">1,247 → 98 lines per provider</div>
+      </div>
+      <div class="glass-card stat-card">
+        <div class="stat-value text-gradient-warm">95%</div>
+        <div class="stat-label">Integration Time Reduction</div>
+        <div style="font-size:0.75rem; color:var(--text-muted); margin-top:4px;">3-8 weeks → 4-8 hours</div>
+      </div>
+      <div class="glass-card stat-card">
+        <div class="stat-value text-gradient">37%</div>
+        <div class="stat-label">Cost Reduction</div>
+        <div style="font-size:0.75rem; color:var(--text-muted); margin-top:4px;">Via adaptive model selection</div>
+      </div>
+    </div>
+
+    <!-- Provider comparison -->
+    <div class="glass-card" style="margin-top:24px; padding:24px; text-align:center;">
+      <h3 style="font-size:0.95rem; margin-bottom:16px; color:var(--accent-blue);">🔄 Vendor-Independent Model Selection</h3>
+      <div style="display:flex; justify-content:center; gap:32px; flex-wrap:wrap;">
+        <div style="padding:16px 28px; background:rgba(16,185,129,0.1); border:1px solid rgba(16,185,129,0.3); border-radius:var(--radius-md);">
+          <div style="font-weight:700; color:#10b981; font-size:1.1rem;">OpenAI GPT-5</div>
+          <div style="font-size:0.78rem; color:var(--text-secondary);">Pro · Turbo · Mini</div>
+        </div>
+        <div style="padding:16px 28px; background:rgba(124,58,237,0.1); border:1px solid rgba(124,58,237,0.3); border-radius:var(--radius-md);">
+          <div style="font-weight:700; color:#7c3aed; font-size:1.1rem;">Anthropic Claude 4.5</div>
+          <div style="font-size:0.78rem; color:var(--text-secondary);">Opus · Sonnet · Haiku</div>
+        </div>
+        <div style="padding:16px 28px; background:rgba(59,130,246,0.1); border:1px solid rgba(59,130,246,0.3); border-radius:var(--radius-md);">
+          <div style="font-weight:700; color:#3b82f6; font-size:1.1rem;">Google Gemini 3</div>
+          <div style="font-size:0.78rem; color:var(--text-secondary);">Ultra · Pro · Flash</div>
+        </div>
+      </div>
+      <div style="margin-top:16px; font-size:0.82rem; color:var(--text-secondary);">
+        Same decision logic → 92% code reuse → Swap models without re-engineering
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- ═══════════════════════════════════════════════════════
+     RESULTS & ANALYSIS
+     ═══════════════════════════════════════════════════════ -->
+<section id="results">
+  <div class="container">
+    <h2 class="section-title"><span class="text-gradient">Results &amp; Analysis</span></h2>
+    <p class="section-subtitle">
+      Comprehensive evaluation across 9 LLMs, 8 scenarios, and 2,160 total trials with 95% confidence intervals.
+    </p>
+
+    <!-- Weighted Score Formula -->
+    <div class="formula-box" style="margin-bottom:32px;">
+      <div class="formula">WS = 0.35 × DA + 0.30 × CAR + 0.20 × (1 − RT/RT_max) + 0.15 × IC</div>
+      <div class="formula-desc">DA = Decision Accuracy &nbsp;|&nbsp; CAR = Collision Avoidance Rate &nbsp;|&nbsp; RT = Response Time &nbsp;|&nbsp; IC = Intention Clarity</div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tab-nav">
+      <button class="tab-btn active" data-tab="tab-overview">Overview</button>
+      <button class="tab-btn" data-tab="tab-tables">Performance Tables</button>
+      <button class="tab-btn" data-tab="tab-complexity">Complexity Analysis</button>
+      <button class="tab-btn" data-tab="tab-intention">Intention Sharing</button>
+      <button class="tab-btn" data-tab="tab-response">Response Time</button>
+      <button class="tab-btn" data-tab="tab-cost">Cost Analysis</button>
+      <button class="tab-btn" data-tab="tab-ablation">RAG Ablation</button>
+      <button class="tab-btn" data-tab="tab-stats">Statistics</button>
+    </div>
+
+    <!-- Tab: Overview (Figure 1) -->
+    <div class="tab-panel active" id="tab-overview">
+      <div class="chart-card glass-card" style="min-height:340px;">
+        <h3>Figure 1: AI Model Performance Overview — (A) Response Time, (B) Accuracy, (C) CAR, (D) Weighted Score</h3>
+        <canvas id="chart-overview"></canvas>
+      </div>
+    </div>
+
+    <!-- Tab: Tables -->
+    <div class="tab-panel" id="tab-tables">
+      <!-- Table 1: Overall Performance -->
+      <div class="glass-card" style="padding:24px; margin-bottom:24px;">
+        <h3 style="margin-bottom:16px; color:var(--accent-blue);">Table 1: Overall Model Performance (with 95% Confidence Intervals)</h3>
+        <div style="overflow-x:auto;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>RT (ms)</th>
+                <th>Accuracy</th>
+                <th>CAR</th>
+                <th>Weighted Score</th>
+              </tr>
+            </thead>
+            <tbody id="perf-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Table 2: Ablation -->
+      <div class="glass-card" style="padding:24px;">
+        <h3 style="margin-bottom:16px; color:var(--accent-blue);">Table 2: RAG Component Ablation Study (Claude Opus 4.5 Base Model)</h3>
+        <div style="overflow-x:auto;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Configuration</th>
+                <th>Accuracy</th>
+                <th>Compliance</th>
+                <th>Collision</th>
+                <th>Latency</th>
+                <th>WS</th>
+              </tr>
+            </thead>
+            <tbody id="abl-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab: Complexity (Figure 2) -->
+    <div class="tab-panel" id="tab-complexity">
+      <div class="chart-card glass-card">
+        <h3>Figure 2: Model Accuracy Degradation Across Scenario Complexity Levels</h3>
+        <canvas id="chart-complexity"></canvas>
+      </div>
+      <div class="glass-card" style="padding:16px; margin-top:16px;">
+        <p style="font-size:0.85rem; color:var(--text-secondary);">
+          <strong style="color:var(--text-primary);">Key Finding:</strong> RAG-enhanced premium models maintain above 95% accuracy even in critical scenarios.
+          Their performance curves flatten rather than dropping steeply — a direct consequence of RAG feeding jurisdiction-specific traffic laws, pedestrian regulations, and similar historical scenarios at inference time.
+        </p>
+      </div>
+    </div>
+
+    <!-- Tab: Intention Sharing (Figure 3) -->
+    <div class="tab-panel" id="tab-intention">
+      <div class="chart-card glass-card">
+        <h3>Figure 3: Collision Rate — With vs Without Intention Sharing (A2A Protocol)</h3>
+        <canvas id="chart-intention"></canvas>
+      </div>
+      <div class="glass-card" style="padding:16px; margin-top:16px;">
+        <p style="font-size:0.85rem; color:var(--text-secondary);">
+          <strong style="color:var(--accent-green);">Key Finding:</strong> Intention sharing reduces collision probability by an average of <strong>91.1%</strong> across all scenarios.
+          The largest improvements appear in multi-vehicle intersection scenarios where coordination is most difficult without explicit communication.
+        </p>
+      </div>
+    </div>
+
+    <!-- Tab: Response Time (Figure 4) -->
+    <div class="tab-panel" id="tab-response">
+      <div class="chart-card glass-card">
+        <h3>Figure 4: Response Time Distribution (Min, Mean, P95, P99)</h3>
+        <canvas id="chart-response-time"></canvas>
+      </div>
+      <div class="glass-card" style="padding:16px; margin-top:16px;">
+        <p style="font-size:0.85rem; color:var(--text-secondary);">
+          <strong style="color:var(--text-primary);">Key Finding:</strong> For real-time applications (&lt;200ms), Gemini 3 Flash (95ms) consistently meets the threshold.
+          Claude Opus 4.5 + RAG (195ms) is also viable. This motivates the <strong>hybrid deployment strategy</strong>: fast models for emergencies, premium models for complex intersections.
+        </p>
+      </div>
+    </div>
+
+    <!-- Tab: Cost (Figure 5) -->
+    <div class="tab-panel" id="tab-cost">
+      <div class="chart-card glass-card">
+        <h3>Figure 5: Cost vs Performance Trade-off (Bubble Size = Collision Avoidance Rate)</h3>
+        <canvas id="chart-cost"></canvas>
+      </div>
+      <div class="glass-card" style="padding:16px; margin-top:16px;">
+        <p style="font-size:0.85rem; color:var(--text-secondary);">
+          <strong style="color:var(--text-primary);">Key Finding:</strong> GPT-5 Mini provides the highest value score (50.28) at $0.18/1000 decisions.
+          Claude Opus 4.5 + RAG costs $3.45/1000 but achieves 96.8% accuracy — approximately <strong>$0.003 per decision</strong>, a trivial cost when a wrong decision could cost a human life.
+        </p>
+      </div>
+    </div>
+
+    <!-- Tab: RAG Ablation -->
+    <div class="tab-panel" id="tab-ablation">
+      <div class="chart-card glass-card">
+        <h3>RAG Component Ablation — Incremental Impact</h3>
+        <canvas id="chart-rag-ablation"></canvas>
+      </div>
+      <div class="glass-card" style="padding:16px; margin-top:16px;">
+        <p style="font-size:0.85rem; color:var(--text-secondary);">
+          <strong style="color:var(--text-primary);">Key Finding:</strong> Each RAG component contributes distinct value. Traffic regulations produce the largest single jump (+6.6 compliance points). 
+          The full pipeline achieves <strong>96.8% accuracy</strong> and <strong>0.4% collision rate</strong> with only 45ms latency overhead — a ten-fold reduction in collisions.
+        </p>
+      </div>
+    </div>
+
+    <!-- Tab: Statistics -->
+    <div class="tab-panel" id="tab-stats">
+      <div class="chart-card glass-card" style="min-height:340px;">
+        <h3>Statistical Significance Analysis (ANOVA + Tukey HSD)</h3>
+        <canvas id="chart-statistics"></canvas>
+      </div>
+      <div class="glass-card" style="padding:16px; margin-top:16px;">
+        <p style="font-size:0.85rem; color:var(--text-secondary);">
+          <strong style="color:var(--text-primary);">ANOVA:</strong> F(8, 2151) = 45.23, p &lt; 0.001, η² = 0.34 (large effect). 
+          RAG-enhanced premium tier models form a <strong>statistically homogeneous group</strong> with superior performance.
+          RAG enhancement provides statistically significant improvement (p &lt; 0.001) across all evaluated models.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- ═══════════════════════════════════════════════════════
+     CONCLUSION
+     ═══════════════════════════════════════════════════════ -->
+<section id="conclusion">
+  <div class="container">
+    <h2 class="section-title"><span class="text-gradient">Key Findings &amp; Conclusion</span></h2>
+    <p class="section-subtitle">
+      GRASP represents a paradigmatic shift from monolithic, model-specific AV implementations toward composable, knowledge-driven architectures.
+    </p>
+
+    <div class="conclusion-grid stagger-children">
+      <div class="glass-card conclusion-card animate-in">
+        <span class="card-icon">🏆</span>
+        <div class="card-title">Best Model</div>
+        <div class="card-value text-gradient">Claude Opus 4.5</div>
+        <div class="card-desc">Weighted Score: 0.945 &nbsp;|&nbsp; 96.8% accuracy &nbsp;|&nbsp; 98.2% compliance</div>
+      </div>
+      <div class="glass-card conclusion-card animate-in">
+        <span class="card-icon">⚡</span>
+        <div class="card-title">Fastest Real-Time</div>
+        <div class="card-value text-gradient-warm">Gemini 3 Flash</div>
+        <div class="card-desc">95ms response time &nbsp;|&nbsp; 92.5% accuracy &nbsp;|&nbsp; Sub-100ms</div>
+      </div>
+      <div class="glass-card conclusion-card animate-in">
+        <span class="card-icon">💰</span>
+        <div class="card-title">Best Value</div>
+        <div class="card-value text-gradient">GPT-5 Mini</div>
+        <div class="card-desc">$0.18 / 1000 decisions &nbsp;|&nbsp; Value Score: 50.28</div>
+      </div>
+    </div>
+
+    <!-- Key contributions -->
+    <div class="glass-card" style="padding:28px; margin-top:32px;">
+      <h3 style="margin-bottom:20px; color:var(--accent-blue);">📋 Five Key Contributions</h3>
+      <div style="display:grid; gap:14px;">
+        <div style="display:flex; gap:12px; align-items:flex-start;">
+          <span style="color:var(--accent-blue); font-weight:800; min-width:24px;">1.</span>
+          <div><strong>GRASP Framework</strong> — Integrates RAG with semantic intention sharing for knowledge-grounded, proactive multi-agent coordination in AVs.</div>
+        </div>
+        <div style="display:flex; gap:12px; align-items:flex-start;">
+          <span style="color:var(--accent-blue); font-weight:800; min-width:24px;">2.</span>
+          <div><strong>First LLM Benchmark</strong> — First comprehensive evaluation of GPT-5, Claude 4.5, and Gemini 3 families in safety-critical AV environments.</div>
+        </div>
+        <div style="display:flex; gap:12px; align-items:flex-start;">
+          <span style="color:var(--accent-blue); font-weight:800; min-width:24px;">3.</span>
+          <div><strong>MCP Deployment</strong> — Vendor-neutral strategy enabling 92% code reuse and reducing integration time from weeks to hours.</div>
+        </div>
+        <div style="display:flex; gap:12px; align-items:flex-start;">
+          <span style="color:var(--accent-blue); font-weight:800; min-width:24px;">4.</span>
+          <div><strong>Hybrid Safety</strong> — DSPy Guardrails + RAG regulatory compliance + deterministic fallback controllers.</div>
+        </div>
+        <div style="display:flex; gap:12px; align-items:flex-start;">
+          <span style="color:var(--accent-blue); font-weight:800; min-width:24px;">5.</span>
+          <div><strong>Empirical Validation</strong> — 91% collision reduction across 59 scenarios and 2,160 trials.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Future work -->
+    <div class="glass-card" style="padding:28px; margin-top:24px;">
+      <h3 style="margin-bottom:16px; color:var(--accent-amber);">🔮 Future Research Directions</h3>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px;">
+        <div style="padding:12px; background:rgba(0,212,255,0.04); border-radius:var(--radius-sm); font-size:0.85rem;">
+          🖼️ Multi-modal RAG for vision-language processing
+        </div>
+        <div style="padding:12px; background:rgba(0,255,136,0.04); border-radius:var(--radius-sm); font-size:0.85rem;">
+          🔐 Federated learning for privacy-preserving knowledge sharing
+        </div>
+        <div style="padding:12px; background:rgba(255,170,0,0.04); border-radius:var(--radius-sm); font-size:0.85rem;">
+          ✅ Formal verification for ISO 26262 ASIL-D
+        </div>
+        <div style="padding:12px; background:rgba(124,58,237,0.04); border-radius:var(--radius-sm); font-size:0.85rem;">
+          ⚡ Edge-optimized SLM for &lt;50ms latency
+        </div>
+        <div style="padding:12px; background:rgba(255,71,87,0.04); border-radius:var(--radius-sm); font-size:0.85rem;">
+          🛡️ Adversarial robustness against malicious broadcasts
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     FOOTER
+     ═══════════════════════════════════════════════════════ -->
+<footer>
+  <p>GRASP — Grounded RAG, Reasoning LLM, Agent A2A, Semantic Protocol MCP</p>
+  <p style="margin-top: 4px;">School of Computing, National College of Ireland, Dublin &nbsp;|&nbsp; © 2025</p>
+</footer>
+
+<!-- ═══════════════════════════════════════════════════════
+     SCRIPTS (order matters)
+     ═══════════════════════════════════════════════════════ -->
+<script src="js/data.js?v=3"></script>
+<script src="js/simulation.js?v=3"></script>
+<script src="js/charts.js?v=3"></script>
+<script src="js/app.js?v=3"></script>
+
+</body>
+</html>

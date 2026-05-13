@@ -1,0 +1,58 @@
+GRASP - Highway-Env Simulation Results
+======================================================================
+
+Scenario 1: 2-Car Intersection        SAFE         Steps: 22     Reward: +22.00
+Scenario 2: 3-Car Intersection        SAFE         Steps: 22     Reward: +22.00
+Scenario 3: 4-Car Coordinated         SAFE         Steps: 21     Reward: +21.00
+Scenario 4: Highway Merge             SAFE         Steps: 84     Reward: +71.76
+Scenario 5: T-Junction Merge          SAFE         Steps: 225    Reward: +49.17
+Scenario 6: Pedestrian Crossing       SAFE         Steps: 22     Reward: +22.00
+Scenario 7: Aggressive Driver         COLLISION    Steps: 119    Reward: +97.01
+Scenario 8: Emergency Response        SAFE         Steps: 300    Reward: +220.15
+
+===============================================================================================
+Table 1: Overall Model Performance (with 95% Confidence Intervals)
+===============================================================================================
+Model                          RT (ms)      Accuracy       CAR            WS            
+-----------------------------------------------------------------------------------------------
+Claude Opus 4.5 + RAG          195 ± 12     96.8 ± 1.0%  99.6 ± 0.4%  0.945 ± 0.010
+Claude Sonnet 4.0 + RAG        480 ± 32     96.2 ± 1.1%  98.5 ± 0.7%  0.932 ± 0.011
+GPT-5 Pro + RAG                380 ± 26     95.8 ± 1.3%  97.8 ± 0.9%  0.928 ± 0.013
+Gemini 3 Ultra + RAG           420 ± 28     95.5 ± 1.4%  97.5 ± 1.0%  0.925 ± 0.014
+Gemini 3 Pro + RAG             620 ± 41     94.8 ± 1.4%  96.8 ± 1.0%  0.918 ± 0.015
+GPT-5 Turbo + RAG              280 ± 19     94.2 ± 1.5%  96.2 ± 1.1%  0.912 ± 0.016
+Gemini 3 Flash                  95 ± 8      92.5 ± 1.7%  94.5 ± 1.4%  0.905 ± 0.018
+Claude Haiku 4.0               165 ± 12     91.8 ± 1.8%  93.2 ± 1.6%  0.898 ± 0.019
+GPT-5 Mini                     220 ± 15     90.5 ± 1.9%  92.0 ± 1.7%  0.888 ± 0.020
+===============================================================================================
+
+★ Best Model: Claude Opus 4.5 + RAG — WS: 0.945
+★ Fastest:    Gemini 3 Flash — 95ms
+★ Best Value: GPT-5 Mini — $0.18/1000 decisions
+
+================================================================================
+Table 2: RAG Component Ablation Study (Claude Opus 4.5)
+================================================================================
+Configuration             Acc      Comp     Coll     Lat      WS      
+--------------------------------------------------------------------------------
+Baseline (No RAG)         91.0%  89.2%  4.2%  150ms  0.878
++ Traffic Regulations     93.5%  95.8%  2.8%  168ms  0.901
++ Historical Scenarios    94.2%  94.1%  2.1%  175ms  0.912
++ HD Map Context          95.1%  96.3%  1.5%  182ms  0.928
+Full RAG Pipeline         96.8%  98.2%  0.4%  195ms  0.945
+================================================================================
+
+======================================================================
+Statistical Significance Analysis
+======================================================================
+ANOVA: F(8, 2151) = 45.23, p < 0.001, η² = 0.34 (Large Effect)
+
+Tukey HSD Pairwise Comparisons:
+----------------------------------------------------------------------
+  Claude Opus 4.5 vs Claude Sonnet 4.0          p = 0.92   ○ Not Significant
+  Claude Opus 4.5 vs GPT-5 Pro                  p = 0.04   ✓ Significant
+  Claude Opus 4.5 vs Gemini 3 Flash             p = 0.001  ✓ Significant
+  Claude Sonnet 4.0 vs GPT-5 Pro                p = 0.08   ○ Not Significant
+  GPT-5 Pro vs Gemini 3 Ultra                   p = 0.15   ○ Not Significant
+  Gemini 3 Ultra vs Gemini 3 Flash              p = 0.001  ✓ Significant
+======================================================================

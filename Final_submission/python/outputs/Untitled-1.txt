@@ -1,0 +1,271 @@
+[highway-env Documentation](https://highway-env.farama.org/)
+[Farama Foundation](https://farama.org)
+[highway-env Documentation](https://highway-env.farama.org/)
+- [Installation](https://highway-env.farama.org/installation/)
+- [Getting Started](https://highway-env.farama.org/quickstart/)Toggle navigation of Getting Started
+[Highway](https://highway-env.farama.org/environments/highway/)
+[Merge](https://highway-env.farama.org/environments/merge/)
+[Roundabout](https://highway-env.farama.org/environments/roundabout/)
+[Parking](https://highway-env.farama.org/environments/parking/)
+[Intersection](https://highway-env.farama.org/environments/intersection/)
+[Racetrack](https://highway-env.farama.org/environments/racetrack/)
+
+
+- [Highway](https://highway-env.farama.org/environments/highway/)
+- [Merge](https://highway-env.farama.org/environments/merge/)
+- [Roundabout](https://highway-env.farama.org/environments/roundabout/)
+- [Parking](https://highway-env.farama.org/environments/parking/)
+- [Intersection](https://highway-env.farama.org/environments/intersection/)
+- [Racetrack](https://highway-env.farama.org/environments/racetrack/)
+- [User Guide](https://highway-env.farama.org/user_guide/)Toggle navigation of User Guide
+[Observations](https://highway-env.farama.org/observations/)
+[Actions](https://highway-env.farama.org/actions/)
+[Dynamics](https://highway-env.farama.org/dynamics/)Toggle navigation of Dynamics
+[Lane](https://highway-env.farama.org/dynamics/road/lane/)
+[Road](https://highway-env.farama.org/dynamics/road/road/)
+[Road regulation](https://highway-env.farama.org/dynamics/road/regulation/)
+[Kinematics](https://highway-env.farama.org/dynamics/vehicle/kinematics/)
+[Control](https://highway-env.farama.org/dynamics/vehicle/controller/)
+[Behavior](https://highway-env.farama.org/dynamics/vehicle/behavior/)
+
+
+[Rewards](https://highway-env.farama.org/rewards/)
+[Graphics](https://highway-env.farama.org/graphics/)
+[The Multi-Agent setting](https://highway-env.farama.org/multi_agent/)
+[Make your own environment](https://highway-env.farama.org/make_your_own/)
+
+
+- [Observations](https://highway-env.farama.org/observations/)
+- [Actions](https://highway-env.farama.org/actions/)
+- [Dynamics](https://highway-env.farama.org/dynamics/)Toggle navigation of Dynamics
+[Lane](https://highway-env.farama.org/dynamics/road/lane/)
+[Road](https://highway-env.farama.org/dynamics/road/road/)
+[Road regulation](https://highway-env.farama.org/dynamics/road/regulation/)
+[Kinematics](https://highway-env.farama.org/dynamics/vehicle/kinematics/)
+[Control](https://highway-env.farama.org/dynamics/vehicle/controller/)
+[Behavior](https://highway-env.farama.org/dynamics/vehicle/behavior/)
+
+
+- [Lane](https://highway-env.farama.org/dynamics/road/lane/)
+- [Road](https://highway-env.farama.org/dynamics/road/road/)
+- [Road regulation](https://highway-env.farama.org/dynamics/road/regulation/)
+- [Kinematics](https://highway-env.farama.org/dynamics/vehicle/kinematics/)
+- [Control](https://highway-env.farama.org/dynamics/vehicle/controller/)
+- [Behavior](https://highway-env.farama.org/dynamics/vehicle/behavior/)
+- [Rewards](https://highway-env.farama.org/rewards/)
+- [Graphics](https://highway-env.farama.org/graphics/)
+- [The Multi-Agent setting](https://highway-env.farama.org/multi_agent/)
+- [Make your own environment](https://highway-env.farama.org/make_your_own/)
+- [Frequently Asked Questions](https://highway-env.farama.org/faq/)
+- [Bibliography](https://highway-env.farama.org/bibliography/)
+[Installation](https://highway-env.farama.org/installation/)
+[Getting Started](https://highway-env.farama.org/quickstart/)
+- [Highway](https://highway-env.farama.org/environments/highway/)
+- [Merge](https://highway-env.farama.org/environments/merge/)
+- [Roundabout](https://highway-env.farama.org/environments/roundabout/)
+- [Parking](https://highway-env.farama.org/environments/parking/)
+- [Intersection](https://highway-env.farama.org/environments/intersection/)
+- [Racetrack](https://highway-env.farama.org/environments/racetrack/)
+[Highway](https://highway-env.farama.org/environments/highway/)
+[Merge](https://highway-env.farama.org/environments/merge/)
+[Roundabout](https://highway-env.farama.org/environments/roundabout/)
+[Parking](https://highway-env.farama.org/environments/parking/)
+[Intersection](https://highway-env.farama.org/environments/intersection/)
+[Racetrack](https://highway-env.farama.org/environments/racetrack/)
+[User Guide](https://highway-env.farama.org/user_guide/)
+
+- [Observations](https://highway-env.farama.org/observations/)
+- [Actions](https://highway-env.farama.org/actions/)
+- [Dynamics](https://highway-env.farama.org/dynamics/)Toggle navigation of Dynamics
+[Lane](https://highway-env.farama.org/dynamics/road/lane/)
+[Road](https://highway-env.farama.org/dynamics/road/road/)
+[Road regulation](https://highway-env.farama.org/dynamics/road/regulation/)
+[Kinematics](https://highway-env.farama.org/dynamics/vehicle/kinematics/)
+[Control](https://highway-env.farama.org/dynamics/vehicle/controller/)
+[Behavior](https://highway-env.farama.org/dynamics/vehicle/behavior/)
+
+
+- [Lane](https://highway-env.farama.org/dynamics/road/lane/)
+- [Road](https://highway-env.farama.org/dynamics/road/road/)
+- [Road regulation](https://highway-env.farama.org/dynamics/road/regulation/)
+- [Kinematics](https://highway-env.farama.org/dynamics/vehicle/kinematics/)
+- [Control](https://highway-env.farama.org/dynamics/vehicle/controller/)
+- [Behavior](https://highway-env.farama.org/dynamics/vehicle/behavior/)
+- [Rewards](https://highway-env.farama.org/rewards/)
+- [Graphics](https://highway-env.farama.org/graphics/)
+- [The Multi-Agent setting](https://highway-env.farama.org/multi_agent/)
+- [Make your own environment](https://highway-env.farama.org/make_your_own/)
+[Observations](https://highway-env.farama.org/observations/)
+[Actions](https://highway-env.farama.org/actions/)
+[Dynamics](https://highway-env.farama.org/dynamics/)
+- [Lane](https://highway-env.farama.org/dynamics/road/lane/)
+- [Road](https://highway-env.farama.org/dynamics/road/road/)
+- [Road regulation](https://highway-env.farama.org/dynamics/road/regulation/)
+- [Kinematics](https://highway-env.farama.org/dynamics/vehicle/kinematics/)
+- [Control](https://highway-env.farama.org/dynamics/vehicle/controller/)
+- [Behavior](https://highway-env.farama.org/dynamics/vehicle/behavior/)
+[Lane](https://highway-env.farama.org/dynamics/road/lane/)
+[Road](https://highway-env.farama.org/dynamics/road/road/)
+[Road regulation](https://highway-env.farama.org/dynamics/road/regulation/)
+[Kinematics](https://highway-env.farama.org/dynamics/vehicle/kinematics/)
+[Control](https://highway-env.farama.org/dynamics/vehicle/controller/)
+[Behavior](https://highway-env.farama.org/dynamics/vehicle/behavior/)
+[Rewards](https://highway-env.farama.org/rewards/)
+[Graphics](https://highway-env.farama.org/graphics/)
+[The Multi-Agent setting](https://highway-env.farama.org/multi_agent/)
+[Make your own environment](https://highway-env.farama.org/make_your_own/)
+[Frequently Asked Questions](https://highway-env.farama.org/faq/)
+[Bibliography](https://highway-env.farama.org/bibliography/)
+Development
+- [Github](https://github.com/Farama-Foundation/HighwayEnv)
+- [Contribute to the Docs](https://github.com/Farama-Foundation/HighwayEnv/blob/master/README.md)
+[Github](https://github.com/Farama-Foundation/HighwayEnv)
+[Contribute to the Docs](https://github.com/Farama-Foundation/HighwayEnv/blob/master/README.md)
+[Back to top](https://highway-env.farama.org/environments/intersection/)
+
+# Intersection[¶](https://highway-env.farama.org/environments/intersection/#intersection)
+
+[¶](https://highway-env.farama.org/environments/intersection/#intersection)
+An intersection negotiation task with dense traffic.
+Warning
+It’s quite hard to come up with good decentralized behaviors for other agents to avoid each other. Of course, this could be achieved by sophisticated centralized schedulers, or traffic lights, but to keep things simple a rudimentary collision prediction was added in the behaviour of other vehicles.
+This simple system sometime fails which results in collisions, blocking the way for the ego-vehicle. I figured it was fine for my own purpose, since it did not happen too often and it’s reasonable to expect the ego-vehicle to simply wait the end of episode in these situations. But I agree that it is not ideal, and I welcome any contribution on that matter.
+
+## Usage[¶](https://highway-env.farama.org/environments/intersection/#usage)
+[¶](https://highway-env.farama.org/environments/intersection/#usage)
+
+```
+env = gym.make("intersection-v0")
+```
+
+## Default configuration[¶](https://highway-env.farama.org/environments/intersection/#default-configuration)
+[¶](https://highway-env.farama.org/environments/intersection/#default-configuration)
+
+```
+{ "observation": { "type": "Kinematics", "vehicles_count": 15, "features": ["presence", "x", "y", "vx", "vy", "cos_h", "sin_h"], "features_range": { "x": [-100, 100], "y": [-100, 100], "vx": [-20, 20], "vy": [-20, 20], }, "absolute": True, "flatten": False, "observe_intentions": False }, "action": { "type": "DiscreteMetaAction", "longitudinal": False, "lateral": True }, "duration": 13, # [s] "destination": "o1", "initial_vehicle_count": 10, "spawn_probability": 0.6, "screen_width": 600, "screen_height": 600, "centering_position": [0.5, 0.6], "scaling": 5.5 * 1.3, "collision_reward": IntersectionEnv.COLLISION_REWARD, "normalize_reward": False }
+```
+
+More specifically, it is defined in:
+[[source]](https://highway-env.farama.org/_modules/highway_env/envs/intersection_env/#IntersectionEnv.default_config)
+[¶](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+Default environment configuration.
+Can be overloaded in environment implementations, or by calling configure(). :return: a configuration dict
+
+## API[¶](https://highway-env.farama.org/environments/intersection/#api)
+
+[¶](https://highway-env.farama.org/environments/intersection/#api)
+[[source]](https://highway-env.farama.org/_modules/highway_env/envs/intersection_env/#IntersectionEnv)
+[¶](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv)
+[[source]](https://highway-env.farama.org/_modules/highway_env/envs/intersection_env/#IntersectionEnv.default_config)
+[¶](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+Default environment configuration.
+Can be overloaded in environment implementations, or by calling configure(). :return: a configuration dict
+[[source]](https://highway-env.farama.org/_modules/highway_env/envs/intersection_env/#IntersectionEnv.step)
+[¶](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.step)
+Perform an action and step the environment dynamics.
+The action is executed by the ego-vehicle, and all other vehicles on the road performs their default behaviour for several simulation timesteps until the next decision making step.
+action – the action performed by the ego-vehicle
+a tuple (observation, reward, terminated, truncated, info)
+[Next
+
+                Racetrack](https://highway-env.farama.org/environments/racetrack/)
+[Previous
+
+
+                Parking](https://highway-env.farama.org/environments/parking/)
+- [Intersection](https://highway-env.farama.org/environments/intersection/)
+[Usage](https://highway-env.farama.org/environments/intersection/#usage)
+[Default configuration](https://highway-env.farama.org/environments/intersection/#default-configuration)
+[[IntersectionEnv](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv).default_config()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+
+
+[API](https://highway-env.farama.org/environments/intersection/#api)
+IntersectionEnv
+[IntersectionEnv.default_config()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+[IntersectionEnv.step()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.step)
+
+
+
+
+
+
+- [Usage](https://highway-env.farama.org/environments/intersection/#usage)
+- [Default configuration](https://highway-env.farama.org/environments/intersection/#default-configuration)
+[IntersectionEnv.default_config()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+
+
+- [IntersectionEnv.default_config()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+- [API](https://highway-env.farama.org/environments/intersection/#api)
+[IntersectionEnv](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv)
+[IntersectionEnv.default_config()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+[IntersectionEnv.step()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.step)
+
+
+
+
+- [IntersectionEnv](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv)
+[IntersectionEnv.default_config()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+[IntersectionEnv.step()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.step)
+
+
+- [IntersectionEnv.default_config()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+- [IntersectionEnv.step()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.step)
+[Intersection](https://highway-env.farama.org/environments/intersection/)
+- [Usage](https://highway-env.farama.org/environments/intersection/#usage)
+- [Default configuration](https://highway-env.farama.org/environments/intersection/#default-configuration)
+[IntersectionEnv.default_config()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+
+## API[¶](https://highway-env.farama.org/environments/intersection/#api)
+
+- [IntersectionEnv.default_config()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+- [API](https://highway-env.farama.org/environments/intersection/#api)
+[IntersectionEnv](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv)
+[IntersectionEnv.default_config()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+[IntersectionEnv.step()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.step)
+
+
+
+
+- [IntersectionEnv](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv)
+[IntersectionEnv.default_config()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+[IntersectionEnv.step()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.step)
+
+
+- [IntersectionEnv.default_config()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+- [IntersectionEnv.step()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.step)
+[Usage](https://highway-env.farama.org/environments/intersection/#usage)
+[Default configuration](https://highway-env.farama.org/environments/intersection/#default-configuration)
+- [IntersectionEnv.default_config()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+[IntersectionEnv.default_config()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+
+```
+IntersectionEnv.default_config()
+```
+
+[API](https://highway-env.farama.org/environments/intersection/#api)
+- [IntersectionEnv](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv)
+[IntersectionEnv.default_config()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+[IntersectionEnv.step()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.step)
+
+
+- [IntersectionEnv.default_config()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+- [IntersectionEnv.step()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.step)
+[IntersectionEnv](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv)
+
+```
+IntersectionEnv
+```
+
+- [IntersectionEnv.default_config()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+- [IntersectionEnv.step()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.step)
+[IntersectionEnv.default_config()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.default_config)
+
+```
+IntersectionEnv.default_config()
+```
+
+[IntersectionEnv.step()](https://highway-env.farama.org/environments/intersection/#highway_env.envs.intersection_env.IntersectionEnv.step)
+
+```
+IntersectionEnv.step()
+```

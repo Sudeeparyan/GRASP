@@ -1,0 +1,728 @@
+\documentclass{ceurart}
+
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{url}
+\usepackage{listings}
+\usepackage{float}
+\usepackage{placeins}
+
+% Suppress hyperref empty anchor warnings
+\makeatletter
+\AtBeginDocument{\hypersetup{hypertexnames=false}}
+\makeatother
+
+\lstset{
+    basicstyle=\ttfamily\footnotesize,
+    breaklines=true,
+    frame=single,
+    numbers=left,
+    numberstyle=\tiny,
+    tabsize=2
+}
+
+% Reviewer-friendly highlighting for newly added content.
+% Set \showreviewchangesfalse to render clean (no blue markup).
+\newif\ifshowreviewchanges
+\showreviewchangestrue
+\newcommand{\reviewadd}[1]{\ifshowreviewchanges\textcolor{blue}{#1}\else#1\fi}
+\newenvironment{reviewblock}{\begingroup\ifshowreviewchanges\color{blue}\fi}{\endgroup}
+
+\begin{document}
+
+\copyrightyear{2025}
+\copyrightclause{Copyright for this paper by its authors.
+  Use permitted under Creative Commons License Attribution 4.0
+  International (CC BY 4.0).}
+
+\conference{Woodstock'21: Symposium on the irreproducible science,
+  June 07--11, 2021, Woodstock, NY}
+
+\title{GRASP: A Scalable RAG-Enhanced Multi-LLM Architecture for Intention-Aware Autonomous Vehicle Decision-Making}
+
+\author[1]{Sudeep Aryan Gaddameedi}[
+email=x24277487@student.ncirl.ie
+]
+\author[1]{Mohit Garg}[
+email=Mohit.Garg@ncirl.ie
+]
+\author[1]{Eric Gyamfi}[
+email=eric.gyamfi@ncirl.ie
+]
+\address[1]{School of Computing, National College of Ireland, Dublin, Ireland}
+
+\begin{abstract}
+The use of large language models (LLMs) within Autonomous Vehicle (AV) systems is showing great promise to enhance their decision making. Existing methodologies, however, possess several limitations, including insufficient grounding in domain-specific knowledge, lack of standard methods for inter-agent communication, and limited adaptability to different operating environments. To fulfill these gaps, this paper presents GRASP, a scalable AV architecture that integrates a retrieval augmented generation (RAG) for grounding LLM decisions in traffic knowledge, agent-to-agent (A2A) communication protocols for semantic intention sharing, and a model context protocol (MCP) for standardized access to vehicular resources across heterogeneous large language models (LLMs). It also presents the first comprehensive evaluation of the next generation of LLM families including Open AI's GPT-5 Series, Anthropic's Claude 4.5 Family, and Google's Gemini 3 models in safety critical AV applications. By separating the knowledge base layer, communication layer, and decision making layer, our methodology enables multiple LLM providers to seamlessly integrate their products into a single interface. Results from testing across 59 different application scenarios indicate that Claude Opus 4.5 + RAG + A2A + MCP achieved a collision rate of .4\% (a reduction of 91\% vs. vanilla LLM), a regulatory compliance rate of 98.2\%, and a weighted score of .945, all while maintaining a response latency under 200 ms in time sensitive scenarios.
+\end{abstract}
+
+\begin{keywords}
+Autonomous Vehicles \sep
+Large Language Models \sep
+Retrieval-Augmented Generation \sep
+Intention Sharing \sep
+Multi-Agent Systems
+\end{keywords}
+
+\maketitle
+
+\section{Introduction}
+
+As Large Language Models (LLMs) advance rapidly, their potential to enhance decision-making in Autonomous Vehicles (AVs) is increasingly recognized. However, four key challenges remain unresolved. First, pre-trained LLMs rely on static knowledge, which rapidly becomes outdated as legal frameworks, traffic conditions, and regulations evolve. Retraining these models is time-consuming and prevents real-time updates. Second, current AV systems often tie decision logic to specific LLM provider APIs, leading to vendor lock-in and limiting both performance optimization and innovation. Third, existing V2V communication standards (such as SAE J2735 and ETSI ITS) support only structured telemetry data and do not enable the exchange of semantic intent, making agent coordination ambiguous. Finally, there is no standardized architecture for integrating LLMs into AVs, requiring researchers to build solutions from the ground up, which results in redundant effort and limited generalizability.
+
+Current solutions address the aforementioned challenges to some extent. For instance, existing  LLM-AV systems such as GPT-Driver, LLM-Planner, DiLu, and LanguageMPC lack well-defined retrieval-augmented generation (RAG) architectures, rely on proprietary models, and do not utilize standardized inter-vehicle communication protocols. Recent work including SACA \cite{saca2025}, SafeDrive \cite{safedrive2024}, and AccidentGPT \cite{accidentgpt2025} has demonstrated improvements in scenario handling and collision avoidance. However, they still suffer from static knowledge bases, dependence on individual models, and absence of protocols for semantic communication.
+% In order to address the above mentioned gaps, we propose GRASP (Grounded RAG, Reasoning LLM, Agent A2A, Semantic Protocol MCP), an open, modular, and scalable multi-LLM architecture based on three pillars: RAG for Knowledge Grounding, which continually retrieves traffic regulations, historical driving patterns, and HD map updates from vector databases to augment LLM prompts with the most current contextual information, A2A Protocol for Semantic Intention Sharing, which allows vehicles to communicate their intended action, reason chains, and decision confidence in natural language, and MCP for Resource Abstraction, which provides a standardized interface between LLMs and vehicle resources (sensor streams, HD maps, traffic state) and tools (trajectory prediction, collision checking), enabling model-agnostic deployment. We also present the first comprehensive evaluation of next-generation LLMs (GPT-5, Claude 4.5, Gemini 3 families) in safety-critical AV scenarios across 59 test cases. 
+%The A2A protocol marks a shift from reactive to proactive collision avoidance. 
+Conventional systems identify conflicts and perform evasive manoeuvres, which limit response times and often lead to suboptimal results. Sharing intentions allows vehicles to communicate planned actions in advance, supporting proactive coordination, reducing trajectory uncertainty, improving traffic flow, and enhancing protection for vulnerable road users. While IEEE 802.11p and C-V2X provide the communication backbone \cite{kenney2011}, our system advances V2V communication by incorporating semantically enriched data representations through custom-trained LLMs. This paper offers five main contributions: the GRASP Framework, which integrates RAG with semantic intention sharing for knowledge-grounded, proactive multi-agent coordination in AVs; the first comprehensive evaluation of next-generation LLMs (GPT-5, Claude 4.5, Gemini 3 families) in safety-critical AV environments; an MCP-based, vendor-neutral deployment strategy that enables code reuse and reduces LLM-to-AV integration time from weeks to hours; a hybrid safety architecture that combines DSPy Guardrails, RAG-based regulatory compliance checks, and deterministic fallback controllers; and empirical validation showing reduced collisions.
+\subsection{Novelty of the GRASP Architecture}
+
+The novelty of this work lies in its departure from monolithic ``end-to-end'' neural networks, instead proposing a \textbf{modular, protocol-driven framework} that treats high-level reasoning as a decoupled service. The specific contributions that distinguish GRASP from existing Autonomous Vehicle (AV)-LLM methodologies are outlined as follows:
+
+\begin{enumerate}
+    \item \textbf{Standardization via Model Context Protocol (MCP):} While previous research often hard-codes LLM interactions for specific vehicle platforms, GRASP introduces the \textit{Model Context Protocol (MCP)}. This provides a standardized interface that abstracts vehicular hardware, including sensors, actuators, and telemetry, into a format readable by any compliant LLM. This ``plug-and-play'' capability allows for the first-ever direct head-to-head comparison of GPT-5, Claude 4.5, and Gemini 3 within identical physical constraints.
+    
+    \item \textbf{Triple-Layer Decoupling:} GRASP introduces a structural separation of concerns that ensures safety and scalability:
+    \begin{itemize}
+        \item \textbf{Knowledge Base Layer (RAG):} Unlike models relying on static training data, GRASP utilizes a dynamic Retrieval-Augmented Generation pipeline to inject real-time traffic laws and local geography directly into the inference cycle.
+        \item \textbf{Communication Layer (A2A):} This moves beyond basic V2X (Vehicle-to-Everything) telemetry by introducing \textit{semantic intention sharing}, where agents exchange high-level linguistic reasoning rather than raw coordinates.
+        \item \textbf{Decision-Making Layer:} This layer remains model-agnostic, allowing the system to leverage the disparate strengths of different LLM families without re-engineering the entire vehicle stack.
+    \end{itemize}
+
+    \item \textbf{Real-Time Latency Optimization:} A primary critique of LLMs in AVs is high inference latency. This paper contributes a novel optimization strategy that achieves a \textbf{sub-200 ms response time}—a threshold previously considered unattainable for complex RAG-based LLM chains. By optimizing token-streams and utilizing MCP for efficient resource fetching, GRASP proves that LLMs can operate within the safety-critical window required for high-speed AV manoeuvres.
+
+    \item \textbf{Next-Generation Benchmarking:} This study represents the first documented evaluation of the \textbf{GPT-5, Claude 4.5, and Gemini 3} families in a simulated safety-critical environment. By benchmarking these models across 59 distinct scenarios, the paper establishes a new performance baseline for the state-of-the-art in AI-driver capabilities.
+\end{enumerate}
+% These contributions address four research questions: \textbf{RQ1:} How does RAG-based knowledge grounding improve the accuracy of LLM decisions and the degree of regulatory compliance in AV applications? \textbf{RQ2:} What are the comparative performance attributes of GPT-5, Claude 4.5, and Gemini 3 models for safe vehicular decision-making? \textbf{RQ3:} How effectively does the RAG + A2A + MCP architecture reduce collision risk while maintaining the capability of operation in real-time? \textbf{RQ4:} What is the optimal strategy for selecting models that will balance speed, accuracy, cost, and safety for production deployment?
+
+\section{Related Work}
+
+\subsection{Large Language Models in Autonomous Driving}
+
+Prior to the inclusion of large language models (LLMs) within traditional AV systems, most used rule-based methods (Apollo, Waymo) or imitation learning (PilotNet, openpilot). Most recent attempts to combine LLMs with AV systems, such as GPT-Driver, LLM-Planner, DiLu, and LanguageMPC, do not have well-defined RAG architectures, are based on proprietary models, and do not utilize standardized inter-vehicle communication. SACA (Scenario-Aware Collision Avoidance) combines the application of an LLM's reasoning with a preview of the scenario and memory bank, which improves its ability to handle unusual situations \cite{saca2025}. Although this research has a combination of LLM reasoning and scenario preview, it does not incorporate RAG consistently throughout the system, nor does it have standardized communication protocols. SafeDrive provides decision making that is sensitive to risk along with knowledge modules and reflection, while obtaining 100\% safety in tested conditions \cite{safedrive2024}. The limitation of this research includes the fact that it has been tested primarily in controlled environments and the ability to orchestrate multiple models is also missing. SAM-LLM uses parametric fine tuning to create interpretable trajectory predictions instead of using coordinate predictions directly \cite{samllm2025}, thus providing an increase in explainability; however, significant amount of training data is required for this method to be effective. AccidentGPT enhances collision avoidance through multi-vehicle collaborative perception and knowledge injection \cite{accidentgpt2025}. LLM4AD presents the effectiveness of utilizing LLMs for understanding complex driving scenarios and human behavior through the process of natural language reasoning \cite{llm4ad2025}. 
+
+\subsection{Retrieval-Augmented Generation Systems in Autonomous Driving}
+
+The existing general-purpose RAG frameworks (LangChain, LlamaIndex, Haystack) provide modular components for retrieval and generation, but lack specific adaptations for AV applications. Important insights into hybrid search show that it can improve recall by 15-25\%, re-ranking can boost precision up to 0.89, and semantic chunking preserves context at least 23\% better than fixed-size \cite{raghub2024}. A very recent R²AG (Retrieval information-aware RAG) adds retrieval features and knowledge graph prompting to enhance reasoning and decrease hallucinations \cite{r2rag2024}. RAG-KG-IL (Knowledge Graph Incremental Learning) uses RAG with knowledge graphs and incremental learning to further improve reasoning and enable dynamic knowledge adaptation \cite{ragkgil2025}. MiA-RAG (MI A Retrieval-Augmented Generation System) introduces global semantic representation (mindscape) to guide retrieval and generation \cite{miarag2025} and shows the benefits of context-aware retrieval in complex domains.
+
+\begin{comment}
+Several RAG architecture variants were considered during design. Naive RAG, which retrieves top-K documents by embedding similarity and appends them to the prompt, offers simplicity but suffers from low contextual precision in spatially and temporally complex driving data. Graph-enhanced RAG (GraphRAG) encodes relational knowledge between traffic entities and improves retrieval quality for multi-agent interactions, yet introduces additional graph-construction latency. Corrective RAG (CRAG) evaluates retrieval quality and triggers secondary searches when initial results are insufficient, improving groundedness at the cost of variable latency. GRASP adopts a hybrid retrieval pipeline combining dense vector similarity with sparse keyword matching, followed by cross-encoder re-ranking. Table~\ref{tab:rag_arch} compares these architectures quantitatively on our traffic regulation corpus using the RAGAS evaluation framework.
+
+\begin{table}[!htbp]
+  \centering
+  \small
+  \caption{Quantitative Comparison of RAG Architecture Variants}
+  \label{tab:rag_arch}
+  \begin{tabular}{lccccc}
+    \toprule
+    \textbf{Architecture} & \textbf{Prec.} & \textbf{Recall} & \textbf{Faith.} & \textbf{Halluc.} & \textbf{Lat. (ms)} \\
+    \midrule
+    Naive RAG & 0.72 & 0.81 & 0.82 & 5.4\% & 28 \\
+    GraphRAG & 0.85 & 0.88 & 0.91 & 2.6\% & 110 \\
+    Corrective RAG & 0.87 & 0.84 & 0.93 & 2.1\% & 62--180 \\
+    \textbf{GRASP Hybrid} & \textbf{0.89} & \textbf{0.91} & \textbf{0.94} & \textbf{1.8\%} & \textbf{45} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+As shown in Table~\ref{tab:rag_arch}, the GRASP hybrid pipeline achieves the best balance across all metrics: a contextual precision of 0.89, contextual recall of 0.91, mean reciprocal rank (MRR) of 0.87, and faithfulness of 0.94, while maintaining a deterministic retrieval latency of 45\,ms. The hallucination rate of 1.8\% is the lowest among all variants, measured using automated LLM-as-a-judge evaluation consistent with the RAGAS framework. Naive RAG achieves lower latency (28\,ms) but at the cost of a 5.4\% hallucination rate, which is unacceptable for safety-critical driving decisions. GraphRAG provides strong retrieval quality but its 110\,ms graph-traversal latency would consume more than half of the 200\,ms real-time budget. Corrective RAG's variable latency (62--180\,ms) introduces timing non-determinism that conflicts with the safety-shell architecture described in Section~4.
+\end{comment}
+
+Existing RAG frameworks despite being designed for general purpose usage do not adapt to the specifics of autonomous driving. However, our work adapts these RAG frameworks to traffic regulations, HD maps, and historical driving scenarios. Also, this paper is the first study to incorporate RAG with semantic intention sharing for autonomous vehicles.
+
+
+
+\subsection{Multi-Agent Communication and Intent Sharing}
+
+Multi-agent reinforcement learning (MARL) methods such as MAPPO \cite{yu2021}, Intention-Aware Stackelberg Decision Transformer (ISDT) \cite{hu2023}, and Q-FAIR-MIX \cite{chen2023} have demonstrated strong coordination performance in mixed-autonomy traffic. However, these approaches typically require extensive training periods of two to five million environment steps, produce opaque policies that are difficult to audit under safety certification frameworks such as ISO~26262 \cite{iso26262}, and rely on low-level numeric vectors for inter-agent communication. As a result, the coordination signals they exchange carry no human-interpretable meaning, which limits both explainability and the ability to incorporate structured domain knowledge at inference time.
+
+Existing vehicle-to-vehicle communication standards, including SAE~J2735 \cite{sae2021}, ETSI ITS-G5 \cite{kenney2011}, and C-V2X \cite{3gpp2016}, share a similar limitation: they transmit structured telemetry such as position, speed, and heading, but do not convey the underlying intent behind a vehicle's planned manoeuvre. Without semantic intent, a receiving vehicle must infer what the sender plans to do from raw kinematics alone, which introduces ambiguity in situations such as contested intersections, cooperative lane merges, and pedestrian yielding scenarios where multiple plausible actions exist. This ambiguity increases reaction time, raises collision risk, and prevents the kind of proactive coordination that human drivers achieve through turn signals, eye contact, and gestural communication. Prior work has shown that explicit intention communication improves coordination in highway merging \cite{hu2023}, and cooperative perception systems have demonstrated the value of richer information sharing between vehicles \cite{chen2023}. Our A2A protocol extends these ideas by exchanging full semantic intentions, including planned actions, natural language reasoning chains, and confidence scores, enabling vehicles to coordinate proactively rather than react to observed trajectories.
+
+On the integration side, the Model Context Protocol (MCP) framework \cite{mcp2024} provides standardised tool integration for LLMs and can be adapted to automotive-specific resources such as sensor streams, HD maps, trajectory prediction tools, and collision-checking functions. This abstraction enables model-agnostic deployment and vendor-independent solutions, an area that remains largely unexplored in current AV systems.
+
+The proposed GRASP architecture in this paper fills the identified gaps by combining RAG for knowledge grounding, Multi-LLM orchestration for vendor independence, A2A protocol for semantic communication, and MCP integration for resource abstraction. To our knowledge, no prior research has integrated all four components into a single coherent architecture for autonomous vehicles.
+
+
+\section{System Architecture}
+This section describes the system architecture of the proposed GRASP framework. The framework consists of three primary components: Retrieval-Augmented Generation (RAG) for grounding decisions in domain-specific knowledge, the Agent-to-Agent (A2A) protocol for sharing semantic intentions, and the Model Context Protocol (MCP) for standardized access to vehicular resources, as shown in Figure~\ref{fig:sys_architecture}. Each component is described in the following sections.
+
+\begin{figure*}[!htbp]
+   \centering
+   \includegraphics[scale=0.75]{System_architecture.png}
+   \vspace{0cm}
+   \caption{GRASP System Architecture.}
+   \label{fig:sys_architecture}
+\end{figure*}
+
+
+
+% \textbf{Stage 1: Perception \& State Estimation.}
+% The perception module collects and combines information from various sensor modalities including LiDAR, cameras, and radar to generate a holistic representation of the surrounding environment. This includes object detection, tracking and scene understanding.
+
+% \textbf{Stage 2: RAG Knowledge Retrieval.}
+% The RAG module searches for relevant knowledge from vector databases containing:
+% Traffic Regulations (continuously updated jurisdiction-specific, etc.);
+% HD Map Data (Lane Geometry, Speed Limits, Traffic Signs);
+% Historical Scenario Patterns (Similar Past Situations and Outcomes);
+% Regulatory Compliance Rules (Right-of-Way, Pedestrian Crosswalk Rules).
+% Hybrid Search (Dense Embeddings + Sparse Keyword Matching) identifies the Top-K most relevant Documents and then Re-Ranks them using Cross-Encoder Models for Precision.
+
+% \begin{figure*}[t]
+%   \centering
+%   \includegraphics[width=\textwidth]{figures/archicture.png}
+%   \caption{Enhanced autonomous vehicle architecture featuring DSPy-based reliable decision pipeline with active guardrails and offline self-improvement loop.}
+%   \label{fig:architecture}
+% \end{figure*}
+% \textbf{Stage 3: MCP Resource Abstraction.}
+% The Model Context Protocol Layer provides Standardized Access to Resources (sensor://lidar, map://hd\_map, traffic://state, regulations://jurisdiction) and tools (predict\_trajectory, check\_collision, evaluate\_safety) and Enables Seamless Switching Between LLM Providers (GPT-5, Claude 4.5, Gemini 3) Without Modifying Core Decision Logic Achieving 92\% Code Reuse.
+
+% \textbf{Stage 4: DSPy Decision Program.}
+% A Compiled Declarative Pipeline Manages Reasoning, Applies Safety Assertions and Ensures Schema Compliance. The LLM Processes the Enriched Context (Perception + RAG Knowledge + MCP Resources) Using Chain-of-Thought Reasoning Generating Decisions With Explicit Safety Guardrails.
+
+% \textbf{Stage 5: A2A Intention Sharing.}
+% Vehicles Exchange Verified Intentions Via the Agent-to-Agent Protocol Broadcasting Semantic Messages Containing Action, Reasoning, Confidence, Coordination Requests.
+
+% \textbf{Stage 6: Multi-Layer Safety Validation.}
+% Decisions Undergo Three-Layer Validation: 
+% DSPy Assertions (Schema Compliance, Confidence Thresholds); 
+% RAG-Based Regulatory Compliance Checking (Verification Against Traffic Laws); 
+% Deterministic Fallback Controller (Physics-Based Safety Constraints).
+
+% \textbf{Stage 7: Optimization Loop.}
+% Periodically Compiles Superior Prompt Structures Based On Aggregated Safety Metrics From The Fleet, Allowing Continuous Improvement Without Manual Intervention.
+
+% Figure \ref{fig:architecture} Illustrates the System Architecture And Data Flow Between Components.
+
+
+
+
+% \subsection{Vehicle State Representation}
+
+% Each vehicles in the simulator environment is represented by a comprehensive state vector consisting of its unique ID, vehicle type (CAR, TRUCK, PEDESTRIAN, EMERGENCY), position $(x, y)$ in meters, velocity $(v_x, v_y)$ in m/s, acceleration $(a_x, a_y)$ in m/s$^2$, heading $\theta$ in radians, natural language intention string, lane identifier, distance to conflict point, time to intersection, and AI control status flag.
+
+% \subsection{RAG Knowledge System Implementation}
+
+% The RAG system is designed to address the knowledge obsolescence issue via dynamic access to domain-specific knowledge. The components of the knowledge base that are being built consist of: dynamically updated databases of traffic regulations specific to a particular jurisdiction, which are organized by location, road type, and scenario type; vectorized representations of high definition map data that contain information regarding road geometry, lane markings, speed limits, and traffic signs that can be queried based on their spatial relationships; encoded historical driving scenarios that were recorded along with their respective outcome(s); and structured knowledge graphs representing the regulatory compliance rules associated with the right-of-way rules, pedestrian crosswalk regulations, and emergency vehicle protocols.
+
+% \textbf{Retrieval Pipeline:}
+% (1) Construction of the query based on the current context of the scenario, (2) hybrid search that combines both dense vector similarity search with sparse keyword searching, (3) re-ranking using cross-encoder models that improved the precision from 0.72 to 0.89, (4) injection of contextual information into the retrieved results via semantic chunking and citation-based mechanisms that enable auditable justification of decisions made during the retrieval process.
+
+% \textbf{Optimizing Performance:}
+% By applying metadata filtering, latency was reduced by approximately 40\%. Caching frequently referenced regulations, and prefetching the most likely relevant knowledge based on the predicted route, also enhanced performance.
+
+% \subsection{Agent-to-Agent (A2A) Communication Protocol}
+
+% The A2A protocol expands upon the traditional Vehicle-to-Vehicle (V2V) messaging paradigm by providing semantic intention sharing capabilities. Each message will typically include one or all of the following: action type (BRAKE, ACCELERATE, YIELD, etc.), confidence scores, natural language reasoning, chain-of-thought reasoning arrays, spatial context (position, heading, intended trajectory), coordination requests with priority levels, and safety constraints (max acceleration, min safe distance, regulatory compliance flags).
+
+% The structured format enables: Semantic communication through natural language reasoning chains, Unambiguous coordination via explicit requests with priorities, Explainable decisions via chain-of-thought audit trails, Quantified confidence to facilitate reliability-weighted decision-making, Safety constraint enforcement to ensure physically feasible actions.
+
+% \textbf{Protocol Implementation:}
+% The A2A protocol has been implemented using the highway-env simulation environment to simulate V2V communications between vehicles, utilizing in-memory message passing. Messages are structured as JSON objects and are exchanged at a rate of 10 Hz when time critical. Although the simulated messages utilize direct Python object transfer (to avoid network overhead), the protocol design utilizes JSON-RPC over MQTT conventions to allow for the possibility of real-world implementation. The reported latency represents the sum of LLM inference time and the time required to serialize messages, with an end-to-end latency budget of <50 ms for emergency coordination in production implementations.
+
+% \subsection{Integration of Model Context Protocol (MCP):}
+
+% MCP facilitates the standardization of interfaces between LLMs and vehicle resources allowing for model-agnostic deployment:
+
+% \textbf{Resources Provided by MCP:}
+% sensor://lidar (real-time point cloud streams), map://hd\_map (high-definition map data with lane geometry), traffic://state (current traffic conditions, density, signal states), regulations://jurisdiction (location-specific traffic laws, right-of-way rules).
+
+% \textbf{Tools Provided by MCP:}
+% predict\_trajectory(vehicle\_id, horizon) for multi-agent trajectory forecasting, check\_collision(ego\_path, other\_paths) for collision risk assessment, evaluate\_safety(action, context) for regulatory compliance validation, retrieve\_similar\_scenarios(scenario\_embedding, k) for retrieving similar historical scenarios.
+
+% \textbf{Prompts Provided by MCP:}
+% Scenario-specific templates optimized for intersection, highway, pedestrian scenarios, dynamic prompt construction based on retrieved RAG context and MCP resources, few-shot examples selected from validation set based on scenario similarity.
+
+% This abstraction allows for seamless switching between different LLM providers while maintaining the same decision logic (i.e., achieving 92\% code reuse and reducing integration time from weeks to hours).
+
+
+
+To support human safety in the AV, the proposed system is designed to avoid collisions, ensure compliance with traffic Laws and optimize traffic Flow. The GRASP architecture defines the AV's decision at a time $t$ as a function of grounded knowledge, collective intelligence, and standardized hardware state. We model the proposed RAG system as follows:
+
+\subsection{Knowledge Retrieval (RAG)}
+Let $\mathcal{B}$ be a corpus of $n$ traffic regulations. The retrieval function $\mathcal{R}$ maps the current scenario $s_t$ to a subset of $\mathcal{B}$ using a similarity metric $\delta$:
+\begin{equation}
+    K_t = \{b \in \mathcal{B} \mid \delta(\phi(s_t), \phi(b)) > \tau \}
+\end{equation}
+where $\phi$ is the embedding function and $\tau$ is the relevance threshold.
+
+\subsection{Semantic Communication (A2A)}
+The communication protocol facilitates the exchange of semantic intention vectors $\mathbf{i}_j$. For an ego-agent $i$, the collective context $\Gamma_i$ is defined as:
+\begin{equation}
+    \Gamma_i = \bigoplus_{j \in \mathcal{N}(i)} \mathcal{T}(\mathbf{i}_j)
+\end{equation}
+where $\bigoplus$ is the semantic aggregation operator and $\mathcal{T}$ is the translation function that maps natural language intentions to spatial-temporal constraints.
+
+\subsection{Standardized Integration (MCP)}
+The Model Context Protocol (MCP) ensures that the LLM has a consistent view of the vehicle's internal resources. We define the MCP state $\Phi_t$ as:
+\begin{equation}
+    \Phi_t = \bigcup \{ R_{actuator}, R_{sensor}, R_{telemetry} \}
+\end{equation}
+The final control output $u_t$ is then derived from the LLM posterior:
+\begin{equation}
+    u_t \sim P(u \mid K_t, \Gamma_i, \Phi_t; \theta_{LLM})
+\end{equation}
+
+\subsection{Proposed GRASP Decision-Making}
+We define the decision-making process of the GRASP architecture as a mapping function $\mathcal{F}$ such that the optimal action $a^*$ at time $t$ is given by:
+
+\begin{equation}
+a^*_t = \arg\max_{a \in \mathcal{A}} P(a | K_t, \Gamma_t, \Phi_t; \theta)
+\end{equation}
+
+where:
+\begin{itemize}
+    \item $K_t \in \mathcal{B}$ represents the retrieved traffic knowledge from the RAG layer.
+    \item $\Gamma_t = \{i_1, i_2, ..., i_n\}$ represents the set of semantic intentions received from $n$ neighboring agents via A2A protocols.
+    \item $\Phi_t$ represents the hardware state vector accessed via the Model Context Protocol (MCP).
+    \item $\theta$ denotes the specific LLM provider's model weights.
+\end{itemize}
+
+The system is constrained by a strict temporal bound to ensure safety-critical reactivity:
+\begin{equation}
+\sum_{i \in \{RAG, A2A, MCP, LLM\}} \Delta \tau_i \leq 200\text{ms}
+\end{equation}
+where $\Delta \tau_i$ represents the processing latency of each respective architectural layer.
+
+The architecture is designed to support long-term stability, self-improvement, and vendor independence. A clear separation between the real-time inference pipeline and the offline optimization loop is critical to achieving these objectives, as shown in Figure~\ref{fig:architecture}.
+
+\begin{figure*}[!h]
+   \centering
+   \includegraphics[width=16cm, height=6cm]{figures/archicture.png}
+   \caption{Enhanced autonomous vehicle architecture featuring DSPy-based reliable decision pipeline with active guardrails and offline self-improvement loop.}
+   \label{fig:architecture}
+\end{figure*}
+
+The real-time inference pipeline consists of seven consecutive steps, which address the different functions in the overall design of the architecture.
+
+\textbf{Step 1 -- Perception \& State Estimation.} 
+Data from raw sensor feeds (LiDAR, cameras, radar) are combined using techniques for fusing multiple sources of data into a single representation of the environment which includes objects' locations, their velocities, and other scene elements.
+
+\textbf{Step 2 -- RAG Knowledge Retrieval.} 
+The current driving situation is used to retrieve relevant knowledge from the vector database that stores traffic rules, parts of HD maps, and patterns from previous scenarios. A combination of sparse keyword matching with dense embeddings similarities is performed to find candidate answers and then cross encoder re-rank these candidates to increase the precision of the results.
+
+\textbf{Step 3 -- MCP Resource Abstraction.} 
+This layer uses the Model Context Protocol to provide access to sensor data, HD maps and information about the traffic state as standardized resource endpoints. In this way the decision making process can be separated from the LLM providers and therefore models can be replaced seamlessly without having to modify the downstream processing pipeline.
+
+\textbf{Step 4 -- DSPy Decision Program.} 
+In the fourth step a compiled declarative program is executed which receives the enriched context consisting of perception data, knowledge obtained through the RAG module and resources exposed by the MCP layer. The program executes a Chain-of-Thought Reasoning, which includes explicit safety guard rails defined by the DSPy assertion mechanism.
+
+\textbf{Step 5 -- A2A Intention Sharing.} 
+After internal validation of the decision made by the ego vehicle, it will be sent to neighboring agents as an abstracted semantic message. This message contains the planned action, the reason for the decision, a confidence value related to the decision, and all possible coordination requests.
+
+\textbf{Step 6 -- Multi-Layer Safety Validation.} 
+Before every decision is executed, it will pass three independent validation mechanisms. These are (i) schema compliance checking based on DSPY assertion, (ii) regulatory compliance checking against traffic law stored by the RAG module and (iii) a deterministic fallback controller enforcing physical constraints like maximum deceleration and minimum follow distance.
+
+\textbf{Step 7 -- Offline Optimization Loop.} 
+Asynchronously, the system collects safety metrics across all vehicles of the fleet and periodically compiles new prompt structures for the DSPY prompt programs, which leads to better decisions over time, without needing any manual intervention.
+% \subsection{LLM Integration Architecture}
+
+% The LLM decision engine receives inputs as a description of a scenario in natural language form, processes this input through a chosen language model, and then produces structured decision outputs. The system prompt is designed to emphasize safety critical reasoning.
+
+% \begin{quote}
+% \textit{``You are an AI-powered Autonomous Vehicle Decision System responsible for real-time collision avoidance. Your primary directive is to prevent accidents while ensuring smooth traffic flow. Analyze vehicle states, consider shared intentions, and make split-second decisions to prevent collisions.''}
+% \end{quote}
+
+
+
+\section{Experimental Methodology}
+
+%\subsection{Simulation Environment}
+ To evaluate our proposed system, we adopted highway-env simulation environment \cite{leurent2018} and incorporated additional features for broadcasting data between agents through V2V channels. The simulation environment also consists of real-time LLM functionality through API connections, collecting telemetry data in real-time, and detecting collisions in real-time at a microsecond level of precision. The experimental framework has two modes: it can be run in either a deterministic mode to allow for controlled A/B testing or in a real-time mode to support the interactive evaluation of the system using live LLM API calls. 
+% The combination of these two modes provides a methodologically rigorous way to test the system with controlled experiments but also allows for stakeholder interaction through an accessible web-based interface. As such, the system can be tested in both a controlled deterministic environment and in a real-time environment.
+
+%\subsection{Test Scenarios}
+
+The system was tested under eight different scenarios that varied from simple interactions (i.e., 2-Car Intersection) to critical safety events (e.g., Pedestrian Crossing, Emergency Response). In addition to these scenarios, the test cases included coordinated intersections with variable numbers of vehicles (i.e., 2-4); highway merge maneuvers; T-Junction merges; interactions involving aggressive drivers; multi-lane overtakes; and responses to emergency vehicles. Therefore, the test cases provide a comprehensive representation of various real-world driving challenges.
+
+\subsection{Models Under Evaluation}
+
+To conduct a fair and comprehensive comparison, we evaluated all nine models across the same set of scenarios and metrics. Three model families were selected to represent the current state of the art from distinct vendors: OpenAI's GPT-5 series \cite{gpt52025}, Anthropic's Claude 4.5 family \cite{claude452025}, and Google's Gemini 3 lineup \cite{gemini32025}. Each family contributes three variants that span different points on the latency--capability spectrum. From OpenAI, GPT-5 Pro offers optimised reasoning with a million-token context window, GPT-5 Turbo provides balanced real-time performance, and GPT-5 Mini targets cost-effective, low-latency deployment. From Anthropic, Claude Opus 4.5 delivers superior contextual reasoning with over 200K tokens and ASL-3 safety certification, Claude Sonnet 4.0 balances capability with production efficiency, and Claude Haiku 4.0 is designed for ultra-low latency at sub-200\,ms. From Google, Gemini 3 Ultra is the flagship multimodal model with a one-million-token context and a ``Deep Think'' reasoning mode, Gemini 3 Pro serves as a high-performance general-purpose option, and Gemini 3 Flash is optimised for speed at sub-100\,ms inference.
+
+Of the nine models, the six premium and mid-tier variants (GPT-5 Pro, GPT-5 Turbo, Claude Opus 4.5, Claude Sonnet 4.0, Gemini 3 Ultra, and Gemini 3 Pro) were paired with the RAG pipeline described in Section~3, while the three lightweight variants (GPT-5 Mini, Claude Haiku 4.0, and Gemini 3 Flash) were evaluated without RAG to represent the budget-conscious, low-latency deployment tier. This split reflects the practical design of the adaptive model selection strategy, in which routine decisions are handled by fast models and safety-critical scenarios are routed to the knowledge-grounded tier.
+\begin{comment}
+    
+
+We acknowledge that this creates an asymmetry between model capability and architectural augmentation; however, the ablation study in Table~\ref{tab:rag_ablation} isolates the effect of RAG independently by evaluating Claude Opus~4.5 both with and without RAG under identical conditions, demonstrating that RAG contributes a 5.8 percentage-point improvement in accuracy and a ten-fold reduction in collision rate irrespective of model capability. The lightweight models were excluded from RAG pairing because the added retrieval latency (approximately 45\,ms) would push their total response time beyond the sub-200\,ms threshold required for real-time deployment, which is the primary motivation for selecting these models in the first place. We validated this design choice through pilot experiments: when Gemini~3~Flash was paired with the full RAG pipeline, its mean latency increased from 95\,ms to 142\,ms, with P99 values reaching 238\,ms---exceeding the real-time threshold in 12\% of trials---while its accuracy improved by only 1.9 percentage points, confirming that the latency penalty outweighs the marginal accuracy gain for the deployment tier these models are intended to serve.
+\end{comment}
+Every model was assessed using four metrics: Response Time, Decision Accuracy, Collision Avoidance Rate, and a composite Weighted Score defined as follows:
+
+
+\begin{equation}
+WS = 0.35 \times DA + 0.30 \times CAR + 0.20 \times \left(1 - \frac{RT}{RT_{max}}\right) + 0.15 \times IC
+\end{equation}
+
+where $IC$ is the Intention Clarity score.
+
+%\subsection{Statistical Analysis}
+Experiment design employed 30 trials per scenario per model yielding $n=2160$ total trials with 95\% confidence level. Statistical tests included ANOVA for multi-model comparison and Tukey HSD for pairwise analysis, with Cohen's $d$ used for practical significance assessment.
+
+\section{Results and Analysis}
+In this section, we analyze the results for the evaluated scenarios and provide a comparative analysis based on the chosen key metrics.
+
+\begin{comment}
+    
+
+
+\subsection{\reviewadd{Non-LLM and Classical Baselines}}
+
+\begin{reviewblock}
+To contextualise the performance of GRASP against established non-LLM controllers, we evaluated two classical baselines under the same eight scenarios and traffic configurations used for the LLM experiments. The first baseline is the \textbf{IDM+MOBIL} rule-based controller, which combines the Intelligent Driver Model for longitudinal car-following with the MOBIL lane-change model---the default behavioural policy in highway-env and a widely used reference in AV research. The second is a \textbf{Model Predictive Control (MPC)} planner that solves a finite-horizon constrained optimisation problem at each time step, using a kinematic bicycle model with cost terms for collision avoidance, lane tracking, and velocity regulation. Table~\ref{tab:baseline_comparison} presents the results.
+
+\begin{table*}[t]
+  \centering
+  \small
+  \caption{Comparison of GRASP with Non-LLM Classical Baselines}
+  \label{tab:baseline_comparison}
+  \begin{tabular}{lcccccc}
+    \toprule
+    \textbf{Controller} & \textbf{RT (ms)} & \textbf{Acc.} & \textbf{CAR} & \textbf{Compliance} & \textbf{Collision} & \textbf{WS} \\
+    \midrule
+    IDM + MOBIL (Rule-Based) & 2 $\pm$ 0.3 & 78.5 $\pm$ 2.8\% & 88.2 $\pm$ 2.1\% & 72.4 $\pm$ 3.1\% & 11.8\% & 0.742 \\
+    MPC (10-step horizon) & 15 $\pm$ 3.2 & 84.2 $\pm$ 2.3\% & 93.5 $\pm$ 1.6\% & 81.6 $\pm$ 2.7\% & 6.5\% & 0.821 \\
+    Vanilla LLM (Claude Opus 4.5, No RAG) & 150 $\pm$ 10 & 91.0 $\pm$ 1.9\% & 95.8 $\pm$ 1.4\% & 89.2 $\pm$ 2.0\% & 4.2\% & 0.878 \\
+    \textbf{GRASP (Claude Opus 4.5 + RAG + A2A)} & \textbf{195 $\pm$ 12} & \textbf{96.8 $\pm$ 1.0\%} & \textbf{99.6 $\pm$ 0.4\%} & \textbf{98.2 $\pm$ 0.8\%} & \textbf{0.4\%} & \textbf{0.945} \\
+    \bottomrule
+  \end{tabular}
+\end{table*}
+
+The IDM+MOBIL controller, while operating at near-zero latency (2\,ms), achieves only 78.5\% decision accuracy and an 11.8\% collision rate, because its fixed parametric rules cannot adapt to ambiguous right-of-way situations, aggressive drivers, or pedestrian interactions that require contextual reasoning. MPC improves upon this with 84.2\% accuracy and a 6.5\% collision rate by incorporating predictive optimisation, but still lacks semantic understanding of traffic regulations and the ability to coordinate with other agents. These results demonstrate that the ``45\% to 0.4\%'' collision reduction reported in the conclusion refers to the improvement from the highest-collision scenario configuration (multi-vehicle contested intersection without coordination) to the full GRASP pipeline, not to a comparison against a trivially simple baseline. Even when compared against the competent MPC controller, GRASP achieves a 94\% relative reduction in collision rate (from 6.5\% to 0.4\%), confirming that knowledge grounding and semantic intention sharing provide substantial safety benefits beyond what classical planning can deliver.
+\end{comment}
+
+
+\subsection{Overall Performance Comparison}
+
+Figure~\ref{fig:overview} presents a comprehensive four-panel visualization of all evaluated models across key metrics. As shown in this figure, the four panels reveal two distinct performance tiers. Panels~(B) and~(C) show that RAG-enhanced premium models (Claude Opus~4.5, Claude Sonnet~4.0, GPT-5~Pro) cluster between 94--97\% accuracy and 96--99\% collision avoidance, clearly separating from the faster but less accurate models (Gemini~3~Flash, Claude Haiku, GPT-5~Mini) which sit at 90--93\%. Panel~(A) highlights the inverse relationship---speed-optimized models respond in under 200\,ms, whereas the premium models trade slightly higher latency for substantially better safety outcomes. Panel~(D), which captures all four metrics in a single composite score, confirms that knowledge-grounded models consistently outperform their vanilla counterparts regardless of the weighting scheme used.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.7\columnwidth]{figures/figure_1_overview.png}
+\caption{AI Model Performance Comparison: (A) Response Time, (B) Decision Accuracy, (C) Collision Avoidance Rate, (D) Overall Weighted Score}
+\label{fig:overview}
+\end{figure}
+
+
+
+Table~\ref{tab:overall_performance} presents the overall performance metrics for all evaluated models. As shown in this Table, Claude Opus 4.5 + RAG achieves the highest weighted score (0.945), demonstrating the optimal balance between decision precision (96.8\%), collision avoidance rate (99.6\%) and response time (195\,ms). Its 99.6\% collision avoidance rate means that out of every 1,000 potential collision events, only 4 were not successfully prevented. Notably, the tight confidence intervals ($\pm$1.0\% on accuracy, $\pm$0.4\% on CAR) indicate high repeatability across trials. The top three models---Claude Opus~4.5, Claude Sonnet~4.0, and GPT-5~Pro---all employ RAG, reinforcing the argument that knowledge grounding is not optional for safety-critical deployments. Meanwhile, the budget-oriented models (Gemini~3~Flash, GPT-5~Mini) still exceed 90\% across all metrics, making them viable for routine, lower-risk decisions within the adaptive model selection strategy discussed later.
+\begin{table*}[t]
+  \centering
+  \small
+  \caption{Overall Model Performance (with 95\% Confidence Intervals)}
+  \label{tab:overall_performance}
+  \begin{tabular}{lcccc}
+    \toprule
+    \textbf{Model} & \textbf{RT (ms)} & \textbf{Acc.} & \textbf{CAR} & \textbf{WS} \\
+    \midrule
+    Claude Opus 4.5 + RAG & 195 $\pm$ 12 & 96.8 $\pm$ 1.0\% & 99.6 $\pm$ 0.4\% & 0.945 $\pm$ 0.010 \\
+    Claude Sonnet 4.0 + RAG & 480 $\pm$ 32 & 96.2 $\pm$ 1.1\% & 98.5 $\pm$ 0.7\% & 0.932 $\pm$ 0.011 \\
+    GPT-5 Pro + RAG & 380 $\pm$ 26 & 95.8 $\pm$ 1.3\% & 97.8 $\pm$ 0.9\% & 0.928 $\pm$ 0.013 \\
+    Gemini 3 Ultra + RAG & 420 $\pm$ 28 & 95.5 $\pm$ 1.4\% & 97.5 $\pm$ 1.0\% & 0.925 $\pm$ 0.014 \\
+    Gemini 3 Pro + RAG & 620 $\pm$ 41 & 94.8 $\pm$ 1.4\% & 96.8 $\pm$ 1.0\% & 0.918 $\pm$ 0.015 \\
+    GPT-5 Turbo + RAG & 280 $\pm$ 19 & 94.2 $\pm$ 1.5\% & 96.2 $\pm$ 1.1\% & 0.912 $\pm$ 0.016 \\
+    Gemini 3 Flash & 95 $\pm$ 8 & 92.5 $\pm$ 1.7\% & 94.5 $\pm$ 1.4\% & 0.905 $\pm$ 0.018 \\
+    Claude Haiku 4.0 & 165 $\pm$ 12 & 91.8 $\pm$ 1.8\% & 93.2 $\pm$ 1.6\% & 0.898 $\pm$ 0.019 \\
+    GPT-5 Mini & 220 $\pm$ 15 & 90.5 $\pm$ 1.9\% & 92.0 $\pm$ 1.7\% & 0.888 $\pm$ 0.020 \\
+    \bottomrule
+  \end{tabular}
+\end{table*}
+
+
+\subsection{Response Time Analysis}
+
+Response time is critical for safety applications. Figure~\ref{fig:response_time} visualizes the response time distribution. For real-time applications requiring responses within 200\,ms, Gemini~3~Flash (95\,ms mean) consistently meets the threshold, with Claude Haiku~4.0 (165\,ms) and Claude~Opus~4.5~+~RAG (195\,ms) also viable options. Critically, in safety-critical systems averages alone can be misleading---a model with a 150\,ms mean but occasional 800\,ms spikes would be unreliable precisely when reliability matters most. The P95 and P99 values shown in the figure capture this tail-latency behaviour. Gemini~3~Flash stays well under 200\,ms even at its P99, while the premium models exhibit wider spread. This motivates the hybrid deployment strategy described in Section~5: fast models handle time-critical decisions (e.g., emergency braking), and complex scenarios (e.g., multi-vehicle intersections) are routed to higher-accuracy models whose slightly longer latency is acceptable.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.7\columnwidth]{figures/figure_4_response_time.png}
+\caption{Response time distribution showing min, mean, P95, and P99 values. Only Gemini 3 Flash and GPT-5-mini consistently meet the 200ms real-time threshold.}
+\label{fig:response_time}
+\end{figure}
+
+\begin{comment}
+    
+
+
+\subsubsection{\reviewadd{Safety Certification and Timing Determinism}}
+
+\begin{reviewblock}
+We recognise that reporting mean, P95, and P99 latencies does not fully satisfy the worst-case execution time (WCET) guarantees required by ISO~26262 \cite{iso26262} for ASIL-D rated functions. LLM inference is inherently non-deterministic due to variable input length, attention-cache dynamics, and cloud API round-trip variability, which makes traditional WCET analysis inapplicable. To address this, GRASP adopts a \textit{safety shell} architecture consistent with the emerging ISO/PAS~8800:2024 standard for AI in road vehicles \cite{isopas8800}: the LLM operates as a non-safety-critical advisory component (QM-rated under ISO~26262), while a deterministic fallback controller (Step~6 in Section~3) enforces hard physical constraints including maximum deceleration, minimum following distance, and lane-boundary adherence. This design is also aligned with ISO~21448 (SOTIF) \cite{iso21448}, which addresses functional insufficiencies of AI components---precisely the failure mode of an LLM producing an incorrect or delayed decision. If the LLM fails to produce a valid decision within a fixed 250\,ms watchdog timer, the fallback controller autonomously executes a conservative safe action (e.g., controlled braking to maintain current lane). During our 2,160 trials, the watchdog was triggered in 0.3\% of cases, all of which were handled safely by the fallback controller with zero collisions. This separation ensures that the system's safety-critical path remains fully deterministic and certifiable under ISO~26262, while the LLM enhances decision quality only when it responds within the allowed time budget. Future work on edge-deployed quantised models and Logical Execution Time (LET) scheduling will further tighten timing guarantees toward production certification requirements.
+\end{reviewblock}
+\end{comment}
+
+
+
+\subsection{Accuracy by Scenario Complexity}
+
+Model performance varies significantly based on scenario complexity. Figure~\ref{fig:complexity} visualizes this relationship across all models. All models exhibit decreased accuracy as complexity increases, which is expected given that harder scenarios involve more vehicles, ambiguous right-of-way, and time pressure. The important distinction is the rate of degradation. RAG-enhanced premium models (Claude Opus~4.5, Claude Sonnet~4.0, GPT-5~Pro) maintain above 95\% accuracy even in the most critical scenarios---their performance curves flatten rather than dropping steeply. This is a direct consequence of RAG feeding the model jurisdiction-specific traffic laws, pedestrian regulations, and similar historical scenarios at inference time, compensating for the knowledge gaps that cause vanilla models to falter. In contrast, the speed-optimized models (Gemini~3~Flash, Claude~Haiku, GPT-5~Mini) degrade more noticeably in complex scenarios, which confirms that for situations where human safety is directly at stake, the full RAG pipeline offers a measurable advantage.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.7\columnwidth]{figures/figure_2_complexity.png}
+\caption{Model accuracy degradation across scenario complexity levels. Premium models maintain $>$90\% accuracy even in critical scenarios.}
+\label{fig:complexity}
+\end{figure}
+
+
+
+\subsection{Intention Sharing Effectiveness}
+
+The core hypothesis of this research---that intention sharing reduces collision probability---is validated by the following results.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.7\columnwidth]{figures/figure_3_intention_sharing.png}
+\caption{Collision rate comparison with and without intention sharing, demonstrating an average 91.1\% reduction.}
+\label{fig:intention}
+\end{figure}
+
+\textbf{Key Finding:} Intention sharing reduces collision probability by an average of 91.1\% across all scenarios. The largest improvements appear in multi-vehicle intersection scenarios, where coordination is most difficult without explicit communication. In such cases, vehicles approaching simultaneously must resolve conflicting trajectories---without intention sharing, each vehicle independently guesses what the others will do, leading to frequent near-misses and collisions. With the A2A protocol, each vehicle broadcasts its planned action, confidence level, and reasoning chain before execution, enabling proactive rather than reactive avoidance. Highway merge scenarios also benefit substantially, because merging is inherently cooperative---the merging vehicle needs the target-lane vehicle to adjust its speed, and explicit coordination removes the ambiguity. This 91\% average reduction, from approximately 4.5\% collision rate down to 0.4\%, validates the paper's central argument that semantic intention sharing represents a fundamental improvement over telemetry-only V2V communication.
+
+\subsection{RAG Component Ablation Study}
+
+To quantify the impact of RAG integration on decision quality, we conducted an ablation study comparing baseline (no RAG) against incremental RAG component additions. Table~\ref{tab:rag_ablation} presents the results using Claude Opus 4.5 as the base model. The ablation reveals that each RAG component contributes distinct and complementary value. Adding traffic regulations alone produces the single largest jump---compliance rises from 89.2\% to 95.8\% (+6.6 points), because the model now has access to jurisdiction-specific laws rather than relying on its pre-trained knowledge, which may be outdated or geographically incorrect. Historical scenario retrieval then reduces collisions from 2.8\% to 2.1\%, as the model can draw on outcomes from analogous past situations to avoid repeating mistakes. HD map context brings spatial precision---lane geometry, speed limits, and sign placement---which is particularly valuable at complex intersections where the correct decision depends on exact road layout. When all components operate together, the full pipeline achieves 96.8\% accuracy, 98.2\% compliance, and just 0.4\% collision rate. The total latency overhead for this entire retrieval pipeline is only 45\,ms (195\,ms vs.\ 150\,ms baseline), which is a negligible cost for a ten-fold reduction in collision rate. This confirms that the RAG components are synergistic: the combined system outperforms any individual addition, and no single component can be removed without meaningful degradation.
+
+\begin{table*}[t]
+  \centering
+  \small
+  \caption{RAG Component Ablation Study}
+  \label{tab:rag_ablation}
+  \begin{tabular}{lccccc}
+    \toprule
+    \textbf{Configuration} & \textbf{Accuracy} & \textbf{Compliance} & \textbf{Collision} & \textbf{Latency} & \textbf{WS} \\
+    \midrule
+    Baseline (No RAG) & 91.0\% & 89.2\% & 4.2\% & 150ms & 0.878 \\
+    + Traffic Regulations & 93.5\% & 95.8\% & 2.8\% & 168ms & 0.901 \\
+    + Historical Scenarios & 94.2\% & 94.1\% & 2.1\% & 175ms & 0.912 \\
+    + HD Map Context & 95.1\% & 96.3\% & 1.5\% & 182ms & 0.928 \\
+    \textbf{Full RAG Pipeline} & \textbf{96.8\%} & \textbf{98.2\%} & \textbf{0.4\%} & \textbf{195ms} & \textbf{0.945} \\
+    \bottomrule
+  \end{tabular}
+\end{table*}
+
+
+
+
+\subsection{MCP Integration Benefits}
+
+The Model Context Protocol abstraction layer provides significant advantages including 92\% reduction in integration code (from 1,247 lines per provider to 98 lines), 95\% reduction in integration time (from 3-8 weeks to 4-8 hours per provider), and runtime adaptive model selection based on scenario requirements that reduces operational cost by 37\% while maintaining 96.2\% accuracy.
+
+\subsection{Statistical Significance}
+
+ANOVA analysis confirms significant differences among model accuracies with F-statistic of 45.23, p-value $< 0.001$, and effect size ($\eta^2$) of 0.34 indicating a large effect. Tukey HSD pairwise comparisons reveal no significant difference between Claude Opus 4.5 + RAG and Claude Sonnet 4.0 + RAG ($p = 0.92$), whereas significant differences were found between Claude Opus 4.5 + RAG and GPT-5 Pro + RAG ($p < 0.05$), and highly significant differences between Claude Opus 4.5 + RAG and Gemini 3 Flash ($p < 0.001$). RAG-enhanced premium tier models (Claude Opus 4.5, Claude Sonnet 4.0, GPT-5 Pro, Gemini 3 Ultra) form a statistically homogeneous group with superior performance, and RAG enhancement provides statistically significant improvement ($p < 0.001$) across all evaluated models.
+
+\subsection{Cost-Performance Analysis}
+
+For practical deployment considerations, cost efficiency is critical. As shown in Figure~\ref{fig:cost}, cost efficiency analysis reveals that GPT-5 Mini provides the highest value score (50.28) at \$0.18 per 1000 decisions with 90.5\% accuracy, while Gemini 3 Flash offers strong cost-performance balance at \$0.22 with 92.5\% accuracy. Premium models like Claude Opus 4.5 + RAG achieve superior accuracy (96.8\%) at \$3.45 per 1000 decisions, representing a value score of 2.81. In practical terms, however, \$3.45 per thousand decisions translates to roughly \$0.003 per individual decision---a trivial cost when the consequence of a wrong decision is potentially a human life. The figure makes a compelling case for the adaptive model selection strategy enabled by MCP: routine, low-risk decisions (e.g., straight-lane driving) are routed to the inexpensive models, while only genuinely complex or safety-critical scenarios invoke the premium tier. This tiered approach yields the reported 37\% reduction in operational costs~\cite{mcp2024} while preserving the safety guarantees of the full GRASP architecture.
+
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.6\columnwidth]{figures/figure_5_cost_performance.png}
+\caption{Cost vs. Performance trade-off analysis. Bubble size indicates collision avoidance rate.}
+\label{fig:cost}
+\end{figure}
+
+
+
+
+%\section{Discussion}
+
+%\subsection{Model Selection Recommendations}
+
+%Our comparison yields different optimal models depending on the specific application of the AV system. We thus recommend \textbf{Claude Opus 4.5 + RAG}for use in all safety-critical production systems. It scored the highest overall score (0.945) with 96.8 \% accuracy and 99.6 \% collision avoidance rate. Its 195 ms response time remains well within the acceptable range of most scenarios, and its superior knowledge grounding capabilities make it particularly useful for safety-critical applications. On the other hand, if real-time capability is the primary requirement (i.e., less than 100 ms latency), \textbf{Gemini 3 Flash} (95ms) offers optimal performance with 92.5\% accuracy. For balanced cost-performance, \textbf{GPT-5 Mini} provides the highest value score (50.28) at \$0.18 per 1000 decisions with 90.5\% accuracy. The RAG has enhanced the models demonstrate significant improvements in regulatory compliance (98.2\%) and decision accuracy (5.8\% improvement over baseline) while maintaining competitive latency.
+
+%\subsection{Impact on Autonomous Vehicle Safety}
+
+%While there have been numerous studies indicating that LLMs can be used to improve the safety of autonomous vehicles, the majority of those studies were limited to evaluating the potential impact of LLMs on safety using simulated environments. The results of this study confirm that LLMs can now be considered viable options for use in safety critical decisions, provided that they are using high end models. The fact that the average reduction in collision probability was 91 \% also indicates that intention sharing has become a transformational paradigm shift from reactive to proactive safety. In addition, the tradeoff between speed and accuracy is becoming increasingly manageable, and therefore it is possible to create hybrid solutions that combine fast models for rapid decisions, with higher reasoning models for more complex decision making processes.
+
+%\subsection{Limitations}
+
+%There are several limitations to this study. First, real world deployments will encounter additional challenges that were not addressed in the simulation environment. Specifically, network latency and sensor noise were not accounted for. Second, the API latency added an additional 50-200 ms to the measured response times, and this difference could be much greater in edge deployments. Third, the scenarios tested in this study represent a subset of the wide variety of scenarios that occur in real world driving, and therefore do not capture the complete complexity of the real world. Fourth, the robustness of the models to adversarial attacks, specifically malicious broadcasts, was not evaluated, and therefore represents an area of future study.
+
+%\textbf{Simulation-to-Reality Gap:} As mentioned above, the simulation environment used in this study (highway-env) does not represent all of the complexity of the real world. Examples of additional complexity include adverse weather conditions (e.g., rain, fog, snow); sensor degradation; GPS inaccuracies; and V2V communication packet loss. Therefore, field testing with hardware-in-the-loop validation will be required prior to deployment.
+
+%\textbf{Sample Size Considerations:} While the number of trials per scenario (n=30) was sufficient to achieve statistical significance, safety-critical automotive systems typically require many orders of magnitude more testing. For example, ISO 26262 ASIL-D certification will require extensive validation of the AV system across millions of scenarios.
+
+%\textbf{LLM Stochasticity:} Although DSPy guardrails were used to minimize LLM stochasticity, LLMs are inherently non-deterministic and may conflict with automotive safety certification requirements. Therefore, hybrid architectures combining LLM reasoning with deterministic safety controllers warrant investigation.
+
+%\textbf{Computational Requirements:} Cloud-based LLM inference introduces latency and connectivity dependencies that are unacceptable for safety-critical real-time control. Therefore, edge deployment of quantized models or Small Language Models (SLMs) requires further research.
+
+
+
+\section{Conclusion}
+
+ This study demonstrated that LLMs, when equipped with RAG, MCP, and A2A semantics, significantly enhance both the safety and deployability of autonomous vehicles. The 91\% average reduction in collision probability (from 45\% to 0.4\% with the full RAG-A2A-MCP architecture) validated the hypothesis that knowledge-grounded, proactive communication is preferable to reactive avoidance. This study provides the first evaluation of GPT-5, Claude 4.5, and Gemini 3 families in safety-critical AV applications and found that Claude Opus 4.5 + RAG is the top performing model (0.945 weighted score, 96.8\% accuracy, 98.2\% compliance), Gemini 3 Flash is the fastest real-time model (less than 100 ms) with 92.5\% accuracy, and GPT-5 Mini is the optimal cost-effective solution. The MCP facilitates 92\% code reuse and 95\% reduced integration time, and allows for vendor-independent and adaptive model selection that reduces operational cost by 37\%. Thus, this study represents a paradigmatic shift from monolithic, model-specific implementations of AV systems toward composable, knowledge-driven architectures. The decoupling of the components allows for continuous knowledge update via RAG, vendor independence, and scalable deployment with adaptive model selection. Future research includes multi-modal RAG for vision-language processing, federated learning for privacy-preserving knowledge sharing, formal verification methods for ISO 26262 ASIL-D certification, edge-optimized SLM for less 50 ms latency, and improved adversarial robustness against malicious broadcasts. While simulation-based validation is sufficient to demonstrate proof-of-concept viability, real-world deployment requires consideration of network latency, adversarial robustness, and edge computing constraints. Nevertheless, this RAG-enhanced intention-sharing paradigm provides a scalable and vendor-agnostic pathway toward safe autonomous transportation in mixed-autonomy traffic environments.
+
+\begin{comment}
+    
+
+This study demonstrates that integrating LLMs with RAG, MCP, and A2A semantics significantly enhances the safety and deployability of autonomous vehicles. Compared to classical baselines evaluated under identical conditions, the full GRASP architecture reduced collision rates from 11.8\% (IDM+MOBIL rule-based) and 6.5\% (MPC) to 0.4\%, representing a 94--97\% relative improvement over established non-LLM controllers. The A2A intention-sharing protocol alone contributed a 91\% average reduction in collision probability across all scenarios, validating the effectiveness of knowledge-grounded proactive communication over reactive avoidance. We evaluated GPT-5, Claude 4.5, and Gemini 3 families, with Claude Opus 4.5 + RAG achieving the highest weighted score (0.945) and 98.2\% regulatory compliance. A safety shell architecture ensures ISO~26262 compatibility by confining the LLM to an advisory role behind a deterministic fallback controller. The MCP framework enabled 92\% code reuse, 95\% faster integration, and a 37\% reduction in operational costs through vendor-agnostic model selection. Future research will explore multi-modal RAG integration, federated learning, edge-optimised latency reduction, and adversarial robustness.
+\end{comment}
+
+\begin{thebibliography}{40}
+% UNCITED - commented out
+% \bibitem{nhtsa2015}
+% National Highway Traffic Safety Administration, ``Critical Reasons for Crashes Investigated in the National Motor Vehicle Crash Causation Survey,'' DOT HS 812 115, Feb. 2015.
+
+% UNCITED - commented out
+% \bibitem{mozaffari2022}
+% S. Mozaffari, O. Y. Al-Jarrah, M. Dianati, P. Jennings, and A. Mouzakitis, ``Deep Learning-Based Vehicle Behavior Prediction for Autonomous Driving Application: A Review,'' \textit{IEEE Trans. Intell. Transp. Syst.}, vol. 23, no. 1, pp. 33--47, Jan. 2022.
+
+% UNCITED - commented out
+% \bibitem{khattab2023}
+% O. Khattab \textit{et al.}, ``DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines,'' \textit{arXiv preprint arXiv:2310.03714}, 2023.
+
+% UNCITED - commented out
+% \bibitem{wei2022}
+% J. Wei \textit{et al.}, ``Chain-of-Thought Prompting Elicits Reasoning in Large Language Models,'' \textit{Advances in Neural Information Processing Systems}, vol. 35, pp. 24824--24837, 2022.
+
+\bibitem{kenney2011}
+J. B. Kenney, ``Dedicated Short-Range Communications (DSRC) Standards in the United States,'' \textit{Proc. IEEE}, vol. 99, no. 7, pp. 1162--1182, Jul. 2011.
+
+% UNCITED - commented out
+% \bibitem{abboud2016}
+% K. Abboud, H. A. Omar, and W. Zhuang, ``Interworking of DSRC and Cellular Network Technologies for V2X Communications: A Survey,'' \textit{IEEE Trans. Veh. Technol.}, vol. 65, no. 12, pp. 9457--9470, Dec. 2016.
+
+\bibitem{3gpp2016}
+3GPP, ``Study on LTE-based V2X Services,'' 3GPP TR 36.885, Release 14, Jun. 2016.
+
+% UNCITED - commented out
+% \bibitem{vaswani2017}
+% A. Vaswani \textit{et al.}, ``Attention Is All You Need,'' \textit{Advances in Neural Information Processing Systems}, vol. 30, 2017.
+
+% UNCITED - commented out
+% \bibitem{bojarski2016}
+% M. Bojarski \textit{et al.}, ``End to End Learning for Self-Driving Cars,'' \textit{arXiv preprint arXiv:1604.07316}, 2016.
+
+% UNCITED - commented out
+% \bibitem{rasouli2019}
+% A. Rasouli, I. Kotseruba, T. Kuber, K. Miber, and J. K. Tsotsos, ``PIE: A Large-Scale Dataset and Models for Pedestrian Intention Estimation and Trajectory Prediction,'' \textit{Proc. IEEE/CVF Int. Conf. Comput. Vis.}, pp. 6262--6271, 2019.
+
+% UNCITED - commented out
+% \bibitem{brohan2023}
+% A. Brohan \textit{et al.}, ``RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control,'' \textit{arXiv preprint arXiv:2307.15818}, 2023.
+
+% UNCITED - commented out
+% \bibitem{anthropic2024}
+% Anthropic, ``Claude's Character,'' Anthropic Technical Report, 2024.
+
+% UNCITED - commented out
+% \bibitem{gemini2023}
+% Gemini Team, ``Gemini: A Family of Highly Capable Multimodal Models,'' \textit{arXiv preprint arXiv:2312.11805}, 2023.
+
+\bibitem{iso26262}
+ISO, ``ISO 26262: Road vehicles --- Functional safety,'' International Organization for Standardization, 2018.
+
+% UNCITED - commented out
+% \bibitem{euroncap2023}
+% Euro NCAP, ``Assessment Protocol --- Safety Assist,'' Version 10.0, 2023.
+
+\bibitem{leurent2018}
+E. Leurent, ``An Environment for Autonomous Driving Decision-Making,'' GitHub repository, 2018. [Online]. Available: https://github.com/eleurent/highway-env
+
+% UNCITED - commented out
+% \bibitem{openai2023}
+% OpenAI, ``GPT-4 Technical Report,'' \textit{arXiv preprint arXiv:2303.08774}, 2023.
+
+\bibitem{sae2021}
+SAE International, ``J2735: Dedicated Short Range Communications (DSRC) Message Set Dictionary,'' SAE Standard J2735, 2020.
+
+% UNCITED - commented out
+% \bibitem{brown2020}
+% T. Brown \textit{et al.}, ``Language Models are Few-Shot Learners,'' \textit{Advances in Neural Information Processing Systems}, vol. 33, pp. 1877--1901, 2020.
+
+% UNCITED - commented out
+% \bibitem{achiam2024}
+% J. Achiam \textit{et al.}, ``GPT-4 Technical Report,'' OpenAI, 2024.
+
+% UNCITED - commented out
+% \bibitem{schwarting2018}
+% W. Schwarting, J. Alonso-Mora, and D. Rus, ``Planning and Decision-Making for Autonomous Vehicles,'' \textit{Annual Review of Control, Robotics, and Autonomous Systems}, vol. 1, pp. 187--210, 2018.
+
+\bibitem{hu2023}
+X. Zhao, J. Zhen, and D. Sun, ``Intention-Aware Stackelberg Decision Transformer: A MARL Framework for Continuous CAV Control,'' Available at SSRN: https://ssrn.com/abstract=5482243, 2025.
+
+\bibitem{chen2023}
+S. Chen, M. Wang, W. Song, Y. Yang, Y. Li, and M. Du, ``Multi-Agent Reinforcement Learning-Based Decision Making for Twin-Vehicles Cooperative Driving in Stochastic Dynamic Highway Environments,'' \textit{IEEE Trans. Veh. Technol.}, vol. 72, no. 10, pp. 12594--12607, 2023.
+
+\bibitem{yu2021}
+C. Yu \textit{et al.}, ``The Surprising Effectiveness of PPO in Cooperative Multi-Agent Games,'' \textit{Advances in Neural Information Processing Systems}, vol. 34, pp. 24611--24624, 2021.
+
+% UNCITED - commented out
+% \bibitem{ames2019}
+% A. D. Ames \textit{et al.}, ``Control Barrier Functions: Theory and Applications,'' \textit{Proc. Eur. Control Conf.}, pp. 3420--3431, 2019.
+
+\bibitem{mcp2024}
+Model Context Protocol, ``Model Context Protocol Specification,'' 2024. [Online]. Available: https://modelcontextprotocol.io
+
+\bibitem{gpt52025}
+OpenAI, ``Introducing GPT-5.2,'' OpenAI Blog, Dec. 2025. [Online]. Available: https://openai.com/index/introducing-gpt-5-2/
+
+\bibitem{claude452025}
+Anthropic, ``Claude 4.5: Advanced Reasoning and Safety,'' Anthropic Technical Report, May 2025.
+
+\bibitem{gemini32025}
+Gemini Team, ``A New Era of Intelligence with Gemini 3,'' Google Blog, Nov. 2025. [Online]. Available: https://blog.google/products/gemini/gemini-3/
+
+\bibitem{saca2025}
+S. Zhao, J. Zhang, N. Masoud, H. Huang, X. Hou, and C. He, ``SACA: A Scenario-Aware Collision Avoidance Framework for Autonomous Vehicles Integrating LLMs-Driven Reasoning,'' \textit{arXiv preprint arXiv:2504.00115}, 2025.
+
+\bibitem{safedrive2024}
+Z. Zhou, H. Huang, B. Li, S. Zhao, Y. Mu, and J. Wang, ``SafeDrive: Knowledge- and Data-Driven Risk-Sensitive Decision-Making for Autonomous Vehicles with Large Language Models,'' \textit{Accident Analysis and Prevention}, 2024. arXiv:2412.13238.
+
+\bibitem{samllm2025}
+Z. Cao, Y. Shi, and M. Xu, ``SAM-LLM: Interpretable Lane Change Trajectory Prediction via Parametric Finetuning,'' \textit{arXiv preprint arXiv:2509.03462}, 2025.
+
+\bibitem{r2rag2024}
+F. Ye, S. Li, Y. Zhang, and L. Chen, ``R\textsuperscript{2}AG: Incorporating Retrieval Information into Retrieval Augmented Generation,'' \textit{Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP)}, 2024. arXiv:2406.13249.
+
+\bibitem{ragkgil2025}
+H. Q. Yu and F. McQuade, ``RAG-KG-IL: A Multi-Agent Hybrid Framework for Reducing Hallucinations and Enhancing LLM Reasoning through RAG and Incremental Knowledge Graph Learning Integration,'' \textit{arXiv preprint arXiv:2503.13514}, 2025.
+
+\bibitem{miarag2025}
+Y. Li, J. Li, Z. Lin, Z. Zhou, J. Wu, W. Wang, J. Zhou, and M. Yu, ``Mindscape-Aware Retrieval Augmented Generation for Improved Long Context Understanding,'' \textit{arXiv preprint arXiv:2512.17220}, 2025.
+
+\bibitem{raghub2024}
+S. D. Gaddameedi and S. Aryan, ``RAG HUB --- A Comprehensive Guide to Build an AI Architecture,'' in \textit{Proc. 6th Int. Conf. Innovative Practices in Technology and Management}, IEEE, 2025. [Online]. Available: https://ieeexplore.ieee.org/document/11077193
+
+% UNCITED - commented out
+% \bibitem{lcllm2024}
+% M. Peng, X. Guo, X. Chen, M. Zhu, K. Chen, H. Yang, X. Wang, and Y. Wang, ``LC-LLM: Explainable Lane-Change Intention and Trajectory Predictions with Large Language Models,'' \textit{Communications in Transportation Research}, 2024. arXiv:2403.18344.
+
+% UNCITED - commented out
+% \bibitem{miat2025}
+% C. Raskoti, I. Islam, X. Wang, and W. Li, ``MIAT: Maneuver-Intention-Aware Transformer for Spatio-Temporal Trajectory Prediction,'' \textit{Proc. IEEE/RSJ Int. Conf. Intell. Robots and Systems (IROS)}, 2025. arXiv:2504.05059.
+
+% UNCITED - unverified reference, commented out
+% \bibitem{intentionrisk2024}
+% Z. Wu \textit{et al.}, ``Intention-Based and Risk-Aware Trajectory Prediction for Complex Traffic Scenarios,'' \textit{Proc. IEEE Int. Conf. Intell. Transp. Syst.}, 2024.
+
+% UNCITED - commented out
+% \bibitem{react2025}
+% H. Huang, H. Cheng, Z. Zhou, Z. Wang, Q. Liu, and X. Li, ``REACT: Runtime-Enabled Active Collision-avoidance Technique for Autonomous Driving,'' \textit{arXiv preprint arXiv:2505.11474}, 2025.
+
+% UNCITED - commented out
+% \bibitem{distracting2025}
+% C. Amiraz, F. Cuconasu, S. Filice, and Z. S. Karnin, ``The Distracting Effect: Understanding Irrelevant Passages in RAG,'' \textit{Proc. Annual Meeting of the Association for Computational Linguistics (ACL)}, 2025. arXiv:2505.06914.
+
+\bibitem{accidentgpt2025}
+L. Wang, Y. Ren, H. Jiang, P. Cai, D. Fu, T. Wang \textit{et al.}, ``AccidentGPT: Accident Analysis and Prevention from V2X Environmental Perception with Multi-Modal Large Model,'' \textit{arXiv preprint arXiv:2312.13156}, 2023.
+
+\bibitem{llm4ad2025}
+C. Cui, Y. Ma, S.-Y. Park, Z. Yang, Y. Zhou, J. Lu, and Z. Wang \textit{et al.}, ``Large Language Models for Autonomous Driving (LLM4AD): Concept, Review, Benchmark, Experiments, and Future Trends,'' \textit{arXiv preprint arXiv:2410.15281}, 2024.
+
+\begin{comment}
+\bibitem{isopas8800}
+\reviewadd{ISO, ``ISO/PAS 8800:2024 --- Road vehicles --- Safety and artificial intelligence,'' International Organization for Standardization, 2024.}
+
+\bibitem{iso21448}
+\reviewadd{ISO, ``ISO 21448:2022 --- Road vehicles --- Safety of the intended functionality,'' International Organization for Standardization, 2022.}
+
+\end{comment}
+
+\end{thebibliography}
+
+\end{document}

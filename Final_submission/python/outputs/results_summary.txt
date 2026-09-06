@@ -1,14 +1,14 @@
 GRASP - Highway-Env Simulation Results
 ======================================================================
 
-Scenario 1: 2-Car Intersection        SAFE         Steps: 22     Reward: +22.00
-Scenario 2: 3-Car Intersection        SAFE         Steps: 22     Reward: +22.00
-Scenario 3: 4-Car Coordinated         SAFE         Steps: 21     Reward: +21.00
-Scenario 4: Highway Merge             SAFE         Steps: 84     Reward: +71.76
+Scenario 1: 2-Car Intersection        SAFE         Steps: 23     Reward: +23.00
+Scenario 2: 3-Car Intersection        SAFE         Steps: 21     Reward: +21.00
+Scenario 3: 4-Car Coordinated         SAFE         Steps: 22     Reward: +22.00
+Scenario 4: Highway Merge             SAFE         Steps: 84     Reward: +71.62
 Scenario 5: T-Junction Merge          SAFE         Steps: 225    Reward: +49.17
-Scenario 6: Pedestrian Crossing       SAFE         Steps: 22     Reward: +22.00
-Scenario 7: Aggressive Driver         COLLISION    Steps: 119    Reward: +97.01
-Scenario 8: Emergency Response        SAFE         Steps: 300    Reward: +220.15
+Scenario 6: Pedestrian Crossing       SAFE         Steps: 24     Reward: +24.00
+Scenario 7: Aggressive Driver         SAFE         Steps: 300    Reward: +210.85
+Scenario 8: Emergency Response        SAFE         Steps: 300    Reward: +220.68
 
 ===============================================================================================
 Table 1: Overall Model Performance (with 95% Confidence Intervals)
